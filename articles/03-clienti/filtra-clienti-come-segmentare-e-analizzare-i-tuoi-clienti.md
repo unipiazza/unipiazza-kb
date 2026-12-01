@@ -66,6 +66,8 @@ Nella lista compare il bottone **Salva lista**, per tenere il gruppo a portata d
 - **Campagna**: ha ricevuto, non ha ricevuto, ha letto o non ha letto una campagna che hai inviato
 - **Promozione**: le stesse scelte, per le campagne inviate con una promozione
 
+> 🔒 **Ha letto + Non ha letto non fa il totale?** È normale. Per i clienti che non ti hanno dato il consenso a vedere se aprono le tue email, l'apertura email non conta. Se hanno ricevuto la campagna solo via email, non finiscono né tra chi ha letto né tra chi non ha letto. Te lo spieghiamo in [Quali consensi Privacy danno i clienti all'iscrizione?](https://supporto.unipiazza.it/it/articles/27446-quali-consensi-privacy-danno-i-clienti-all-iscrizione) [[quali-consensi-privacy-danno-i-clienti-all-iscrizione]].
+
 ## Contattabile e Consenso marketing sono due cose diverse
 
 I due filtri non si influenzano a vicenda. **Canale di contatto** ti dice se abbiamo un modo per raggiungere il cliente, per esempio un'email valida, e non guarda i consensi. Per quelli c'è **Consenso marketing**. Se ti servono i clienti a cui puoi mandare una promozione, usali insieme.
