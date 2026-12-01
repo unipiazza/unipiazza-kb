@@ -19,7 +19,7 @@ keywords:
 sort: 3
 is_featured: false
 locale: it
-updated_at: '2026-11-11'
+updated_at: '2026-12-01'
 last_synced: '2026-11-11'
 ---
 
@@ -40,6 +40,8 @@ Nella pagina dei risultati trovi anche l'elenco dei clienti, con quello che ha r
 👥 **Clienti raggiunti**<br>I clienti a cui il messaggio è partito su almeno un canale. Un cliente raggiunto via email e RCS conta uno, e il promemoria non si aggiunge. Il numero ti dice che il messaggio è partito, non che è stato letto. Se sotto leggi **regali senza messaggio**, sono clienti senza consenso o senza un contatto. Il premio gli spetta comunque, e lo trovano in cassa, sul Chiosco e nell'app.
 
 👀 **Messaggi aperti**<br>I messaggi con almeno un'apertura. Questo dato può risultare incompleto su email, WhatsApp e RCS, perché dipende dalla rubrica e dalle impostazioni privacy del cliente.
+
+🔒 **Non verificabile**<br>Nell'elenco dei clienti alcuni hanno **📧 Non verificabile** al posto dell'apertura email. Sono clienti che non ti hanno dato il consenso a vedere se aprono le tue email. Le aperture su WhatsApp, RCS e notifica dell'app invece le vedi come sempre. Se filtri **Solo chi ha aperto** o **Solo chi non ha aperto**, chi ha ricevuto solo l'email non compare in nessuno dei due elenchi, quindi insieme possono fare meno dei clienti raggiunti. Ti spieghiamo questo consenso in [Quali consensi Privacy danno i clienti all'iscrizione?](https://supporto.unipiazza.it/it/articles/27446-quali-consensi-privacy-danno-i-clienti-all-iscrizione) [[quali-consensi-privacy-danno-i-clienti-all-iscrizione]].
 
 🎟️ **Promo ritirate**<br>Le promozioni ritirate davvero sul Chiosco o dal Gestionale.
 

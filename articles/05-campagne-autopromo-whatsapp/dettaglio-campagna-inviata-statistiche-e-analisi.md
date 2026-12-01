@@ -16,7 +16,7 @@ keywords:
 sort: 0
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
+updated_at: '2026-12-01'
 last_synced: '2026-11-21'
 ---
 
@@ -44,6 +44,17 @@ In alto trovi i numeri principali.
 ### 👥 Lista clienti coinvolti
 
 Sotto i riquadri trovi la tabella con l'elenco dei clienti. Dal menu **Mostra** scegli chi vedere: **Destinatari** (tutti), **Chi ha aperto**, **Chi non ha aperto** e, nelle Promo, **Chi ha riscattato**. Con **Seleziona tutti** e **Aggiungi ad una lista** li metti in una Lista Clienti, pronta per una campagna di follow-up. Il campo di **ricerca** trova un cliente per nome, email, telefono o nota, e per ognuno vedi apertura, promo riscattata, visite generate ed euro spesi.
+
+### 🔒 Perché accanto ad alcuni clienti leggo «Non verificabile»?
+
+Al posto dell'apertura trovi **📧 Non verificabile** quando il cliente non ti ha dato il consenso a vedere se apre le tue email. La tua email gli è arrivata come a tutti gli altri, solo che non possiamo dirti se l'ha aperta lui. Se la campagna gli è arrivata anche su WhatsApp, RCS o notifica dell'app, l'apertura su quei canali la vedi come sempre.
+
+Due cose da sapere sui numeri.
+
+1. **I riquadri in alto non cambiano.** Le aperture email di questi clienti entrano lo stesso nel totale delle Aperture, solo senza il nome.
+2. **Chi ha aperto + Chi non ha aperto può fare meno dei Destinatari.** I clienti senza consenso che hanno ricevuto solo l'email non stanno in nessuna delle due liste. È voluto, non manca nessuno.
+
+Come funziona questo consenso, e come lo cambia il cliente, te lo spieghiamo in [Quali consensi Privacy danno i clienti all'iscrizione?](https://supporto.unipiazza.it/it/articles/27446-quali-consensi-privacy-danno-i-clienti-all-iscrizione) [[quali-consensi-privacy-danno-i-clienti-all-iscrizione]].
 
 ## Come usare questi dati
 
