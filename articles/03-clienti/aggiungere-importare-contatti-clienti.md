@@ -34,7 +34,7 @@ Ampliare la tua lista clienti e gestirla efficacemente è un gioco da ragazzi co
 
 3. Compila **Nome** e **Cognome**, che sono obbligatori, e almeno uno fra **Indirizzo Email** e **Telefono**. Se vuoi, aggiungi anche Compleanno, Note e il **Codice Tessera**, cioè il codice della Tessera Fedeltà che gli consegni.
 4. Lascia acceso **"Invia l'email o il messaggio RCS di benvenuto"** se vuoi che il cliente riceva subito il benvenuto.
-5. Spunta **"Confermo che il cliente ha dato il consenso per iscriversi e ricevere promozioni da me"** e premi **"Aggiungi cliente"**.
+5. Spunta **"Confermo che il cliente ha dato il consenso per iscriversi e ricevere promozioni da me, e accetta che io veda se apre le mie email"** e premi **"Aggiungi cliente"**. Il cliente potrà cambiare le sue scelte quando vuole dalle impostazioni del suo profilo, come ti spieghiamo in [Quali consensi Privacy danno i clienti all'iscrizione?](https://supporto.unipiazza.it/it/articles/27446-quali-consensi-privacy-danno-i-clienti-all-iscrizione) [[quali-consensi-privacy-danno-i-clienti-all-iscrizione]].
 
 ![La finestra «Aggiungi cliente» con i campi Nome, Cognome, Email, Telefono, Compleanno, Note e Codice Tessera](https://up-kb-assets.s3.eu-west-3.amazonaws.com/03-clienti/30306_AggiungiCliente-Finestra.jpg)
 
