@@ -28,7 +28,7 @@ keywords:
 sort: 7
 is_featured: false
 locale: it
-updated_at: '2026-11-12'
+updated_at: '2026-12-01'
 last_synced: '2026-11-12'
 ---
 
@@ -51,6 +51,32 @@ Chi si iscrive dall'app legge l'Informativa Privacy e i Termini d'uso e risponde
 **Il cliente può cambiare idea?**
 
 Sì, quando vuole. Sul Chiosco, dopo aver mostrato il suo QR Code, preme **Aggiorna Consensi** e sceglie se ricevere aggiornamenti e promozioni dal tuo locale e le novità di Unipiazza. Lo stesso può farlo dalle impostazioni dell'app o del suo profilo web. Nel profilo del cliente, nel tuo gestionale, la voce **Comunicazioni** ti dice se può ricevere le tue campagne.
+
+## 👀 Il consenso a farti vedere se apre le tue email
+
+Le email che mandi ai tuoi clienti contengono un'immagine invisibile che ci dice se vengono aperte. Il Garante della Privacy chiede il consenso del cliente prima di collegare l'apertura di un'email a una persona precisa. Per questo ogni cliente ha un consenso in più, che decide se puoi vedere **se apre le tue email**.
+
+**Da dove parte**
+
+1. 🆕 **Chi si iscrive da oggi** risponde alla solita domanda sulle promozioni. Con il sì accetta anche che tu veda se apre le tue email.
+2. 🙅 **Chi era già iscritto e aveva detto no alle promozioni** ce l'ha spento.
+3. ✅ **Tutti gli altri clienti già iscritti** ce l'hanno acceso.
+
+Quando aggiungi tu un cliente dal Gestionale, o aggiungi la sua email dal profilo, la casella di consenso che spunti comprende anche questo.
+
+**Il cliente può cambiarlo?**
+
+Sì, quando vuole, dalle impostazioni del suo profilo Unipiazza, nella sezione **Lettura delle email**. Se lo spegne continua a ricevere le tue email come prima.
+
+**Cosa vedi tu se il cliente non ha dato il consenso**
+
+1. 📧 Nei risultati delle campagne e delle Automazioni trovi **Non verificabile** al posto dell'apertura email. WhatsApp, RCS e notifiche dell'app li vedi come sempre.
+2. 👤 Nel suo profilo, tra le attività, le aperture email non compaiono.
+3. 🔍 Nei filtri e nelle liste di chi ha letto o non ha letto una campagna, la sua apertura email non conta. Per questo chi ha aperto più chi non ha aperto può fare meno del totale.
+4. 🗄️ Aprire una tua email non basta più a tenerlo fuori dagli **Archiviati**.
+5. 🤖 Anche Olivia segue le stesse regole quando le chiedi chi ha aperto un messaggio.
+
+Le aperture le contiamo sempre, quindi i totali delle tue campagne non cambiano. Il consenso decide solo se puoi vederle legate al nome del cliente.
 
 **Perché è importante rispondere "Sì grazie"?**
 
