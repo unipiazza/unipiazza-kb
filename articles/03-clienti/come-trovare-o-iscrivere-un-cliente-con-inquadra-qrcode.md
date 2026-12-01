@@ -18,8 +18,8 @@ keywords:
   - fotocamera
 is_featured: false
 locale: it
-updated_at: '2026-11-25'
-last_synced: '2026-11-25'
+updated_at: '2026-12-01'
+last_synced: '2026-12-01'
 ---
 
 Hai il Gestionale aperto sul telefono e davanti un cliente con la sua Tessera Fedeltà in mano? Non serve cercarlo per nome. Con **Inquadra QrCode** punti la fotocamera sulla Tessera e il Gestionale ti porta dritto al suo profilo, oppure ti fa iscrivere il cliente in un minuto. 📷

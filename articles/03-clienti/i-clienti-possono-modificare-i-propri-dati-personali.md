@@ -17,8 +17,8 @@ keywords:
 sort: 14
 is_featured: false
 locale: it
-updated_at: '2026-11-14'
-last_synced: '2026-11-14'
+updated_at: '2026-12-01'
+last_synced: '2026-12-01'
 ---
 
 I tuoi clienti hanno diversi modi per modificare i propri dati personali quali indirizzo email, nome, cognome, data di compleanno, genere, numero di telefono o consensi marketing. Vediamoli in dettaglio:
@@ -27,7 +27,7 @@ I tuoi clienti hanno diversi modi per modificare i propri dati personali quali i
 
 Dopo aver effettuato l'accesso su [unipiazza.it](https://unipiazza.it), i clienti dal menù possono aprire [Il mio profilo](https://unipiazza.it/mioprofilo). È una pagina sola dove modificare i propri dati, compresi compleanno e telefono (anche con prefisso estero), e gestire indirizzi, metodi di pagamento e Tessera Fedeltà.
 
-Per i consensi c'è **Impostazioni privacy**. Novità e promozioni sono separate, ognuna con un interruttore generale e l'elenco dei singoli locali. Per ogni voce il cliente sceglie i canali App, Email e Chat, dove Chat vuol dire messaggi RCS o WhatsApp.
+Per i consensi c'è **Impostazioni privacy**. Novità e promozioni sono separate, ognuna con un interruttore generale e l'elenco dei singoli locali. Per ogni voce il cliente sceglie i canali App, Email e Chat, dove Chat vuol dire messaggi RCS o WhatsApp. Nella sezione **Lettura delle email** decide invece se farti sapere se apre le tue email. Se lo spegne continua a riceverle, e tu al posto dell'apertura vedi «Non verificabile». Ti spieghiamo tutto in [Quali consensi Privacy danno i clienti all'iscrizione?](https://supporto.unipiazza.it/it/articles/27446-quali-consensi-privacy-danno-i-clienti-all-iscrizione) [[quali-consensi-privacy-danno-i-clienti-all-iscrizione]].
 
 **📱 App Unipiazza (Android o iOS):**
 

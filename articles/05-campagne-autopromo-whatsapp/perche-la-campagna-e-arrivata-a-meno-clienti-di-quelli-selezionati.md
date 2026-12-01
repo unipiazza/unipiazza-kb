@@ -17,8 +17,8 @@ keywords:
 sort: 6
 is_featured: false
 locale: it
-updated_at: '2026-10-06'
-last_synced: '2026-10-06'
+updated_at: '2026-12-01'
+last_synced: '2026-12-01'
 ---
 
 Hai 3.000 clienti iscritti, crei una campagna... e nei destinatari ne trovi 2.200. Niente panico: non è un errore e non hai perso nessun cliente. 😊 Il numero si assottiglia lungo il percorso, perché a ogni passaggio entrano in gioco i consensi, gli indirizzi email e i canali disponibili. Ti spieghiamo tutti i motivi, uno per uno.
@@ -88,7 +88,9 @@ C'è poi un ultimo elemento che non dipende da te: **Meta impone un limite giorn
 
 ## E le aperture?
 
-Anche lì c'è un piccolo tranello: su WhatsApp e RCS il dato di lettura torna indietro solo dai clienti che hanno il tuo numero in rubrica. Il tasso di apertura reale è quindi più alto di quello che leggi. Ne parliamo in [Il dettaglio della campagna inviata: statistiche e analisi](https://supporto.unipiazza.it/it/articles/61970-dettaglio-campagna-inviata-statistiche-e-analisi).
+Anche lì c'è un piccolo tranello: su WhatsApp e RCS il dato di lettura torna indietro solo dai clienti che hanno il tuo numero in rubrica. Il tasso di apertura reale è quindi più alto di quello che leggi. Ne parliamo in [Il dettaglio della campagna inviata: statistiche e analisi](https://supporto.unipiazza.it/it/articles/61970-dettaglio-campagna-inviata-statistiche-e-analisi) [[dettaglio-campagna-inviata-statistiche-e-analisi]].
+
+Sulle email c'è un'altra cosa da sapere. Se un cliente non ti ha dato il consenso a vedere se apre le tue email, nell'elenco dei destinatari trovi **Non verificabile** al posto della sua apertura. Le sue aperture entrano comunque nel totale, solo senza il nome.
 
 ## Come far crescere i tuoi destinatari
 

@@ -20,7 +20,7 @@ sort: 3
 is_featured: false
 locale: it
 updated_at: '2026-12-01'
-last_synced: '2026-11-11'
+last_synced: '2026-12-01'
 ---
 
 Hai acceso le tue Automazioni e ora vuoi sapere se funzionano? I numeri te lo dicono 📊 Per leggerli bene basta ricordare una cosa, cioè che **cambiano in base al premio che hai scelto**.

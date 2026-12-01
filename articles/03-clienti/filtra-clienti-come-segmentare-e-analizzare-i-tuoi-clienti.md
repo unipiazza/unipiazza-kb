@@ -15,8 +15,8 @@ keywords:
 sort: 0
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-01'
+last_synced: '2026-12-01'
 ---
 
 Immagina di avere una lente d'ingrandimento puntata sulla tua lista clienti. In pochi secondi scopri chi spende di più, chi non torna da mesi, chi compie gli anni la prossima settimana. Il nuovo strumento **Filtra Clienti** ti dà esattamente questo. 🔍

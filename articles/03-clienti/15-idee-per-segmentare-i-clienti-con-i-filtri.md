@@ -16,8 +16,8 @@ keywords:
 sort: 2
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-01'
+last_synced: '2026-12-01'
 ---
 
 Hai a disposizione lo strumento **Filtra Clienti**, ma non sai da dove cominciare? Nessun problema. Abbiamo preparato 15 ricette pronte all'uso. Ogni ricetta ti dice quali filtri usare, cosa scoprirai e cosa puoi fare con quella informazione.
@@ -134,7 +134,7 @@ Per usarle, vai su **Lista Clienti** nel tuo Gestionale Unipiazza e premi **"Fil
 
 **Filtri**: Campagna = Ha ricevuto + [Nome campagna]
 **Cosa scopri**: chi è stato raggiunto da una campagna in particolare
-**Cosa fare**: analizza la copertura. Per ricontattare chi non l'ha aperta, scegli **Non ha letto** al posto di **Ha ricevuto**.
+**Cosa fare**: analizza la copertura. Per ricontattare chi non l'ha aperta, scegli **Non ha letto** al posto di **Ha ricevuto**. I clienti che l'hanno ricevuta solo via email e non ti hanno dato il consenso a vedere se aprono le tue email non compaiono tra chi non ha letto.
 
 ---
 

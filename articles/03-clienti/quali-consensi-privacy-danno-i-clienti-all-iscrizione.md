@@ -29,7 +29,7 @@ sort: 7
 is_featured: false
 locale: it
 updated_at: '2026-12-01'
-last_synced: '2026-11-12'
+last_synced: '2026-12-01'
 ---
 
 Noi di Unipiazza siamo particolarmente attenti alla sicurezza dei dati e alla Privacy dei nostri utenti e clienti. Quando un cliente si iscrive al tuo programma fedeltà accetta i Termini d'uso, il [Regolamento e la Privacy Policy del tuo locale](https://supporto.unipiazza.it/it/articles/70112-il-regolamento-del-tuo-programma-fedelta) [[il-regolamento-del-tuo-programma-fedelta]]. Poi trova **una sola domanda** sulle promozioni, che cambia un po' a seconda di dove si iscrive.
@@ -52,6 +52,16 @@ Chi si iscrive dall'app legge l'Informativa Privacy e i Termini d'uso e risponde
 
 Sì, quando vuole. Sul Chiosco, dopo aver mostrato il suo QR Code, preme **Aggiorna Consensi** e sceglie se ricevere aggiornamenti e promozioni dal tuo locale e le novità di Unipiazza. Lo stesso può farlo dalle impostazioni dell'app o del suo profilo web. Nel profilo del cliente, nel tuo gestionale, la voce **Comunicazioni** ti dice se può ricevere le tue campagne.
 
+**Perché è importante rispondere "Sì grazie"?**
+
+Dire "sì" è un vantaggio sia per i clienti che per i gestori dei locali. Ecco perché:
+
+- **Più Coinvolgimento:** Clienti informati partecipano di più alle iniziative, aumentando la loro fedeltà ai locali.
+- **Promozioni Su Misura:** Con il consenso, i gestori possono inviare offerte personalizzate basate su ciò che piace e come comprano i clienti.
+- **Feedback Migliore:** I clienti che ricevono comunicazioni regolari sono più propensi a dare feedback utili, aiutando i gestori a migliorare i loro servizi.
+
+<table><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Suggerimento: </strong>Richiedere il consenso alle comunicazioni non è solo un obbligo legale normato dal GDPR, ma un pilastro per un marketing efficace. Quando un cliente si iscrive al Chiosco, spiegagli in due parole che con il "Sì grazie" riceverà le tue promozioni e il regalo di compleanno.</p></td></tr></tbody></table>
+
 ## 👀 Il consenso a farti vedere se apre le tue email
 
 Le email che mandi ai tuoi clienti contengono un'immagine invisibile che ci dice se vengono aperte. Il Garante della Privacy chiede il consenso del cliente prima di collegare l'apertura di un'email a una persona precisa. Per questo ogni cliente ha un consenso in più, che decide se puoi vedere **se apre le tue email**.
@@ -71,19 +81,9 @@ Sì, quando vuole, dalle impostazioni del suo profilo Unipiazza, nella sezione *
 **Cosa vedi tu se il cliente non ha dato il consenso**
 
 1. 📧 Nei risultati delle campagne e delle Automazioni trovi **Non verificabile** al posto dell'apertura email. WhatsApp, RCS e notifiche dell'app li vedi come sempre.
-2. 👤 Nel suo profilo, tra le attività, le aperture email non compaiono.
+2. 👤 Nello Storico Azioni del suo profilo le aperture email non compaiono.
 3. 🔍 Nei filtri e nelle liste di chi ha letto o non ha letto una campagna, la sua apertura email non conta. Per questo chi ha aperto più chi non ha aperto può fare meno del totale.
 4. 🗄️ Aprire una tua email non basta più a tenerlo fuori dagli **Archiviati**.
 5. 🤖 Anche Olivia segue le stesse regole quando le chiedi chi ha aperto un messaggio.
 
 Le aperture le contiamo sempre, quindi i totali delle tue campagne non cambiano. Il consenso decide solo se puoi vederle legate al nome del cliente.
-
-**Perché è importante rispondere "Sì grazie"?**
-
-Dire "sì" è un vantaggio sia per i clienti che per i gestori dei locali. Ecco perché:
-
-- **Più Coinvolgimento:** Clienti informati partecipano di più alle iniziative, aumentando la loro fedeltà ai locali.
-- **Promozioni Su Misura:** Con il consenso, i gestori possono inviare offerte personalizzate basate su ciò che piace e come comprano i clienti.
-- **Feedback Migliore:** I clienti che ricevono comunicazioni regolari sono più propensi a dare feedback utili, aiutando i gestori a migliorare i loro servizi.
-
-<table><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Suggerimento: </strong>Richiedere il consenso alle comunicazioni non è solo un obbligo legale normato dal GDPR, ma un pilastro per un marketing efficace. Quando un cliente si iscrive al Chiosco, spiegagli in due parole che con il "Sì grazie" riceverà le tue promozioni e il regalo di compleanno.</p></td></tr></tbody></table>
