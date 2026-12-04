@@ -5,7 +5,7 @@ Aggiorna questo file ogni volta che aggiungi, rimuovi o cambi lo status di un ar
 
 - **Collezioni attive:** 15
 - **Collezioni archivio:** 5
-- **Articoli totali:** 161 in locale, 160 su Customerly (115 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
+- **Articoli totali:** 162 in locale, 160 su Customerly (115 published, 45 draft). Solo in locale: il 4364 (su Customerly non esiste più) e il nuovo articolo sul collegamento MCP in 11-integrazioni, da pubblicare
 - **Lingua:** `it` (solo italiano)
 - **Sync target:** Customerly via MCP `customerly`
 
@@ -29,7 +29,7 @@ Per audit e issues → vedi `AUDIT-KB.md`.
 | 08-wallet-e-gift-card | 7199 | Wallet e Gift Card | 5 | ❌ specifiche errate (slot, limiti) |
 | 09-vetrina | 7200 | Vetrina | 8 | ✅ |
 | 10-pagamenti-e-fatturazione | 676 | Pagamenti & Fatturazione | 4 | ✅ |
-| 11-integrazioni | 8104 | Integrazioni | 5 | ⚠️ articolo Android con errori copia-incolla |
+| 11-integrazioni | 8104 | Integrazioni | 6 | ⚠️ articolo Android con errori copia-incolla |
 | 12-impostazioni | 7257 | Impostazioni | 4 | ✅ |
 | 13-eshop | 3416 | eShop | 9 | 🙈 tutti draft dal 2026-11-11, modulo non in vendita |
 | 14-tablet-e-tessere | 171 | Tablet Unipiazza & Tessere | 7 | ⚠️ 5 draft legacy, 2 published |
@@ -255,7 +255,7 @@ Abbonamento, fatture, referral, cancellazione. Il 1262 (contatto assistenza) è 
 
 ### 11 — Integrazioni · `collection_id: 8104`
 
-Installazione app su Android/Windows e connessione a Zapier/Make. Il link dell'articolo Android (61666) è stato corretto su `unpz.it/android` e sincronizzato il 2026-10-14, insieme a 48423 (zip Windows), 48446 (casse Android) e 48419 (Kit Lite).
+Installazione app su Android/Windows, connessione a Zapier/Make e, dal 2026-12-04, collegamento ad assistenti AI esterni (Claude, ChatGPT, Codex) tramite il server MCP `mcp.unipiazza.it`. Il link dell'articolo Android (61666) è stato corretto su `unpz.it/android` e sincronizzato il 2026-10-14, insieme a 48423 (zip Windows), 48446 (casse Android) e 48419 (Kit Lite).
 
 | article_id | Titolo | slug | status |
 |---|---|---|---|
@@ -264,6 +264,7 @@ Installazione app su Android/Windows e connessione a Zapier/Make. Il link dell'a
 | 61666 | Come installare l'App Operatore Unipiazza sul tuo dispositivo Android | come-installare-l-app-operatore-unipiazza-sul-tuo-dispositivo-android | published |
 | 65542 | "App Operatore assente" sul tuo Chiosco Unipiazza | app-operatore-assente-sul-tuo-chiosco-unipiazza | published (creato dal web, file locale dal 2026-11-09) |
 | 71246 | Come collegare un Chiosco Unipiazza o l'App Operatore al Gestionale | come-collegare-un-chiosco-o-l-app-operatore-al-gestionale | published (creato il 2026-11-21) |
+| — | Collega Unipiazza a Claude, ChatGPT e agli altri assistenti AI | collega-unipiazza-a-claude-chatgpt-e-altri-assistenti-ai | draft, solo in locale (scritto il 2026-12-04, da approvare e pubblicare) |
 
 ---
 
