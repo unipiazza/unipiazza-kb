@@ -1,11 +1,11 @@
 ---
-article_id:
+article_id: 71701
 collection_id: 8104
 collection: 🧩 Integrazioni
 title: Collega Unipiazza a Claude, ChatGPT e agli altri assistenti AI
 slug: collega-unipiazza-a-claude-chatgpt-e-altri-assistenti-ai
 description: Fai domande sul tuo programma fedeltà direttamente dal tuo assistente AI preferito. Il collegamento legge i dati e non modifica nulla.
-status: draft
+status: published
 written_by: 2961
 keywords:
   - MCP
@@ -20,8 +20,8 @@ keywords:
   - revocare collegamento
 is_featured: false
 locale: it
-updated_at:
-last_synced:
+updated_at: '2026-12-05'
+last_synced: '2026-12-05'
 ---
 
 Usi già Claude o ChatGPT per lavoro? Adesso puoi chiedergli anche come va il tuo programma fedeltà. Colleghi il tuo profilo Unipiazza una volta sola e l'assistente legge i dati dei tuoi locali, senza copiare numeri a mano. 🤖
