@@ -5,7 +5,7 @@ Aggiorna questo file ogni volta che aggiungi, rimuovi o cambi lo status di un ar
 
 - **Collezioni attive:** 15
 - **Collezioni archivio:** 5
-- **Articoli totali:** 162 in locale, 160 su Customerly (115 published, 45 draft). Solo in locale: il 4364 (su Customerly non esiste più) e il nuovo articolo sul collegamento MCP in 11-integrazioni, da pubblicare
+- **Articoli totali:** 162 in locale, 161 su Customerly (116 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
 - **Lingua:** `it` (solo italiano)
 - **Sync target:** Customerly via MCP `customerly`
 
