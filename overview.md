@@ -264,7 +264,7 @@ Installazione app su Android/Windows, connessione a Zapier/Make e, dal 2026-12-0
 | 61666 | Come installare l'App Operatore Unipiazza sul tuo dispositivo Android | come-installare-l-app-operatore-unipiazza-sul-tuo-dispositivo-android | published |
 | 65542 | "App Operatore assente" sul tuo Chiosco Unipiazza | app-operatore-assente-sul-tuo-chiosco-unipiazza | published (creato dal web, file locale dal 2026-11-09) |
 | 71246 | Come collegare un Chiosco Unipiazza o l'App Operatore al Gestionale | come-collegare-un-chiosco-o-l-app-operatore-al-gestionale | published (creato il 2026-11-21) |
-| — | Collega Unipiazza a Claude, ChatGPT e agli altri assistenti AI | collega-unipiazza-a-claude-chatgpt-e-altri-assistenti-ai | draft, solo in locale (scritto il 2026-12-04, da approvare e pubblicare) |
+| 71701 | Collega Unipiazza a Claude, ChatGPT e agli altri assistenti AI | collega-unipiazza-a-claude-chatgpt-e-altri-assistenti-ai | published (scritto da Lorenzo il 2026-12-04, pubblicato il 2026-12-05) |
 
 ---
 
