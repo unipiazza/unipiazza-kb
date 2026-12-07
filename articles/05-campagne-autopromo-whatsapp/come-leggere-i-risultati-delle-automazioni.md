@@ -71,7 +71,7 @@ Ti mostriamo solo i numeri che hanno senso per il premio attuale. Un numero che 
 
 🆕 **Invita un amico**<br>Oltre ai messaggi vedi **Amici registrati** (anche prima del loro primo acquisto), **Visite degli amici**, **Incassi dagli amici** e **Premi dati**, che comprende chi ha invitato e gli amici iscritti.
 
-📝 **Recensioni**<br>Vedi **Click sul link**, che ti dice quanti clienti hanno aperto il link. Non conta le recensioni pubblicate davvero.
+📝 **Recensioni**<br>Vedi **Click sul link**, che ti dice quanti clienti hanno aperto il link. Non conta le recensioni pubblicate davvero. Se hai scelto di ripetere l'invito, ogni invito conta a parte. Lo stesso cliente può quindi comparire più volte nell'elenco, una per ogni invito ricevuto.
 
 ---
 

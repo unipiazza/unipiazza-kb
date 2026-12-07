@@ -120,7 +120,9 @@ Se l'amico non si iscrive, puoi mandare un solo promemoria dopo 7, 14 o 30 giorn
 
 **📝 Recensioni**
 
-Invita i clienti a lasciarti una recensione su Google, Tripadvisor o Facebook. Scegli tu il momento, cioè dopo il ritiro del primo premio oppure dopo la visita che preferisci, e quanto aspettare (di partenza 2 ore). Ogni cliente riceve l'invito **una sola volta**. Se hai più punti vendita, Recensioni si imposta su ogni singolo locale, perché ognuno ha la sua pagina.
+Invita i clienti a lasciarti una recensione su Google, Tripadvisor o Facebook. Scegli tu il momento, cioè dopo il ritiro di un premio oppure dopo la visita che preferisci, e quanto aspettare (di partenza 2 ore). Se hai più punti vendita, Recensioni si imposta su ogni singolo locale, perché ognuno ha la sua pagina.
+
+Di partenza ogni cliente riceve l'invito **una sola volta**. Se vuoi richiederlo più avanti, in **Ripeti l'invito** scegli **Dopo 6 mesi** o **Dopo 12 mesi** al posto di **Mai**. Il nuovo invito non parte da solo allo scadere dei mesi. Parte la prima volta che il cliente ritira un premio, o torna da te se hai scelto la visita, dopo quel periodo. Vale anche per chi hai già invitato in passato, compreso chi ha già lasciato una recensione, perché Google, Tripadvisor e Facebook non ci dicono chi l'ha scritta.
 
 In **Dove mandare la recensione** scegli la piattaforma e poi, in **La tua pagina**, il link dove i clienti scrivono la recensione. Con Google basta cercare il nome del tuo locale e il link lo troviamo noi. Con Tripadvisor e Facebook incolli il link della tua pagina. Il link è obbligatorio, e senza link l'Automazione non si salva.
 

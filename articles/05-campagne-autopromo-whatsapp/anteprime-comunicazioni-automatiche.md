@@ -122,7 +122,7 @@ Puoi [personalizzare il messaggio di benvenuto](https://supporto.unipiazza.it/it
 
 ## ⭐ Recensioni
 
-*Inviata dopo il ritiro del primo premio oppure dopo la visita che scegli, una sola volta per cliente. La piattaforma (Google, Tripadvisor o Facebook) la scegli tu.*
+*Inviata dopo il ritiro di un premio oppure dopo la visita che scegli. Ogni cliente la riceve una sola volta, a meno che tu scelga di ripetere l'invito dopo 6 o 12 mesi. La piattaforma (Google, Tripadvisor o Facebook) la scegli tu.*
 
 > **Aiuta Bar Centrale a migliorare! 💗**
 >

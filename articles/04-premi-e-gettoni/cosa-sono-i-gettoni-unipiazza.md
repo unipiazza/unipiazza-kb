@@ -21,4 +21,6 @@ Ecco come funzionano:
 -   **Extra**: Puoi dare più gettoni per azioni speciali, come acquistare certi prodotti, venire in orari particolari, iscriversi o portare un amico.
     
 
-Puoi anche essere creativo! Dai gettoni per una recensione, un follow sui social o altre cose divertenti. Ad esempio, potresti dare gettoni extra a chi viene con un cappello bianco. 😄
+Puoi anche essere creativo! Dai gettoni per un follow sui social o altre cose divertenti. Ad esempio, potresti dare gettoni extra a chi viene con un cappello bianco. 😄
+
+> ⚠️ **Niente gettoni in cambio di recensioni.** Google vieta di premiare chi lascia una recensione, e per ristoranti, bar e strutture turistiche lo esclude anche la legge italiana. Per chiederle nel modo giusto usa l'Automazione Recensioni, che trovi in [Cosa sono e come funzionano le Automazioni?](https://supporto.unipiazza.it/it/articles/27453-cosa-sono-le-autopromo).
