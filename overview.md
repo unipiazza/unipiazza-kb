@@ -77,7 +77,7 @@ Accesso al gestionale e panoramica della sezione Riepilogo, più notifiche, Offe
 | 27442 | Cosa vedo nella sezione Riepilogo? | cosa-vedo-nella-sezione-riepilogo | published |
 | 36905 | Come accedere al Gestionale e reimpostare la password | come-accedere-al-gestionale-unipiazza-e-reimpostare-la-password | published |
 | 37647 | Il gestionale sulla Home del telefono | come-accedere-velocemente-al-gestionale-partner-da-smartphone | published |
-| 61924 | Come disabilitare lo spegnimento automatico del Chiosco | come-disabilitare-lo-spegnimento-automatico-del-chiosco | published |
+| 61924 | Come impostare l'accensione e lo spegnimento del Chiosco | come-disabilitare-lo-spegnimento-automatico-del-chiosco | published (riscritto il 2026-12-08: vale solo per gli Honor, che arrivano senza orario; i modelli precedenti usano l'orario del Gestionale; slug vecchio tenuto per i link) |
 | 63781 | L'app Partner non funziona più? Ecco cosa fare! | l-app-partner-non-funziona-piu-ecco-cosa-fare | published |
 | 71248 | Le notifiche del Gestionale | le-notifiche-del-gestionale | published (creato il 2026-11-21) |
 | 71249 | Cosa sono le Offerte Partner? | cosa-sono-le-offerte-partner | published (creato il 2026-11-21) |
