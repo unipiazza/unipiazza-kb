@@ -177,6 +177,8 @@ Invio campagne email/SMS/WhatsApp, Automazioni, RCS, calendario eventi, statisti
 
 Il 2026-11-25 sono stati aggiornati su Customerly il [[messaggio-di-benvenuto-personalizzato]], le guide su WhatsApp, Automazioni, comunicazioni automatiche e RCS (61919, 61973, 61972, 27453, 63782, 43309) e due guide all'iscrizione dei clienti (30306, 71253). Gli articoli chiariscono il canale WhatsApp automatico del benvenuto, la gratuità dei messaggi di servizio e il costo di WhatsApp sulle altre Automazioni quando si attiva il canale.
 
+Il 2026-12-12 in 27450, 70971, 61971, 61972, 71245 e 70106 la revisione delle campagne non è più «dal lunedì al venerdì dalle 9 alle 18». Il team controlla anche nel weekend, in settimana di solito in pochi minuti e nel weekend in qualche ora, come nel gestionale (PR `unipiazza-web-partner-v2#188`). Gli orari della chat di assistenza (team lun-ven 9-18, articolo 1262) restano quelli.
+
 ---
 
 ### 06 — Modelli Campagne · `collection_id: 3911`

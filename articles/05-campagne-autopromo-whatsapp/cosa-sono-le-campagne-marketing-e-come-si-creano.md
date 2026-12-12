@@ -21,8 +21,8 @@ keywords:
 sort: 0
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-12'
+last_synced: '2026-12-12'
 ---
 
 Le [Campagne](https://partner.unipiazza.it/campagne) marketing sono un pezzo forte del tuo programma fedeltà. Con queste puoi raggiungere i tuoi clienti con email, notifiche dell'app e messaggi RCS, per far conoscere un prodotto, un evento, una promozione o qualsiasi cosa tu voglia.
@@ -71,7 +71,7 @@ Ecco come creare una campagna passo passo.
 
 **4. Premi Programma invio**<br>Il bottone si accende quando tutti i passaggi sono completi. Se resta grigio, ti spieghiamo cosa controllare in [Perché non riesco a programmare la campagna?](https://supporto.unipiazza.it/it/articles/71244-perche-non-riesco-a-programmare-la-campagna) [[perche-non-riesco-a-programmare-la-campagna]].
 
-**5. Mandala al team**<br>Nella finestra che si apre scegli **Fai controllare la campagna**, aggiungi una nota se vuoi e premi **Richiedi revisione**. Un consulente Unipiazza la controlla dal lunedì al venerdì, dalle 9:00 alle 18:00, e una volta approvata parte all'orario che hai scelto, oppure subito se l'approvazione arriva dopo. L'invio diretto, senza controllo, per ora non è disponibile, come spieghiamo in [Si può inviare una campagna senza approvazione?](https://supporto.unipiazza.it/it/articles/61971-inviare-una-campagna-senza-approvazione) [[inviare-una-campagna-senza-approvazione]].
+**5. Mandala al team**<br>Nella finestra che si apre scegli **Fai controllare la campagna**, aggiungi una nota se vuoi e premi **Richiedi revisione**. Un consulente Unipiazza la controlla anche nel weekend. Dal lunedì al venerdì di solito bastano pochi minuti, il sabato e la domenica qualche ora. Una volta approvata parte all'orario che hai scelto, oppure subito se l'approvazione arriva dopo. L'invio diretto, senza controllo, per ora non è disponibile, come spieghiamo in [Si può inviare una campagna senza approvazione?](https://supporto.unipiazza.it/it/articles/61971-inviare-una-campagna-senza-approvazione) [[inviare-una-campagna-senza-approvazione]].
 
 Da quel momento, aprendo la campagna da **Le tue campagne**, vedi a che punto è (mandata al team, in revisione, programmata o inviata). Ti sei accorto di un errore? Finché non parte puoi riportarla in bozza e sistemarla, come spieghiamo in [Dove si trova la tua campagna e come riportarla in bozza](https://supporto.unipiazza.it/it/articles/70971-dove-si-trova-la-tua-campagna-e-come-riportarla-in-bozza) [[dove-si-trova-la-tua-campagna-e-come-riportarla-in-bozza]].
 

@@ -16,8 +16,8 @@ keywords:
 sort: 2
 is_featured: false
 locale: it
-updated_at: '2026-11-25'
-last_synced: '2026-11-25'
+updated_at: '2026-12-12'
+last_synced: '2026-12-12'
 ---
 
 WhatsApp è il canale di messaggistica più usato dai tuoi clienti, con tassi di apertura che possono superare il **90%**. Ottima notizia: da oggi puoi usarlo anche per le tue campagne Unipiazza! 🎉
@@ -83,7 +83,7 @@ Solo se ti ha aggiunto in rubrica. Questo si riflette anche nelle statistiche de
 Sì, se è già un numero WhatsApp Business.
 
 **Posso inviare subito una campagna WhatsApp?**
-Per ora no. All'ultimo passo l'opzione **Invia subito** è disattivata (**Presto in arrivo**), come per tutte le campagne, quindi scegli **Fai controllare la campagna** e premi **Richiedi revisione**. Un consulente Unipiazza la controlla dal lunedì al venerdì, dalle 9:00 alle 18:00. Se vuoi programmarla, l'orario di invio deve essere almeno 24 ore dopo. Ti spieghiamo perché in [Si può inviare una campagna senza approvazione?](https://supporto.unipiazza.it/it/articles/61971-inviare-una-campagna-senza-approvazione) [[inviare-una-campagna-senza-approvazione]].
+Per ora no. All'ultimo passo l'opzione **Invia subito** è disattivata (**Presto in arrivo**), come per tutte le campagne, quindi scegli **Fai controllare la campagna** e premi **Richiedi revisione**. Un consulente Unipiazza la controlla anche nel weekend. Dal lunedì al venerdì di solito bastano pochi minuti, il sabato e la domenica qualche ora. Se vuoi programmarla, l'orario di invio deve essere almeno 24 ore dopo. Ti spieghiamo perché in [Si può inviare una campagna senza approvazione?](https://supporto.unipiazza.it/it/articles/61971-inviare-una-campagna-senza-approvazione) [[inviare-una-campagna-senza-approvazione]].
 
 **Quanto ci vuole per approvare le campagne?**
 Dopo il controllo del team, anche Meta approva il messaggio. Possono volerci pochi minuti o diverse ore, in base allo "stato di salute" del tuo numero WhatsApp. Se Meta lo rifiuta, aprendo la campagna vedi **Rifiutata da Meta**, con il motivo quando Meta lo indica. Correggi il testo e rimandala, ripasserà dal nostro team e da Meta. Se il motivo non c'è o non ti è chiaro, scrivici e ti aiutiamo noi.

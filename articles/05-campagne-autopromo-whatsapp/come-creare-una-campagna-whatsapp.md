@@ -20,8 +20,8 @@ keywords:
   - rifiutata da meta
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-12'
+last_synced: '2026-12-12'
 ---
 
 Hai collegato il tuo numero e in **Impostazioni** vedi **WhatsApp è pronto**? Allora sei pronto anche per la tua prima campagna WhatsApp, il canale che i tuoi clienti aprono di più 📲 Ti accompagniamo passo passo, dal nome all'invio.
@@ -70,7 +70,7 @@ Finché una regola non è rispettata, il Gestionale non ti lascia inviare la cam
 
 ## Cosa succede dopo la richiesta
 
-🧑‍💻 **Il nostro team la controlla**<br>Un consulente Unipiazza controlla testi, contenuto, destinatari e orario, dal lunedì al venerdì dalle 9:00 alle 18:00. Finché non l'ha controllata, la campagna non parte. Ti avvisiamo appena abbiamo finito.
+🧑‍💻 **Il nostro team la controlla**<br>Un consulente Unipiazza controlla testi, contenuto, destinatari e orario, anche nel weekend. Dal lunedì al venerdì di solito bastano pochi minuti, il sabato e la domenica qualche ora. Finché non l'ha controllata, la campagna non parte. Ti avvisiamo appena abbiamo finito.
 
 ✅ **Poi la approva Meta**<br>Dopo il nostro controllo anche Meta approva il messaggio. Possono volerci pochi minuti o diverse ore, in base allo "stato di salute" del tuo numero WhatsApp. Se hai scelto **Inviala subito**, la campagna parte appena arriva l'approvazione. Se l'hai programmata, parte all'orario che hai scelto, sempre che Meta l'abbia approvata in tempo.
 

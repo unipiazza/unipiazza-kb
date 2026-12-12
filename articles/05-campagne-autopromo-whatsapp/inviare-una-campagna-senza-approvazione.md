@@ -19,8 +19,8 @@ keywords:
 sort: 1
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-12'
+last_synced: '2026-12-12'
 ---
 
 Hai finito la tua campagna e vuoi mandarla subito, senza aspettare nessuno? Per ora non si può. Ogni campagna, Marketing o WhatsApp, passa dal controllo di un consulente Unipiazza prima di arrivare ai tuoi clienti. È un passaggio in più, ma ti evita refusi, destinatari sbagliati e orari poco felici. 😉
@@ -37,7 +37,7 @@ Quando premi **Programma invio** si apre la finestra **Vuoi inviare la campagna?
 
 ## Cosa succede dopo
 
-**1. Il team la controlla**<br>Un consulente Unipiazza guarda testi, immagine, destinatari e orario. Il team lavora dal lunedì al venerdì, dalle 9:00 alle 18:00, e finché non ha finito la campagna non parte.
+**1. Il team la controlla**<br>Un consulente Unipiazza guarda testi, immagine, destinatari e orario. Il team controlla le campagne anche nel weekend. Dal lunedì al venerdì di solito bastano pochi minuti, il sabato e la domenica qualche ora. Finché non ha finito la campagna non parte.
 
 **2. Parte quando hai deciso tu**<br>Se nell'**Orario di invio** avevi scelto **Invia subito**, la campagna parte appena il team la approva. Se l'avevi programmata, una volta approvata parte da sola il giorno e all'ora che hai scelto. Se il controllo finisce dopo l'orario che avevi scelto, una campagna Marketing parte subito, appena approvata.
 

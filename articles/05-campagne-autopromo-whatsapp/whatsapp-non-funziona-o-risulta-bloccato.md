@@ -25,8 +25,8 @@ keywords:
 sort: 12
 is_featured: false
 locale: it
-updated_at: '2026-11-23'
-last_synced: '2026-11-23'
+updated_at: '2026-12-12'
+last_synced: '2026-12-12'
 ---
 
 Hai collegato WhatsApp ma qualcosa non va? La scelta **WhatsApp** è grigia, la campagna non parte, oppure i clienti non ricevono i messaggi. Niente panico, quasi sempre è una di queste situazioni e si sistema in fretta 😊
@@ -53,7 +53,7 @@ Meta ti fa scrivere a un numero massimo di clienti diversi ogni 24 ore (si parte
 
 Ogni campagna WhatsApp passa prima dal nostro controllo e poi dall'approvazione di Meta. Nell'elenco delle campagne vedi a che punto è.
 
-🕐 **In revisione dal team**<br>La sta controllando un consulente Unipiazza, dal lunedì al venerdì dalle 9:00 alle 18:00.
+🕐 **In revisione dal team**<br>La sta controllando un consulente Unipiazza, anche nel weekend. Dal lunedì al venerdì di solito bastano pochi minuti, il sabato e la domenica qualche ora.
 
 🕐 **In approvazione da Meta**<br>Ora tocca a Meta. Possono volerci pochi minuti, di solito non più di 24 ore.
 

@@ -23,8 +23,8 @@ keywords:
 sort: 1
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-12'
+last_synced: '2026-12-12'
 ---
 
 Hai appena mandato la campagna e ti accorgi di un refuso nell'oggetto, o di una data sbagliata nella promo? Capita a tutti 😅 Finché la campagna non è partita puoi riportarla in bozza, sistemarla e rimandarla.
@@ -38,7 +38,7 @@ In alto trovi **Dove si trova la tua campagna**, la linea con i passaggi che la 
 ![La pagina di una campagna approvata dal team, con la linea "Dove si trova la tua campagna" e il bottone "Riporta in bozza"](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/70971_StatoCampagna-Timeline.png)
 
 1. 📤 **Mandata al team**, con il giorno e l'ora in cui l'hai mandata.
-2. 🔍 **Revisione del team**. Un consulente Unipiazza controlla testo, destinatari e orario, dal lunedì al venerdì dalle 9 alle 18. Quando ha finito vedi il giorno e l'ora in cui l'ha approvata.
+2. 🔍 **Revisione del team**. Un consulente Unipiazza controlla testo, destinatari e orario, anche nel weekend. Dal lunedì al venerdì di solito bastano pochi minuti, il sabato e la domenica qualche ora. Quando ha finito vedi il giorno e l'ora in cui l'ha approvata.
 3. 🗓️ **Programmata**, con il giorno e l'ora in cui parte.
 4. ✅ **Inviata**.
 
