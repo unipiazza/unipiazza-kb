@@ -41,6 +41,8 @@ Puoi mandare fino a **3 messaggi** per ogni pagina.
 
 3️⃣ **Chi lo riceve**<br>Se la pagina è aperta a tutti, per il secondo e il terzo messaggio scegli se mandarlo a **tutti** o **solo ai nuovi clienti**. Così chi era già cliente non riceve un benvenuto che non ha senso. Se la pagina è solo per i nuovi clienti, questa scelta non c'è.
 
+![Il passo Messaggi di una Pagina Promo, con tre messaggi, i tempi di attesa e i canali di invio](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/74851_Messaggi-Pagina.jpg)
+
 Per aggiungere un messaggio premi **Aggiungi un altro messaggio**. Per cambiarne uno premi **Modifica il messaggio**.
 
 ⏳ **Il promemoria di scadenza**<br>Se la tua Promo dà una promozione con una scadenza, il Gestionale manda anche un promemoria due giorni prima della scadenza. Lo riceve chi non ha ancora usato la promozione e ha dato il consenso alle promozioni.

@@ -38,6 +38,8 @@ Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Oli
 
 **3. Parti da un esempio**<br>Trovi esempi già pronti per la tua attività, per esempio "Sconto per i nuovi clienti" o "Nuova apertura". Scegline uno e premi **Usa questo esempio**, oppure premi **Crea da zero**.
 
+![La schermata Crea pagina con i quattro tipi, gli esempi pronti e l'anteprima della pagina sul telefono](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/74850_Crea-Pagina-Tipi.jpg)
+
 **4. Dai un nome alla pagina**<br>Rispondi a **Quale nome darai a questa pagina?**. Il nome serve a te per ritrovarla nell'elenco e da lì nasce anche l'indirizzo della pagina.
 
 **5. Dì a Olivia cosa vuoi offrire**<br>Se sei partito da un esempio, la richiesta per Olivia è già scritta e la puoi cambiare. Lei prepara titolo, testo e primo messaggio. Con **Crea da zero** salti questo passaggio e scrivi tutto tu.
@@ -49,6 +51,8 @@ Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Oli
 ## I passi dell'editor
 
 I passi cambiano un po' da un tipo all'altro. Per **Promo** e **File da scaricare** sono sette, per **Evento** e **Prodotti** sei.
+
+![L'editor di una Pagina, con i passi a sinistra e l'anteprima sul telefono a destra](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/74850_Editor-Pagina.jpg)
 
 ### Cosa riceve il cliente (Promo e File da scaricare)
 
