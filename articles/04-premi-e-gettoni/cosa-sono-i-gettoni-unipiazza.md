@@ -8,8 +8,8 @@ description: I gettoni Unipiazza rappresentano un innovativo sistema di punti fe
 status: published
 written_by: 2961
 locale: it
-updated_at: '2023-12-27'
-last_synced: '2026-06-10'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 I gettoni Unipiazza sono il cuore della fedeltà dei tuoi clienti. Ogni volta che spendono 1 euro da te, guadagnano 10 gettoni. Più gettoni hanno, più premi possono prendere. E questo li fa venire più spesso nel tuo locale e spendere di più.

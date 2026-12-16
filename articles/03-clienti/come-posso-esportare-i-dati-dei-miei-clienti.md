@@ -11,8 +11,8 @@ keywords: []
 sort: 13
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 Scaricare la lista dei clienti dal tuo gestionale Unipiazza è semplice e veloce. Segui questi passaggi per ottenere i dati in formato Excel o CSV.
@@ -23,20 +23,32 @@ Una volta effettuato l'accesso al tuo gestionale da [partner.unipiazza.it](https
 
 ![Lista clienti con il pulsante Scarica lista in alto a destra](https://up-kb-assets.s3.eu-west-3.amazonaws.com/03-clienti/41054_ListaClienti.jpg)
 
-**2. Scegli il formato del file**
+**2. Scegli cosa scaricare**
 
-Una volta cliccato su "Scarica lista", si aprirà una finestra che ti permette di scegliere il formato del file in cui vuoi esportare i dati.
+Si apre la finestra **Cosa vuoi scaricare?**, con fino a tre scelte. Accanto a ognuna vedi quanti clienti contiene.
+
+- **La lista che stai guardando:** c'è quando nella tabella hai scelto una lista, dei filtri o una ricerca. Vedi il nome della lista e i filtri, oppure la parola che hai cercato. È la scelta di partenza.
+- **I clienti selezionati:** c'è solo se hai spuntato dei clienti, ed è la scelta di partenza. Con dei clienti selezionati trovi anche il bottone **Scarica selezionati** nella barra sopra la tabella, accanto ad **Aggiungi ad una lista**.
+- **Tutti i clienti:** c'è sempre. Se è l'unica scelta, al posto delle opzioni leggi "Scarichi tutti i tuoi" e il numero dei clienti.
+
+**3. Scegli il formato del file**
+
+Sotto le scelte, in **Formato del file**, scegli come ricevere i dati.
 
 - **Excel (.xls):** per lavorare sui dati con Microsoft Excel o programmi simili.
 - **CSV (.csv):** per utilizzare i dati con altri software o strumenti di analisi.
 
 ![Finestra Scarica lista clienti con i formati Excel e CSV](https://up-kb-assets.s3.eu-west-3.amazonaws.com/03-clienti/40695_ScaricaLista-Modal.jpg)
 
-**3. Ricevi il file via email**
+**4. Ricevi il file via email**
 
-Appena scegli il formato ti mandiamo il file all'email con cui entri nel Gestionale, e nella finestra compare **Lista inviata via email!**. Il file contiene la lista completa dei tuoi clienti. Se non lo vedi, guarda anche nella posta indesiderata.
+Premi **Scarica**. Nella finestra compare **Lista in arrivo via email** e ti diciamo cosa sta partendo, per esempio il nome della lista e quanti clienti contiene. Il file arriva all'email con cui entri nel Gestionale. Se non lo vedi, guarda anche nella posta indesiderata.
 
-Controlla la tua casella di posta per scaricare il file con la lista dei tuoi clienti e utilizzarlo per sfruttare il tuo programma Unipiazza al meglio!
+Controlla la tua casella di posta per scaricare il file e utilizzarlo per sfruttare il tuo programma Unipiazza al meglio!
+
+**E i Wallet e le GiftCard?**
+
+Si scaricano a parte. Vai in **Wallet**, premi **Scarica** in alto a destra, accanto ad **Attiva nuova GiftCard**, e scegli Excel o CSV. Il file arriva via email e contiene due tabelle una sotto l'altra, **GiftCard da riscattare** e **Wallet attivati**, con le stesse colonne che vedi nella pagina. In Excel stanno sullo stesso foglio, in CSV nello stesso file. Se vedi il bottone grigio, scrivici e ti aiutiamo.
 
 **Ti serve anche lo storico delle azioni?**
 

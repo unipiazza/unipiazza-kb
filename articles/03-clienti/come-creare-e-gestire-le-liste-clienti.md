@@ -16,8 +16,8 @@ keywords:
 sort: 19
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 Fino a oggi potevi contare solo sulle liste preimpostate (Nuovi, Vip, Ti seguono, Inattivi, Importati senza visite e Archiviati). Utili, certo, ma predefinite. Da oggi puoi **creare liste personalizzate** su misura per la tua attività, con i criteri che vuoi tu. 🎯
@@ -90,7 +90,7 @@ Le liste manuali non si aggiornano da sole. Per aggiungere altri clienti ripeti 
 
 ## Come eliminare una lista
 
-Seleziona la lista dal menu a tendina in Lista clienti e premi il bottone rosso **Elimina lista**, poi conferma con **Elimina**. I clienti restano nel Gestionale, sparisce solo il gruppo. Le liste preimpostate non si eliminano, al massimo le riporti ai valori di partenza dalle Impostazioni.
+Seleziona la lista dal menu a tendina in Lista clienti e premi il bottone rosso **Elimina lista**, poi conferma con **Elimina**. I clienti restano nel Gestionale, sparisce solo il gruppo. Se la lista è usata da una Campagna email o WhatsApp che deve ancora partire, il Gestionale non la elimina. Ti dice quali Campagne la stanno usando e cosa fare. Le liste preimpostate non si eliminano, al massimo le riporti ai valori di partenza dalle Impostazioni.
 
 ---
 

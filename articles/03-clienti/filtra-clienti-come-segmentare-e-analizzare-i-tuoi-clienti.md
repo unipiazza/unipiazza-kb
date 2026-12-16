@@ -15,8 +15,8 @@ keywords:
 sort: 0
 is_featured: false
 locale: it
-updated_at: '2026-12-01'
-last_synced: '2026-12-01'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 Immagina di avere una lente d'ingrandimento puntata sulla tua lista clienti. In pochi secondi scopri chi spende di più, chi non torna da mesi, chi compie gli anni la prossima settimana. Il nuovo strumento **Filtra Clienti** ti dà esattamente questo. 🔍
@@ -60,6 +60,7 @@ Nella lista compare il bottone **Salva lista**, per tenere il gruppo a portata d
 - **Compleanno**: Inserito, Nei prossimi 7 giorni oppure Scegli le date (dal giorno al giorno)
 - **Età**: minimo e massimo
 - **Data di iscrizione**: dal giorno al giorno, con il calendario
+- **Origine**: come si è iscritto il cliente. Scegli tra Inseriti a mano, App, Importati, Servizi esterni (API), Web, Chiosco, Invita un amico, GiftCard e Community Unipiazza. Sono le stesse voci del grafico **Provenienza** in Analisi Clienti
 - **Nota del cliente**: cerca una parola nelle note
 
 **📣 Campagne**

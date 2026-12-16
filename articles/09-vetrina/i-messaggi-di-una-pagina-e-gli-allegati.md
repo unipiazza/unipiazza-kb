@@ -1,5 +1,5 @@
 ---
-article_id:
+article_id: 74851
 collection_id: 7200
 collection: 🏪 Vetrina
 title: I messaggi di una Pagina e gli allegati
@@ -24,10 +24,10 @@ keywords:
 is_featured: false
 locale: it
 updated_at: '2026-12-16'
-last_synced:
+last_synced: '2026-12-16'
 ---
 
-Quando qualcuno partecipa a una Pagina, i messaggi partono da soli. Li scrivi una volta, nel passo **Messaggi** dell'editor, e poi non ci pensi più. Se Olivia ha preparato la bozza della pagina, trovi già i testi pronti da rileggere. Per creare la pagina parti da [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/NEW-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
+Quando qualcuno partecipa a una Pagina, i messaggi partono da soli. Li scrivi una volta, nel passo **Messaggi** dell'editor, e poi non ci pensi più. Se Olivia ha preparato la bozza della pagina, trovi già i testi pronti da rileggere. Per creare la pagina parti da [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/74850-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
 
 I messaggi arrivano per **email**, **notifica dell'app** e **RCS**, a seconda di cosa è raggiungibile per quel cliente. Sugli RCS trovi tutto in [Cosa sono gli RCS e come funzionano con Unipiazza?](https://supporto.unipiazza.it/it/articles/43309-cosa-sono-gli-rcs) [[cosa-sono-gli-rcs]].
 
@@ -42,6 +42,8 @@ Puoi mandare fino a **3 messaggi** per ogni pagina.
 3️⃣ **Chi lo riceve**<br>Se la pagina è aperta a tutti, per il secondo e il terzo messaggio scegli se mandarlo a **tutti** o **solo ai nuovi clienti**. Così chi era già cliente non riceve un benvenuto che non ha senso. Se la pagina è solo per i nuovi clienti, questa scelta non c'è.
 
 Per aggiungere un messaggio premi **Aggiungi un altro messaggio**. Per cambiarne uno premi **Modifica il messaggio**.
+
+⏳ **Il promemoria di scadenza**<br>Se la tua Promo dà una promozione con una scadenza, il Gestionale manda anche un promemoria due giorni prima della scadenza. Lo riceve chi non ha ancora usato la promozione e ha dato il consenso alle promozioni.
 
 ## Pagine Evento e Prodotti
 
@@ -93,7 +95,7 @@ Puoi modificare i messaggi quando vuoi.
 
 🕒 **Attese, "Chi lo riceve", messaggi aggiunti o tolti**<br>Valgono solo per chi partecipa da quel momento in poi.
 
-Per vedere quanti hanno ricevuto e aperto ogni messaggio, e quanti hanno aperto l'allegato, leggi [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/NEW-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
+Per vedere quanti hanno ricevuto e aperto ogni messaggio, e quanti hanno aperto l'allegato, leggi [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/74852-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
 
 Ti blocchi a metà strada? Scrivici su WhatsApp al **388 8665987**, siamo qui per aiutarti! 😊
 

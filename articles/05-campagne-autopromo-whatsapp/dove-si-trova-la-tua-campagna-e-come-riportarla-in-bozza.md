@@ -20,11 +20,15 @@ keywords:
   - approvata dal team
   - duplica campagna
   - elimina campagna
+  - campagna non inviata
+  - campagna non completata
+  - limite Meta
+  - lista in uso
 sort: 1
 is_featured: false
 locale: it
-updated_at: '2026-12-12'
-last_synced: '2026-12-12'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 Hai appena mandato la campagna e ti accorgi di un refuso nell'oggetto, o di una data sbagliata nella promo? Capita a tutti 😅 Finché la campagna non è partita puoi riportarla in bozza, sistemarla e rimandarla.
@@ -95,6 +99,36 @@ Nel menu ⋮ trovi anche altre azioni.
 - 🗑️ **Elimina**: cancella la campagna, che quindi non parte più. Le campagne già inviate non si possono eliminare. Quelle WhatsApp si possono eliminare solo finché sono in bozza o in revisione dal team.
 - 🔗 **Condividi**: copia il link pubblico di una campagna inviata, da mandare o pubblicare sui social. C'è solo per le campagne mandate a **Tutti i clienti** e non per le WhatsApp.
 
+## E se la campagna non riesce a partire?
+
+Se all'ora dell'invio qualcosa non va, la campagna non resta ferma in silenzio. Nella sua pagina leggi **cosa è successo e cosa fare**. Se il problema riguarda la lista o i destinatari, ricevi anche una notifica nel Gestionale e un'email. Ci sono due casi.
+
+🔴 **Non inviata**<br>Nessun cliente l'ha ricevuta. Nella pagina leggi **Non è partita** e il motivo. Premi **Riporta in bozza**, correggi destinatari e orario, poi rimandala. Se non ti serve più, puoi anche **eliminarla**.
+
+🟠 **Non completata**<br>Qualche cliente potrebbe averla già ricevuta, quindi non puoi né modificarla né eliminarla. Nella pagina leggi **Invio non completato**. Ce ne occupiamo noi, ma se vuoi chiederci a che punto siamo scrivici dalla chat del Gestionale.
+
+I motivi più comuni sono questi.
+
+📋 **La lista non è più utilizzabile**<br>È vuota, è stata eliminata o non è più disponibile per la campagna.
+
+👥 **Nessuno poteva riceverla**<br>Con i destinatari e la lingua che hai scelto non c'era nessun cliente a cui mandarla.
+
+📵 **Nessun numero valido, nelle campagne WhatsApp**<br>Nessuno dei numeri scelti può ricevere messaggi WhatsApp. Controlla i numeri di telefono dei clienti della lista.
+
+🛠️ **Un problema tecnico**<br>Il servizio di invio si è fermato o ha rifiutato la campagna. Il team Unipiazza viene avvisato in automatico.
+
+Se il problema è solo temporaneo, per le campagne email il sistema riprova da solo per circa un'ora, e chi l'ha già ricevuta non la riceve di nuovo.
+
+⚠️ **Una lista usata da una campagna non si elimina**<br>Finché una campagna email o WhatsApp che deve ancora partire usa una lista, il Gestionale non te la fa eliminare e ti dice quali campagne la usano.
+
+## Il limite giornaliero di Meta (campagne WhatsApp)
+
+Meta mette un limite ai messaggi WhatsApp che un numero può mandare in un giorno. Se lo hai già raggiunto, puoi trovare la campagna in due modi.
+
+🔁 **Riproviamo noi**<br>Se ci sono altri invii previsti, nella pagina leggi quando la campagna riprova in automatico.
+
+🛑 **Non inviata, limite di Meta**<br>Se non ci sono altri invii previsti, nessun cliente l'ha ricevuta. Riportala in bozza e scegli un altro giorno. **Riporta in bozza** funziona anche se l'orario che avevi scelto è già passato. Quando la rimandi, il messaggio passa di nuovo dall'approvazione di Meta.
+
 ---
 
-E se l'orario è passato ma la campagna non risulta inviata? Dopo 15 minuti nella pagina compare l'avviso **Non è partita**. Puoi riportarla in bozza e riprogrammarla, oppure scriverci dalla chat del Gestionale (il pulsante in basso a destra) o su WhatsApp al **388 8665987**. Siamo qui per aiutarti! 😊
+E se l'orario è passato ma la campagna non risulta inviata e non vedi nessuno di questi avvisi? Dopo 15 minuti nella pagina compare **Non è partita**. Puoi riportarla in bozza e riprogrammarla, oppure scriverci dalla chat del Gestionale (il pulsante in basso a destra) o su WhatsApp al **388 8665987**. Siamo qui per aiutarti! 😊

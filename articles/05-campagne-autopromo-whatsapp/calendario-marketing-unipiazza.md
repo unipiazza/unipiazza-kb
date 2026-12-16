@@ -4,7 +4,7 @@ collection_id: 7182
 collection: "📢 Campagne, Automazioni e Whatsapp"
 title: "Il Calendario Eventi: trova l'occasione giusta per la tua prossima campagna"
 slug: calendario-marketing-unipiazza
-description: "93 date e ricorrenze selezionate per locali e negozi italiani: festività, giornate mondiali, eventi sportivi e culturali. Ogni occasione è già pronta con idee di campagna."
+description: "Date e ricorrenze del 2026 e del 2027 scelte per locali e negozi italiani: festività, giornate mondiali, eventi sportivi e culturali. Ogni occasione è già pronta con idee di campagna."
 status: published
 written_by: 2961
 keywords:
@@ -16,8 +16,8 @@ keywords:
 sort: 4
 is_featured: false
 locale: it
-updated_at: '2026-06-16'
-last_synced: '2026-06-16'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 Quante volte hai pensato "dovevo fare una promozione per quella ricorrenza" ma te ne sei accorto tardi? Il **Calendario Eventi** risolve esattamente questo. Trovi le occasioni già selezionate per te, con suggerimenti di campagna pronti all'uso e un collegamento diretto a Olivia per creare il contenuto in pochi secondi. 📅
@@ -28,12 +28,14 @@ Trovi il calendario nella sezione **Campagne** del tuo Gestionale Unipiazza.
 
 ![Vista mensile del Calendario Eventi con le ricorrenze evidenziate](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/61974_Calendario-VistaMensile.jpg)
 
-Il calendario raccoglie **93 date e ricorrenze** scelte appositamente per locali e negozi italiani:
+Il calendario raccoglie le date e le ricorrenze del **2026 e del 2027**, scelte appositamente per locali e negozi italiani. È lo stesso calendario che trovi su calendario.unipiazza.it, e lo usa anche Olivia quando ti consiglia un'occasione. Dentro trovi:
 
 - 🎉 Festività nazionali (Festa della Repubblica, Natale, Pasqua…)
 - 🌍 Giornate mondiali (Giornata della Bicicletta, Giornata dell'Ambiente…)
 - ⚽ Grandi eventi sportivi (Mondiali, Europei…)
 - 🎭 Ricorrenze culturali e stagionali (Primo giorno d'Estate, Festa della Musica…)
+
+Gli eventi che durano più giorni compaiono su ogni giorno che coprono, anche a cavallo di due anni. Ogni occasione ha un livello, **Imperdibile**, **Occasione** o **Curiosità**, per capire subito quali vale la pena sfruttare.
 
 Puoi navigare il calendario per **Mese**, **Settimana** o **Giorno**.
 
@@ -42,13 +44,13 @@ Puoi navigare il calendario per **Mese**, **Settimana** o **Giorno**.
 Premi il bottone **"Aggiungi a calendario"** in alto a destra per importare tutte le date nel tuo calendario (Google Calendar, Apple Calendar, Outlook e simili):
 
 **1. File scaricato**
-Il Gestionale scarica un file `.ics` con tutti gli eventi.
+Il Gestionale scarica un file `.ics` con tutti gli eventi dell'anno che stai guardando.
 
 **2. Apri il file**
 Cerca il file nella cartella Download e aprilo: il tuo calendario si apre automaticamente e ti chiede di importare gli eventi.
 
 **3. Conferma l'importazione**
-Premi "Conferma" e tutte le 93 date compaiono nel tuo calendario.
+Premi "Conferma" e tutte le date compaiono nel tuo calendario.
 
 ![Finestra "Aggiungi gli eventi al tuo calendario" con i 3 step di importazione](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/61974_Calendario-AggiungiICS-Modal.jpg)
 

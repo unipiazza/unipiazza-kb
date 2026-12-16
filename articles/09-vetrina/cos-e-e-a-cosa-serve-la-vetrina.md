@@ -8,8 +8,8 @@ description: La Vetrina è la pagina della tua attività dove i clienti si iscri
 status: published
 written_by: 2961
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 La tua Vetrina è la porta d’ingresso del tuo programma fedeltà 🏪 È la pagina della tua attività dove i clienti si iscrivono, scoprono i premi, leggono le novità e controllano quanti gettoni hanno.
@@ -79,6 +79,10 @@ Dalla sezione [Vetrina](https://partner.unipiazza.it/vetrina) del Gestionale sce
 **Fai arrivare i clienti nella tua Vetrina**
 
 Nella stessa pagina del gestionale, sopra gli orari, trovi il riquadro **Condividi la tua Vetrina**. Ci sono il QR Code già pronto, il link da copiare e il tasto per creare volantini, locandine e post. Ti spieghiamo tutto in [Porta i clienti nella tua Vetrina con QR Code, link e volantini](https://supporto.unipiazza.it/it/articles/66239-porta-i-clienti-nella-tua-vetrina-con-qr-code-link-e-volantini).
+
+**Le Pagine, per un'occasione speciale**
+
+Nel menu **Vetrina** trovi anche **Pagine**. Sono pagine web tue per dare una promo, mandare un catalogo o un menu, far prenotare un evento o dei prodotti. Se vuoi, le aggiungi alla Vetrina e i clienti le trovano nella sezione **In evidenza**. Le spieghiamo in [Cosa sono le Pagine e a cosa servono](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
 
 Quindi, mantenere la tua Vetrina aggiornata e completa non solo aiuta i clienti a trovare facilmente le informazioni di cui hanno bisogno, ma può anche aumentare la tua visibilità e attrattività all'interno della piattaforma. Dedica del tempo a ottimizzare la tua Vetrina su Unipiazza e osserva come può fare la differenza nella tua presenza digitale.
 

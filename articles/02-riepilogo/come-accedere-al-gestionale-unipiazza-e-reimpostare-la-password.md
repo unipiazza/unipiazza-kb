@@ -19,8 +19,8 @@ keywords:
 sort: 1
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 Entrare nel tuo Gestionale Unipiazza è questione di pochi secondi, dal computer o dal telefono. Ecco come fare.
@@ -33,7 +33,7 @@ Entrare nel tuo Gestionale Unipiazza è questione di pochi secondi, dal computer
 
 **3. Inserisci la password**<br>Il Gestionale ti saluta per nome. Scrivi la password e premi **Accedi**... e sei dentro!
 
-👋 **È il tuo primo accesso?**<br>Se il tuo profilo non ha ancora una password, il Gestionale te la fa creare subito. Scegline una di almeno 8 caratteri e premi **Crea password**.
+👋 **È il tuo primo accesso?**<br>Se il tuo profilo non ha ancora una password, il Gestionale ti saluta e ti propone di mandarti un link via email. Premi **Inviami il link**, apri l'email (guarda anche nella posta indesiderata) e crea la tua password dal link, di almeno 8 caratteri. Se al tuo profilo non è associata nessuna email, scrivici in chat o su WhatsApp e ti aiutiamo noi.
 
 🔄 **Vedi il nome di un'altra persona?**<br>Premi **Cambia account** e riparti con la tua email o il tuo numero.
 

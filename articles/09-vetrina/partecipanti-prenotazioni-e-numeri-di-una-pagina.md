@@ -1,5 +1,5 @@
 ---
-article_id:
+article_id: 74852
 collection_id: 7200
 collection: 🏪 Vetrina
 title: Partecipanti, prenotazioni e numeri di una Pagina
@@ -22,10 +22,10 @@ keywords:
 is_featured: false
 locale: it
 updated_at: '2026-12-16'
-last_synced:
+last_synced: '2026-12-16'
 ---
 
-La tua Pagina è online. Ora vuoi sapere come sta andando, chi ha partecipato e cosa preparare. Tutto sta nel Gestionale, in **Vetrina** e poi **Pagine**. Se devi ancora crearla, parti da [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/NEW-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
+La tua Pagina è online. Ora vuoi sapere come sta andando, chi ha partecipato e cosa preparare. Tutto sta nel Gestionale, in **Vetrina** e poi **Pagine**. Se devi ancora crearla, parti da [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/74850-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
 
 ## L'elenco delle Pagine
 
@@ -47,7 +47,7 @@ Apri una pagina per vedere i numeri. In alto trovi **Copia il link**, **Modifica
 
 📊 **I numeri**<br>Vedi quanti **partecipanti** o **prenotazioni** hai. Nelle Promo con un vantaggio vedi anche i **premi ritirati**. Negli eventi vedi i **posti presi** e nei Prodotti i **pezzi prenotati**.
 
-🧭 **Da dove arrivano**<br>Vedi da quale link o canale sono arrivati i partecipanti, per esempio Instagram, WhatsApp o una Campagna.
+🧭 **Da dove arrivano**<br>Vedi da quale canale sono arrivati i partecipanti. Chi arriva da un link senza sorgente risulta **Diretto**.
 
 💬 **I messaggi**<br>Per ogni messaggio vedi a quanti è arrivato, su quale canale, quanti l'hanno aperto e, se c'è un allegato, quanti l'hanno aperto.
 
@@ -63,7 +63,7 @@ Nell'elenco **Prenotazioni** vedi per ogni prenotazione il cliente, cosa ha pren
 
 🆕 **Nuova**<br>La prenotazione è arrivata e non è ancora stata ritirata.
 
-✔️ **Ritirata**<br>Il cliente ha ritirato i prodotti. Premi **Ritirata** quando succede. Se ti sbagli, premi **Non ritirata**.
+✔️ **Ritirata**<br>Solo nei Prodotti. Il cliente ha ritirato, e tu premi **Ritirata**. Se ti sbagli, premi **Non ritirata**.
 
 🚫 **Annullata**<br>Premi **Annulla** accanto alla prenotazione e conferma. Il cliente riceve l'avviso di annullamento, e i posti o i pezzi tornano disponibili.
 
@@ -79,7 +79,7 @@ Premi **Scarica i partecipanti** (o **Scarica le prenotazioni**) e confermi. Il 
 
 ## Duplicare, terminare, eliminare
 
-📋 **Duplica**<br>Crei una copia della pagina e si apre l'editor. È il modo giusto per riparti da una pagina che ha funzionato, e anche per cambiare il vantaggio o il tag, che dopo la pubblicazione sono bloccati.
+📋 **Duplica**<br>Crei una copia della pagina e si apre l'editor. È il modo giusto per ripartire da una pagina che ha funzionato, e anche per cambiare il vantaggio o il tag, che dopo la pubblicazione sono bloccati.
 
 ⏹️ **Termina ora**<br>La pagina smette di prendere partecipanti. Chi apre il link vede il testo di fine. In una Promo o in un File, chi ha già partecipato riceve comunque i messaggi che mancano. Nei Prodotti e negli eventi le prenotazioni già fatte restano. Il comando lo trovi nel menu delle altre azioni, solo sulle pagine attive o programmate.
 

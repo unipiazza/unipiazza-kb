@@ -1,5 +1,5 @@
 ---
-article_id:
+article_id: 74849
 collection_id: 7200
 collection: 🏪 Vetrina
 title: Cosa sono le Pagine e a cosa servono
@@ -25,7 +25,7 @@ keywords:
 is_featured: false
 locale: it
 updated_at: '2026-12-16'
-last_synced:
+last_synced: '2026-12-16'
 ---
 
 Hai una promo da far conoscere, un menu da mandare ai clienti o una serata da riempire? Con le **Pagine** crei una pagina web tua, in pochi minuti. Condividi il link e chi partecipa entra nel tuo Programma Fedeltà 🎉
@@ -62,7 +62,7 @@ Chi non è ancora un tuo cliente entra nel tuo Programma Fedeltà e riceve la su
 
 📋 **Entra in una lista che si aggiorna da sola**<br>Puoi usarla per mandare la tua prossima Campagna solo a chi ha partecipato. Trovi tutto in [Come creare e gestire le Liste Clienti](https://supporto.unipiazza.it/it/articles/61968-come-creare-e-gestire-le-liste-clienti) [[come-creare-e-gestire-le-liste-clienti]].
 
-💬 **Riceve i messaggi della pagina**<br>Partono da soli, per email, notifica dell'app e RCS. Li racconta [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/NEW-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
+💬 **Riceve i messaggi della pagina**<br>Partono da soli, per email, notifica dell'app e RCS. Li racconta [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/74851-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
 
 🔔 **Ti avvisa a ogni prenotazione**<br>Ricevi un'email e una notifica nel Gestionale. Il cliente paga da te, al ritiro o il giorno dell'evento.
 
@@ -76,9 +76,9 @@ Scegli tu. Puoi aprire la pagina a **tutti, anche a chi è già cliente**, oppur
 
 ## Da dove si parte
 
-Quando crei una Pagina trovi esempi già pronti per la tua attività, con il tuo logo e i tuoi colori. Se vuoi, **Olivia**, la tua Consulente Fedeltà AI, prepara titolo, testo e primo messaggio. Tu rileggi, cambi quello che vuoi e decidi quando pubblicare. Ti accompagniamo passo passo in [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/NEW-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
+Quando crei una Pagina trovi esempi già pronti per la tua attività, con il tuo logo e i tuoi colori. Se vuoi, **Olivia**, la tua Consulente Fedeltà AI, prepara titolo, testo e primo messaggio. Tu rileggi, cambi quello che vuoi e decidi quando pubblicare. Ti accompagniamo passo passo in [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/74850-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
 
-Dopo la pubblicazione segui partecipanti e prenotazioni come spieghiamo in [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/NEW-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
+Dopo la pubblicazione segui partecipanti e prenotazioni come spieghiamo in [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/74852-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
 
 Hai un dubbio? Scrivici su WhatsApp al **388 8665987**, siamo qui per aiutarti! 😊
 

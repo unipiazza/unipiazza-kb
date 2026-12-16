@@ -15,8 +15,8 @@ keywords:
 sort: 3
 is_featured: false
 locale: it
-updated_at: '2026-11-11'
-last_synced: '2026-11-11'
+updated_at: '2026-12-16'
+last_synced: '2026-12-16'
 ---
 
 Nella sezione "[Analisi Clienti](https://partner.unipiazza.it/clienti/analisi_clienti)", trovi un sacco di informazioni sui tuoi clienti, tipo chi sono e come si comportano. I numeri riguardano tutti i clienti iscritti al tuo programma fedeltà, da quando hai Unipiazza. Accanto a ogni titolo trovi una piccola "i" che spiega come si calcola quel dato.
@@ -33,7 +33,7 @@ Ecco cosa trovi in dettaglio:
 
 ![I grafici Provenienza, Tessera vs App e Clienti contattabili](https://up-kb-assets.s3.eu-west-3.amazonaws.com/03-clienti/28263_AnalisiClienti-Provenienza-Contattabili.jpg)
 
-- **Provenienza:** Da dove arrivano i tuoi iscritti. Per esempio "Chiosco" sono quelli che si sono iscritti dal Chiosco, "Inseriti a mano" quelli che hai aggiunto tu dal gestionale, "Importati" quelli caricati da un tuo file e "Web" quelli iscritti online. "Community Unipiazza" indica i clienti che si erano già iscritti in un'altra attività del circuito prima di venire da te. Vedi solo le voci che hanno almeno un cliente.
+- **Provenienza:** Da dove arrivano i tuoi iscritti. Per esempio "Chiosco" sono quelli che si sono iscritti dal Chiosco, "Inseriti a mano" quelli che hai aggiunto tu dal gestionale, "Importati" quelli caricati da un tuo file e "Web" quelli iscritti online. "Community Unipiazza" indica i clienti che si erano già iscritti in un'altra attività del circuito prima di venire da te. Vedi solo le voci che hanno almeno un cliente. Premi su una voce del grafico e si apre la **Lista clienti** già filtrata per quell'**Origine**, con il filtro evidenziato per un attimo. Così vedi subito chi sono quei clienti.
 - **Tessera vs App:** Percentuale di clienti che hanno solo la tessera, solo l'app Unipiazza, o entrambe.
 - **Clienti contattabili:** Quanti clienti possono ricevere le tue campagne e le Automazioni, perché hanno dato il consenso e hanno almeno un recapito valido. A destra vedi quanti puoi raggiungere con email, messaggio RCS e notifica app. Un cliente può essere raggiungibile su più canali, per questo le percentuali dei canali possono superare il 100%.
 

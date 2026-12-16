@@ -1,5 +1,5 @@
 ---
-article_id:
+article_id: 74850
 collection_id: 7200
 collection: 🏪 Vetrina
 title: Come creare una Pagina passo passo
@@ -25,10 +25,10 @@ keywords:
 is_featured: false
 locale: it
 updated_at: '2026-12-16'
-last_synced:
+last_synced: '2026-12-16'
 ---
 
-Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Olivia scrive la bozza, tu la rileggi, la sistemi e premi **Pubblica**. Se non sai cosa sono le Pagine, parti da [Cosa sono le Pagine e a cosa servono](https://supporto.unipiazza.it/it/articles/NEW-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
+Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Olivia scrive la bozza, tu la rileggi, la sistemi e premi **Pubblica**. Se non sai cosa sono le Pagine, parti da [Cosa sono le Pagine e a cosa servono](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
 
 ## Come si parte
 
@@ -54,7 +54,7 @@ I passi cambiano un po' da un tipo all'altro. Per **Promo** e **File da scaricar
 
 🎁 **Promo**<br>Scegli cosa dai a chi partecipa. Puoi dare una **promozione**, che il cliente trova nella Tessera Fedeltà e mostra in cassa, dei **Gettoni** (da 1 a 10.000) o un importo nel **Wallet** (5€, 10€, 15€, 20€ o 50€), se hai attivato i Wallet. Per la promozione scrivi cosa riceve e per quanti giorni vale dopo che l'ha ricevuta. In **Condizioni**, se vuoi, aggiungi una riga come "Non si somma ad altre promo" (al massimo 80 caratteri).
 
-📖 **File da scaricare**<br>Carichi il file che vuoi mandare, che parte con il primo messaggio. Puoi sostituirlo anche dopo la pubblicazione. Come funzionano gli allegati lo spieghiamo in [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/NEW-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
+📖 **File da scaricare**<br>Carichi il file che vuoi mandare, che parte con il primo messaggio. Puoi sostituirlo anche dopo la pubblicazione. Come funzionano gli allegati lo spieghiamo in [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/74851-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
 
 ### Evento o Prodotti (al posto di quello sopra)
 
@@ -92,7 +92,7 @@ Nelle pagine di **Evento** e **Prodotti** questo passo non c'è. Il tag e la lis
 
 ### Messaggi
 
-I messaggi che partono da soli quando qualcuno partecipa. Li trovi spiegati in [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/NEW-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
+I messaggi che partono da soli quando qualcuno partecipa. Li trovi spiegati in [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/74851-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
 
 ### Durata
 
@@ -110,7 +110,7 @@ I messaggi che partono da soli quando qualcuno partecipa. Li trovi spiegati in [
 
 ## Prima di pubblicare
 
-Premi **Pubblica** (o **Programma**, se la pagina parte un altro giorno) e conferma. Dopo la pubblicazione **il vantaggio, il tag e l'indirizzo non si cambiano più**, perché i clienti li hanno già ricevuti. Tutto il resto lo puoi modificare quando vuoi: testi, foto, date, numero massimo di partecipanti e presenza nella Vetrina. Se ti serve cambiare il vantaggio, **duplica** la pagina e riparti da lì, come spieghiamo in [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/NEW-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
+Premi **Pubblica** (o **Programma**, se la pagina parte un altro giorno) e conferma. Dopo la pubblicazione **il vantaggio, il tag e l'indirizzo non si cambiano più**, perché i clienti li hanno già ricevuti. Tutto il resto lo puoi modificare quando vuoi: testi, foto, date, numero massimo di partecipanti e presenza nella Vetrina. Se ti serve cambiare il vantaggio, **duplica** la pagina e riparti da lì, come spieghiamo in [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/74852-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
 
 💡 Prima di pubblicare, premi **Anteprima** e prova il link dal tuo telefono. È il modo più veloce per accorgerti di un refuso.
 
