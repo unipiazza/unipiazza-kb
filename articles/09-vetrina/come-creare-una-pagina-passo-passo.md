@@ -38,11 +38,13 @@ Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Oli
 
 **3. Parti da un esempio**<br>Trovi esempi già pronti per la tua attività, per esempio "Sconto per i nuovi clienti" o "Nuova apertura". Scegline uno e premi **Usa questo esempio**, oppure premi **Crea da zero**.
 
-**4. Dai un nome alla pagina**<br>Scrivi il nome, che vedi solo tu, e dì a Olivia cosa vuoi offrire. Lei prepara titolo, testo e primo messaggio. Con **Crea da zero** salti questo passaggio e scrivi tutto tu.
+**4. Dai un nome alla pagina**<br>Rispondi a **Quale nome darai a questa pagina?**. Il nome serve a te per ritrovarla nell'elenco e da lì nasce anche l'indirizzo della pagina.
 
-**5. Rileggi i passi dell'editor**<br>Si apre l'editor, con l'anteprima della pagina sul telefono accanto. Ogni passo si apre e si chiude da solo. Premi **Salva e continua** per passare al successivo. Se Olivia ha scritto la bozza, in cima trovi un avviso e il bottone per farle riscrivere tutto da capo.
+**5. Dì a Olivia cosa vuoi offrire**<br>Se sei partito da un esempio, la richiesta per Olivia è già scritta e la puoi cambiare. Lei prepara titolo, testo e primo messaggio. Con **Crea da zero** salti questo passaggio e scrivi tutto tu.
 
-**6. Pubblica**<br>Quando tutti i passi sono completi, il bottone **Pubblica** si accende. Se manca qualcosa, una finestra ti dice cosa e ti porta al passo giusto.
+**6. Rileggi i passi dell'editor**<br>Si apre l'editor, con l'anteprima della pagina sul telefono accanto. Ogni passo si apre e si chiude da solo. Premi **Salva e continua** per passare al successivo. Se Olivia ha scritto la bozza, in cima trovi un avviso e il bottone per farle riscrivere tutto da capo.
+
+**7. Pubblica**<br>Quando tutti i passi sono completi, il bottone **Pubblica** si accende. Se manca qualcosa, una finestra ti dice cosa e ti porta al passo giusto.
 
 ## I passi dell'editor
 
@@ -68,9 +70,9 @@ Scrivi il **Titolo** (80 caratteri), il **Testo** (600 caratteri) e il **Testo d
 
 Nome, cognome ed email ci sono sempre, perché la Tessera Fedeltà, il file e le conferme arrivano per email. Nelle prenotazioni c'è sempre anche il telefono. Gli altri campi li accendi tu, come **Facoltativo** o **Obbligatorio**.
 
-📞 **Telefono**<br>Nelle Promo e nei File parte come obbligatorio, così puoi scrivere al cliente.
+📞 **Telefono**<br>Quando lo accendi parte come obbligatorio, così puoi scrivere al cliente.
 
-🎂 **Data di nascita** e 🏠 **Indirizzo**<br>Utili se vuoi fare un augurio o una consegna.
+🎂 **Data di nascita** e 🏠 **Indirizzo**<br>Li chiedi solo se ti servono.
 
 📝 **Nota per il negozio**<br>Solo nelle prenotazioni. Il cliente la scrive insieme alla prenotazione.
 
@@ -82,7 +84,7 @@ Nome, cognome ed email ci sono sempre, perché la Tessera Fedeltà, il file e le
 
 🔢 **Partecipanti, al massimo**<br>Solo nelle Promo con un vantaggio. Accendi l'interruttore e scegli il numero (di base 100). Quando finiscono, la pagina si chiude.
 
-🏷️ **Tag da aggiungere a chi partecipa**<br>Lo scrive già Olivia o lo ricava dal nome della pagina. Lo vedi accanto al nome del cliente nella Lista clienti.
+🏷️ **Tag da aggiungere a chi partecipa**<br>Nasce dal nome della pagina e lo puoi cambiare finché non pubblichi. Lo vedi accanto al nome del cliente nella Lista clienti.
 
 📋 **Crea una lista automatica**<br>Accesa, crea una lista con tutti i partecipanti, che si aggiorna da sola. Le dai un nome e la usi per la tua prossima Campagna.
 

@@ -64,7 +64,7 @@ Chi non è ancora un tuo cliente entra nel tuo Programma Fedeltà e riceve la su
 
 💬 **Riceve i messaggi della pagina**<br>Partono da soli, per email, notifica dell'app e RCS. Li racconta [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/NEW-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
 
-🔔 **Ti avvisa, se prenota**<br>A ogni prenotazione ricevi un'email e una notifica nel Gestionale. Il cliente paga da te, al ritiro o il giorno dell'evento.
+🔔 **Ti avvisa a ogni prenotazione**<br>Ricevi un'email e una notifica nel Gestionale. Il cliente paga da te, al ritiro o il giorno dell'evento.
 
 ## Chi può partecipare
 
