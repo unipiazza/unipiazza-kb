@@ -15,12 +15,13 @@ keywords:
   - messaggi inviati
   - visite generate
   - incassi
+  - premi ritirati
   - autopromo
 sort: 3
 is_featured: false
 locale: it
-updated_at: '2026-12-16'
-last_synced: '2026-12-16'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Hai acceso le tue Automazioni e ora vuoi sapere se funzionano? I numeri te lo dicono 📊 Per leggerli bene basta ricordare una cosa, cioè che **cambiano in base al premio che hai scelto**.
@@ -72,6 +73,8 @@ Ti mostriamo solo i numeri che hanno senso per il premio attuale. Un numero che 
 🆕 **Invita un amico**<br>Oltre ai messaggi vedi **Amici registrati** (anche prima del loro primo acquisto), **Visite degli amici**, **Incassi dagli amici** e **Premi dati**, che comprende chi ha invitato e gli amici iscritti.
 
 📝 **Recensioni**<br>Vedi **Click sul link**, che ti dice quanti clienti hanno aperto il link. Non conta le recensioni pubblicate davvero. Se hai scelto di ripetere l'invito, ogni invito conta a parte. Lo stesso cliente può quindi comparire più volte nell'elenco, una per ogni invito ricevuto.
+
+🎁 **Premio sbloccato**<br>Vedi Clienti raggiunti, Messaggi aperti e **Premi ritirati**, cioè quanti clienti hanno ritirato un premio entro 7 giorni da un messaggio. Qui **Messaggi aperti** conta i clienti che ne hanno aperto almeno uno, quindi chi li apre tutti e due conta uno. Visite e incassi non ci sono, perché il premio il cliente se l'era già guadagnato con i suoi gettoni. Nella pagina dei risultati confronti il primo messaggio con il promemoria. Trovi tutti i dettagli in [Premio sbloccato](https://supporto.unipiazza.it/it/articles/74874-premio-sbloccato) [[premio-sbloccato]].
 
 ---
 

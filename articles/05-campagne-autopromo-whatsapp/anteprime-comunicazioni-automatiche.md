@@ -13,10 +13,11 @@ keywords:
   - comunicazioni
   - anteprime
   - messaggi
+  - premio sbloccato
 locale: it
 is_featured: false
-last_synced: '2026-12-16'
-updated_at: '2026-12-16'
+last_synced: '2026-12-22'
+updated_at: '2026-12-22'
 ---
 
 Qui trovi i testi già pronti delle comunicazioni automatiche che Unipiazza invia ai tuoi clienti, via **email, notifica dell'app e RCS**. Il formato cambia da un canale all'altro, ma il messaggio è lo stesso. Su RCS il titolo è più corto, perché è scritto apposta per la chat.
@@ -127,6 +128,28 @@ Puoi [personalizzare il messaggio di benvenuto](https://supporto.unipiazza.it/it
 > **Aiuta Bar Centrale a migliorare! 💗**
 >
 > Marco ti è piaciuto il nostro servizio o hai dei suggerimenti da proporci? Lasciaci una recensione su Google per aiutarci a crescere!
+
+---
+
+## 🎁 Premio sbloccato
+
+*Inviato pochi minuti dopo che il cliente ha raggiunto i gettoni per un premio nuovo. Se non c'è un premio successivo, l'ultima frase non compare. Come funziona lo trovi in* [Premio sbloccato](https://supporto.unipiazza.it/it/articles/74874-premio-sbloccato) [[premio-sbloccato]].
+
+> **🎁 Marco, hai sbloccato un premio da Bar Centrale!**
+>
+> Con i tuoi [X] gettoni adesso puoi ritirare [nome del premio]. Chiedilo in cassa, anche alla prossima visita.
+>
+> Se preferisci continuare a raccogliere, ne mancano [X] per [premio successivo].
+
+## ⏰ Promemoria Premio sbloccato
+
+*Inviato se il cliente ha un premio pronto e non viene da un po'. I giorni li scegli tu (di partenza 21).*
+
+> **Marco, il tuo premio ti aspetta 🎁**
+>
+> Hai [X] gettoni da Bar Centrale, abbastanza per [nome del premio]. Passa a trovarci e chiedilo in cassa.
+>
+> Ti mancano solo [X] gettoni per [premio successivo].
 
 ---
 

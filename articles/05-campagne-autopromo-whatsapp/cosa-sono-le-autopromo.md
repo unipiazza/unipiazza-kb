@@ -19,11 +19,12 @@ keywords:
   - recensioni
   - premio
   - promemoria
+  - premio sbloccato
 sort: 3
 is_featured: false
 locale: it
-updated_at: '2026-12-16'
-last_synced: '2026-12-16'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Immagina un collaboratore che non dimentica mai un compleanno, che si accorge quando un cliente non passa da un po' e che ringrazia chi viene per la prima volta. Sono le **[Automazioni](https://partner.unipiazza.it/automazioni)** 🤖 Le imposti una volta sola e da quel momento lavorano da sole, al momento giusto, per ogni cliente.
@@ -34,9 +35,9 @@ Fino a novembre 2026 questa sezione si chiamava **Autopromo**. Le tue impostazio
 
 La sezione **Automazioni** è divisa in due gruppi.
 
-![La sezione Automazioni del Gestionale con i numeri generali e il gruppo Messaggi](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/27453_Automazioni-Elenco.jpg)
+![La sezione Automazioni del Gestionale con i numeri generali e il gruppo Messaggi, dove c'è anche Premio sbloccato](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/27453_Automazioni-Elenco-PremioSbloccato.jpg)
 
-👋 **Messaggi**<br>Mandano solo un messaggio, senza premi da ritirare. Oggi c'è il [Messaggio di benvenuto personalizzato](https://supporto.unipiazza.it/it/articles/70105-messaggio-di-benvenuto-personalizzato).
+👋 **Messaggi**<br>Mandano solo un messaggio, senza regalare promozioni o gettoni. Sono due, il [Messaggio di benvenuto personalizzato](https://supporto.unipiazza.it/it/articles/70105-messaggio-di-benvenuto-personalizzato), per chi si è appena iscritto, e [Premio sbloccato](https://supporto.unipiazza.it/it/articles/74874-premio-sbloccato) [[premio-sbloccato]], che avvisa chi ha già i gettoni per ritirare un premio.
 
 🎁 **Autopromo**<br>Sono le sette Automazioni che premiano i clienti o che chiedono loro una recensione. Trovi Iscrizione, Prima visita, Compleanno, Invita un amico, Recensioni, A rischio e Dormienti.
 

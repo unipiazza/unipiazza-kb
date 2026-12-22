@@ -23,8 +23,8 @@ keywords:
   - rcs
 is_featured: false
 locale: it
-updated_at: '2026-12-16'
-last_synced: '2026-12-16'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Quando qualcuno partecipa a una Pagina, i messaggi partono da soli. Li scrivi una volta, nel passo **Messaggi** dell'editor, e poi non ci pensi più. Se Olivia ha preparato la bozza della pagina, trovi già i testi pronti da rileggere. Per creare la pagina parti da [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/74850-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
@@ -53,7 +53,7 @@ Qui i messaggi sono tre e li decide la pagina. Puoi cambiarne i testi, ma non l'
 
 ✅ **Conferma con il riepilogo**<br>Parte subito, a ogni prenotazione.
 
-⏰ **Promemoria il giorno prima**<br>Ricorda al cliente l'evento o il ritiro. Puoi spegnerlo, ed è l'unico che si può spegnere.
+⏰ **Promemoria il giorno prima**<br>Ricorda al cliente l'evento o il ritiro, e parte il giorno prima alle 18:30. Se la prenotazione arriva quando quell'orario è già passato, il promemoria non parte e il cliente riceve solo la conferma. Puoi spegnerlo, ed è l'unico che si può spegnere.
 
 ❌ **Avviso di annullamento**<br>Parte quando annulli tu una prenotazione. I posti o i pezzi tornano liberi.
 
