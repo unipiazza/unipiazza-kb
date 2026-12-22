@@ -16,8 +16,8 @@ keywords:
   - notifiche bloccate
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Il Gestionale ti avvisa quando succede qualcosa di importante nel tuo programma fedeltà. Un cliente nuovo, una campagna partita, un Booster che sta andando forte... e anche le cose da sistemare. 🔔
@@ -37,6 +37,10 @@ Premi su una notifica e il Gestionale ti porta dritto alla sezione giusta.
 ⭐ **Booster**<br>Quanti clienti lo hanno usato e i risultati finali.
 
 📱 **Dispositivi**<br>Quando un dispositivo chiede di collegarsi al tuo locale e quando viene collegato.
+
+📄 **Prenotazioni**<br>Quando un cliente prenota un posto o un prodotto da una tua [Pagina](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
+
+⭐ **Profilo Google**<br>Quando il collegamento con Google si interrompe e va rifatto per continuare a leggere le recensioni. Ti spieghiamo come in [Come collegare il Profilo Google del tuo locale](https://supporto.unipiazza.it/it/articles/74876-come-collegare-il-profilo-google) [[come-collegare-il-profilo-google]].
 
 ## Le notifiche push
 

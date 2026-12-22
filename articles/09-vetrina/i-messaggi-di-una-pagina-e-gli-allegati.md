@@ -29,7 +29,7 @@ last_synced: '2026-12-22'
 
 Quando qualcuno partecipa a una Pagina, i messaggi partono da soli. Li scrivi una volta, nel passo **Messaggi** dell'editor, e poi non ci pensi più. Se Olivia ha preparato la bozza della pagina, trovi già i testi pronti da rileggere. Per creare la pagina parti da [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/74850-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
 
-I messaggi arrivano per **email**, **notifica dell'app** e **RCS**, a seconda di cosa è raggiungibile per quel cliente. Sugli RCS trovi tutto in [Cosa sono gli RCS e come funzionano con Unipiazza?](https://supporto.unipiazza.it/it/articles/43309-cosa-sono-gli-rcs) [[cosa-sono-gli-rcs]].
+I messaggi arrivano per **email**, **notifica dell'app** e **RCS**, a seconda di cosa è raggiungibile per quel cliente. Per gli RCS serve il numero, quindi li trovi tra i canali solo se nel modulo chiedi il telefono. Sugli RCS trovi tutto in [Cosa sono gli RCS e come funzionano con Unipiazza?](https://supporto.unipiazza.it/it/articles/43309-cosa-sono-gli-rcs) [[cosa-sono-gli-rcs]].
 
 ## Pagine Promo e File da scaricare
 
@@ -63,7 +63,7 @@ Per questi messaggi di servizio non serve il consenso alle promozioni, perché r
 
 Aprendo un messaggio trovi i campi, con l'anteprima accanto.
 
-✉️ **Oggetto**, **Titolo** e **Testo**<br>Il testo lo scrivi come lo leggerà il cliente. Con le variabili lo personalizzi, per esempio con `{{FNAME}}` per il nome del cliente e `{{NOME_SHOP}}` per il nome del tuo locale. Una riga vuota separa i paragrafi.
+✉️ **Oggetto**, **Titolo** e **Testo**<br>Il testo lo scrivi come lo leggerà il cliente. Con le variabili lo personalizzi, per esempio con `{{FNAME}}` per il nome del cliente e `{{NOME_SHOP}}` per il nome del tuo locale. Se la pagina vale per più punti vendita, il cliente legge il nome di quello che ha scelto. Una riga vuota separa i paragrafi.
 
 🖼️ **Immagine**<br>Di base è la copertina della tua Vetrina. Puoi scegliere un'altra foto.
 

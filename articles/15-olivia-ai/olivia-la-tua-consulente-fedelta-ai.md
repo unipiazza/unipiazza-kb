@@ -16,8 +16,8 @@ keywords:
 sort: 0
 is_featured: false
 locale: it
-updated_at: '2026-11-23'
-last_synced: '2026-11-23'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Hai mai voluto una consulente di fidelizzazione sempre a disposizione, che conosce i tuoi dati e ti consiglia in modo concreto? Da oggi ce l'hai. Si chiama **Olivia** ed è la tua Consulente Fedeltà AI, dentro il Gestionale Unipiazza. Legge i dati del tuo locale, ti propone la prossima mossa e lascia sempre a te l'ultima parola. ✨
@@ -65,6 +65,10 @@ Se le chiedi una modifica, ti prepara una scheda con quello che cambia. La modif
 ✅ **Cosa può cambiare**<br>Può accendere o spegnere un'Automazione, cambiare impostazioni come tempi e visite, e aggiornare l'offerta del premio attuale, cioè testo e durata della promozione, gettoni o importo del Wallet.
 
 🚫 **Cosa non può cambiare**<br>Il tipo di premio, i testi dei messaggi, le immagini e i canali. Per questi apri l'Automazione dalla sezione [Automazioni](https://supporto.unipiazza.it/it/articles/27453-cosa-sono-le-autopromo).
+
+## Olivia e le recensioni
+
+Nella sezione **Recensioni** Olivia ti prepara la risposta a ogni recensione Google, con il tono delle tue ultime risposte. Tu la rileggi, la cambi se vuoi e la pubblichi. Ti spieghiamo come in [Come leggere le recensioni Google e rispondere dal Gestionale](https://supporto.unipiazza.it/it/articles/74875-recensioni-google-dal-gestionale) [[recensioni-google-dal-gestionale]].
 
 ## Cosa può creare per te
 

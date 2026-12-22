@@ -19,10 +19,11 @@ keywords:
   - statistiche pagina
   - pagina terminata
   - pagina programmata
+  - più punti vendita
 is_featured: false
 locale: it
-updated_at: '2026-12-16'
-last_synced: '2026-12-16'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 La tua Pagina è online. Ora vuoi sapere come sta andando, chi ha partecipato e cosa preparare. Tutto sta nel Gestionale, in **Vetrina** e poi **Pagine**. Se devi ancora crearla, parti da [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/74850-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
@@ -39,7 +40,7 @@ Qui trovi tutte le tue pagine, divise in **Attive**, **Programmate**, **Bozze** 
 
 ✅ **Attiva**<br>È online e si può partecipare.
 
-🏁 **Terminata**<br>Chi apre il link vede il testo di fine che hai scritto. Una pagina termina quando arriva la data di fine, quando finiscono i partecipanti o i posti, alla fine dell'evento oppure quando premi **Termina ora**.
+🏁 **Terminata**<br>Chi apre il link vede il testo di fine che hai scritto. Una pagina termina quando arriva la data di fine, quando raggiunge il numero massimo di partecipanti, alla fine dell'evento oppure quando premi **Termina ora**. Se in un evento finiscono i posti la pagina resta attiva, ma chi la apre legge "I posti sono finiti" e non può prenotare.
 
 Dal menu di ogni pagina puoi **Copiare il link**, **Duplicare** o **Eliminare**.
 
@@ -47,15 +48,23 @@ Dal menu di ogni pagina puoi **Copiare il link**, **Duplicare** o **Eliminare**.
 
 Apri una pagina per vedere i numeri. In alto trovi **Copia il link**, **Modifica**, **Scarica i partecipanti** (o **Scarica le prenotazioni**) e il menu con le altre azioni.
 
-📊 **I numeri**<br>Vedi quanti **partecipanti** o **prenotazioni** hai. Nelle Promo con un vantaggio vedi anche i **premi ritirati**. Negli eventi vedi i **posti presi** e nei Prodotti i **pezzi prenotati**.
+📊 **I numeri**<br>Vedi quanti **partecipanti** o **prenotazioni** hai e, nelle Promo e nei File da scaricare, quanti sono nuovi clienti. Nelle Promo con un vantaggio vedi anche i **premi ritirati**. Negli eventi vedi i **posti presi** e nei Prodotti i **pezzi prenotati**.
 
 🧭 **Da dove arrivano**<br>Vedi da quale canale sono arrivati i partecipanti. Chi arriva da un link senza sorgente risulta **Diretto**.
 
-💬 **I messaggi**<br>Per ogni messaggio vedi a quanti è arrivato, su quale canale, quanti l'hanno aperto e, se c'è un allegato, quanti l'hanno aperto.
+💬 **I messaggi**<br>Per ogni messaggio vedi quanti ne sono partiti, quanti sono stati aperti e, se c'è un allegato, quanti l'hanno aperto.
+
+## Se la pagina vale per più punti vendita
+
+Con **Tutti** selezionati nel menu in alto vedi i numeri di tutti i locali della pagina insieme. In **Per punto vendita** li confronti, e con il filtro **Punto vendita** ne guardi uno alla volta. Se nel menu in alto hai scelto un solo locale, vedi solo i suoi.
+
+🔗 **Link e QR**<br>Il link corto è uno solo e il cliente sceglie il suo punto vendita nel modulo. Sotto trovi l'indirizzo e il QR Code di ogni locale, da stampare per la cassa.
+
+🔒 **Se alcuni locali non li gestisci tu**<br>Puoi vedere la pagina e duplicarla, ma non modificarla né terminarla. Per farlo serve chi gestisce tutti i suoi punti vendita.
 
 ## Promo e File da scaricare: i partecipanti
 
-Nell'elenco **Partecipanti** vedi per ogni persona il nome, se era un **nuovo cliente** o **già cliente**, da dove è arrivata, i consensi che ha dato, a che punto sono i suoi messaggi e quando ha partecipato. Nelle Promo vedi anche se il premio è stato **accreditato** o **ritirato**.
+Nell'elenco **Partecipanti** vedi per ogni persona il nome, se era un **nuovo cliente** o **già cliente**, da dove è arrivata, se ha dato il consenso alle promozioni e quando ha partecipato. Sotto il nome trovi i suoi tag. Nelle Promo vedi se il premio è **Da ritirare**, **Ritirato**, **Scaduto** o **Accreditato**. Nei File da scaricare vedi quanti messaggi ha ricevuto.
 
 ![L'elenco Partecipanti di una Pagina Promo, con tipo di cliente, provenienza, consenso e premio](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/74852_Partecipanti.jpg)
 
@@ -77,15 +86,17 @@ Nell'elenco **Prenotazioni** vedi per ogni prenotazione il cliente, cosa ha pren
 
 🎟️ **Posti**<br>Per gli eventi vedi i posti presi. Quando finiscono, la pagina non prende altre prenotazioni.
 
-A ogni prenotazione ricevi un'email e una notifica nel Gestionale. Il cliente paga da te, al ritiro o il giorno dell'evento.
+A ogni prenotazione ricevi un'email e una notifica nel Gestionale. Se la pagina vale per più punti vendita, l'avviso arriva solo a chi gestisce quello scelto dal cliente. Il cliente paga da te, al ritiro o il giorno dell'evento.
+
+☎️ **Il cliente vuole cambiare o annullare?**<br>Non può farlo da solo. Sulla conferma trova il tuo numero di telefono, ti chiama e sei tu ad annullare la prenotazione dall'elenco.
 
 ## Scaricare l'elenco
 
-Premi **Scarica i partecipanti** (o **Scarica le prenotazioni**) e confermi. Il Gestionale prepara l'elenco completo della pagina e ti manda per email il link per scaricarlo quando è pronto.
+Premi **Scarica i partecipanti** (o **Scarica le prenotazioni**) e confermi. Il Gestionale prepara l'elenco completo della pagina e ti manda per email il link per scaricarlo quando è pronto. Se hai scelto un punto vendita, scarichi solo il suo elenco.
 
 ## Duplicare, terminare, eliminare
 
-📋 **Duplica**<br>Crei una copia della pagina e si apre l'editor. È il modo giusto per ripartire da una pagina che ha funzionato, e anche per cambiare il vantaggio o il tag, che dopo la pubblicazione sono bloccati.
+📋 **Duplica**<br>Crei una copia della pagina e si apre l'editor. È il modo giusto per ripartire da una pagina che ha funzionato, e anche per cambiare il vantaggio, il tag o i punti vendita, che dopo la pubblicazione sono bloccati.
 
 ⏹️ **Termina ora**<br>La pagina smette di prendere partecipanti. Chi apre il link vede il testo di fine. In una Promo o in un File, chi ha già partecipato riceve comunque i messaggi che mancano. Nei Prodotti e negli eventi le prenotazioni già fatte restano. Il comando lo trovi nel menu delle altre azioni, solo sulle pagine attive o programmate.
 

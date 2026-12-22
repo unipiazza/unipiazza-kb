@@ -22,10 +22,11 @@ keywords:
   - nuova apertura
   - vetrina
   - link corto
+  - più punti vendita
 is_featured: false
 locale: it
-updated_at: '2026-12-16'
-last_synced: '2026-12-16'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Hai una promo da far conoscere, un menu da mandare ai clienti o una serata da riempire? Con le **Pagine** crei una pagina web tua, in pochi minuti. Condividi il link e chi partecipa entra nel tuo Programma Fedeltà 🎉
@@ -50,11 +51,11 @@ Fa tutto dal telefono, senza scaricare niente.
 
 1️⃣ **Apre la pagina**<br>Da un link che hai condiviso o dal QR Code che trova in negozio.
 
-2️⃣ **Lascia i suoi dati**<br>Compila un modulo breve. Le domande le scegli tu.
+2️⃣ **Lascia i suoi dati**<br>Compila un modulo breve. Le domande le scegli tu. Se la pagina vale per più punti vendita, sceglie anche il suo.
 
-3️⃣ **Riceve il suo premio**<br>Gli arriva subito un'email. Se la pagina dà un vantaggio, poi passa da te a ritirarlo. Se è una prenotazione, riceve la conferma con il riepilogo.
+3️⃣ **Vede subito cosa ha ottenuto**<br>La pagina glielo conferma e gli arriva un'email. Se c'è una promozione, passa da te a ritirarla. I Gettoni e il credito Wallet sono già sul suo saldo. Se è una prenotazione, trova il riepilogo e il tuo numero per cambiarla o annullarla.
 
-Chi non è ancora un tuo cliente entra nel tuo Programma Fedeltà e riceve la sua Tessera Fedeltà. Chi è già cliente partecipa con la stessa email del suo profilo.
+Chi non è ancora un tuo cliente entra nel tuo Programma Fedeltà e riceve la sua Tessera Fedeltà. Chi è già cliente partecipa scrivendo la stessa email del suo profilo, senza fare l'accesso. Se scrive un'altra email ma un numero di telefono che conosciamo già, gli chiediamo di accedere.
 
 ## Cosa succede quando qualcuno partecipa
 
@@ -69,6 +70,10 @@ Chi non è ancora un tuo cliente entra nel tuo Programma Fedeltà e riceve la su
 ## Chi può partecipare
 
 Scegli tu. Puoi aprire la pagina a **tutti, anche a chi è già cliente**, oppure solo ai **nuovi clienti**. Nelle Pagine Promo puoi anche fissare un numero massimo di partecipanti, utile per un omaggio ai primi 100.
+
+## Se hai più punti vendita
+
+Una Pagina può valere per un solo locale o per più locali insieme. Il link corto è uno solo, e il cliente sceglie il suo punto vendita nel modulo. In più ogni punto vendita ha il suo indirizzo e il suo QR Code, comodi da stampare per la cassa. Ti spieghiamo come si imposta in [Come creare una Pagina passo passo](https://supporto.unipiazza.it/it/articles/74850-come-creare-una-pagina-passo-passo) [[come-creare-una-pagina-passo-passo]].
 
 ## Un po' di idee
 

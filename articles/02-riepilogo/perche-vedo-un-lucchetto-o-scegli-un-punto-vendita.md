@@ -18,15 +18,15 @@ keywords:
   - pagina vuota
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Hai aperto una sezione del Gestionale e l'hai trovata con un lucchetto, oppure al posto dei dati c'è solo un invito a scegliere un punto vendita? Tranquillo, non si è rotto niente. Sono due cose diverse e ti spieghiamo come funzionano. 😊
 
 ## Il lucchetto 🔒
 
-Nel menu a sinistra **Abbonamenti**, **Automazioni** e **Booster** possono comparire con un lucchetto davanti. Vuol dire che quella funzione non è inclusa nel tuo pacchetto.
+Nel menu a sinistra **Abbonamenti**, **Automazioni**, **Recensioni** e **Booster** possono comparire con un lucchetto davanti. Vuol dire che quella funzione non è inclusa nel tuo pacchetto.
 
 Puoi aprire la sezione lo stesso. Dentro trovi una pagina che ti racconta cosa potresti fare con quella funzione, con il bottone **Contattaci in chat**. Il Wallet non ha il lucchetto nel menu, ma se non è attivo la sua pagina funziona allo stesso modo e ti invita ad attivarlo.
 
@@ -41,7 +41,7 @@ Se hai più punti vendita e nel menu in alto hai scelto **Tutti**, alcune sezion
 Ecco dove ti succede:
 
 1. **Premi**, che si vedono e si modificano locale per locale.
-2. **Vetrina** e **Impostazioni**.
+2. **Vetrina** e **Impostazioni**. Le [Pagine](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]] invece le vedi anche con **Tutti** selezionati.
 3. **Impostazioni del Wallet**, tranne che nelle catene (vedi sotto).
 4. **Piano & Consumi**, con piano, consumi e fatture.
 5. **Dispositivi**, per generare il codice di collegamento.
@@ -49,7 +49,8 @@ Ecco dove ti succede:
 7. **Calendario eventi**.
 8. **Olivia**, tranne nelle catene che condividono lo stesso programma fedeltà.
 9. **Automazioni**, tranne quando i tuoi locali formano un brand o una catena con le stesse Automazioni.
-10. **Profilo cliente**, dove con **Tutti** selezionati il bottone **Azioni** resta grigio.
+10. **Recensioni**, perché ogni locale ha la sua scheda Google.
+11. **Profilo cliente**, dove con **Tutti** selezionati il bottone **Azioni** resta grigio.
 
 Ti basta scegliere il locale dal menu in alto e la sezione si riempie.
 

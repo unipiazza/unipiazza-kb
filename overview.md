@@ -5,7 +5,7 @@ Aggiorna questo file ogni volta che aggiungi, rimuovi o cambi lo status di un ar
 
 - **Collezioni attive:** 15
 - **Collezioni archivio:** 5
-- **Articoli totali:** 167 in locale, 166 su Customerly (121 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
+- **Articoli totali:** 169 in locale, 168 su Customerly (123 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
 - **Lingua:** `it` (solo italiano)
 - **Sync target:** Customerly via MCP `customerly`
 
@@ -23,7 +23,7 @@ Per audit e issues → vedi `AUDIT-KB.md`.
 | 02-riepilogo | 7179 | Riepilogo | 8 | ✅ |
 | 03-clienti | 7180 | Clienti | 27 | ✅ |
 | 04-premi-e-gettoni | 7181 | Premi e Gettoni | 10 | ✅ |
-| 05-campagne-autopromo-whatsapp | 7182 | Campagne, Automazioni e WhatsApp | 30 | ✅ |
+| 05-campagne-autopromo-whatsapp | 7182 | Campagne, Automazioni e WhatsApp | 32 | ✅ |
 | 06-modelli-campagne | 3911 | Modelli Campagne | 8 | 🙈 tutti draft dal 2026-11-11, collezione nascosta |
 | 07-booster-e-abbonamenti | 7236 | Booster Vendite e Abbonamenti | 4 | ✅ |
 | 08-wallet-e-gift-card | 7199 | Wallet e Gift Card | 5 | ❌ specifiche errate (slot, limiti) |
@@ -171,6 +171,8 @@ Invio campagne email/SMS/WhatsApp, Automazioni, RCS, calendario eventi, statisti
 | 70104 | Come leggere i risultati delle Automazioni | come-leggere-i-risultati-delle-automazioni | published |
 | 70105 | Il Messaggio di benvenuto personalizzato | messaggio-di-benvenuto-personalizzato | published |
 | 74874 | Premio sbloccato, il messaggio per chi ha un premio da ritirare | premio-sbloccato | published (creato il 2026-12-22) |
+| 74875 | Come leggere le recensioni Google e rispondere dal Gestionale | recensioni-google-dal-gestionale | published (creato il 2026-12-22) |
+| 74876 | Come collegare il Profilo Google del tuo locale | come-collegare-il-profilo-google | published (creato il 2026-12-22) |
 | 70276 | Idee di campagna per le feste dell'anno | idee-di-campagna-per-le-feste | published |
 | 25651 | Promuovi le tue GiftCard! | promuovi-le-tue-giftcard | published |
 | 71244 | Perché non riesco a programmare la campagna? | perche-non-riesco-a-programmare-la-campagna | published (creato il 2026-11-21) |
@@ -179,6 +181,8 @@ Invio campagne email/SMS/WhatsApp, Automazioni, RCS, calendario eventi, statisti
 Il 2026-11-25 sono stati aggiornati su Customerly il [[messaggio-di-benvenuto-personalizzato]], le guide su WhatsApp, Automazioni, comunicazioni automatiche e RCS (61919, 61973, 61972, 27453, 63782, 43309) e due guide all'iscrizione dei clienti (30306, 71253). Gli articoli chiariscono il canale WhatsApp automatico del benvenuto, la gratuità dei messaggi di servizio e il costo di WhatsApp sulle altre Automazioni quando si attiva il canale.
 
 Il 2026-12-12 in 27450, 70971, 61971, 61972, 71245 e 70106 la revisione delle campagne non è più «dal lunedì al venerdì dalle 9 alle 18». Il team controlla anche nel weekend, in settimana di solito in pochi minuti e nel weekend in qualche ora, come nel gestionale (PR `unipiazza-web-partner-v2#188`). Gli orari della chat di assistenza (team lun-ven 9-18, articolo 1262) restano quelli.
+
+Il 2026-12-22, con la review su Recensioni e Pagine, sono stati creati e pubblicati 74875 [[recensioni-google-dal-gestionale]] e 74876 [[come-collegare-il-profilo-google]] sulla sezione **Recensioni** del Gestionale, verificati sul codice online di unipiazza-web-partner-v2 e unipiazza-api. Le immagini vengono dalle tavole di #news (`Prodotto/Recensioni 2.0/News Recensioni/img/`), con dati inventati. Aggiornati 27453 (gruppo Pagine, link ufficiale di Google, l'invito alla recensione parte da «Dopo 6 mesi»), 63782, 70104 e 70105, e fuori da questa collezione 71248, 71251 e 61975. Il costo in crediti della bozza di Olivia non è scritto, perché è variabile.
 
 ---
 
@@ -228,7 +232,7 @@ Pagamenti prepagati e gift card digitali. ❌ Specifiche errate: articoli indica
 
 ### 09 — Vetrina · `collection_id: 7200`
 
-Vetrina, QR Code e volantini, vetrina sulla Home del telefono, regolamento del locale, cover chiosco, pacchetto custom. Il 2026-11-09 è stato creato 70112 (regolamento) e aggiornati 28255 (nuova grafica, con screenshot di Panificio Demo) e 66239. Il vecchio articolo sui flyer (42912) è in bozza dal 06/10/2026, sostituito dal 66239. Il 2026-11-20 è stato creato e pubblicato 71235 «Come modificare gli orari di apertura» [[come-modificare-gli-orari-di-apertura]], verificato sul codice di gestionale, sito e app del Chiosco (gli orari decidono anche lo spegnimento automatico del Chiosco). Lo stesso giorno è stato sincronizzato il 28255 con il link al 71235. Review delle funzionalità non coperte in [[review-funzionalita-gestionale-2026-11-20]]. Il 2026-12-16 sono stati creati e pubblicati i quattro articoli sulle **Pagine** (Landing Partner, la novità del 16/12): 74849 [[cosa-sono-le-pagine]], 74850 [[come-creare-una-pagina-passo-passo]], 74851 [[i-messaggi-di-una-pagina-e-gli-allegati]] e 74852 [[partecipanti-prenotazioni-e-numeri-di-una-pagina]]. Sono verificati sul codice di unipiazza-web-partner-v2 e di unipiazza-api, e sul PDF di Tommaso, e sono senza screenshot. Il promemoria dell'evento è descritto solo come «il giorno prima», perché l'editor dice «alle 10» e il backend lo manda alle 18:30. Lo stesso giorno 28255 ha avuto un paragrafo sulle Pagine.
+Vetrina, QR Code e volantini, vetrina sulla Home del telefono, regolamento del locale, cover chiosco, pacchetto custom. Il 2026-11-09 è stato creato 70112 (regolamento) e aggiornati 28255 (nuova grafica, con screenshot di Panificio Demo) e 66239. Il vecchio articolo sui flyer (42912) è in bozza dal 06/10/2026, sostituito dal 66239. Il 2026-11-20 è stato creato e pubblicato 71235 «Come modificare gli orari di apertura» [[come-modificare-gli-orari-di-apertura]], verificato sul codice di gestionale, sito e app del Chiosco (gli orari decidono anche lo spegnimento automatico del Chiosco). Lo stesso giorno è stato sincronizzato il 28255 con il link al 71235. Review delle funzionalità non coperte in [[review-funzionalita-gestionale-2026-11-20]]. Il 2026-12-16 sono stati creati e pubblicati i quattro articoli sulle **Pagine** (Landing Partner, la novità del 16/12): 74849 [[cosa-sono-le-pagine]], 74850 [[come-creare-una-pagina-passo-passo]], 74851 [[i-messaggi-di-una-pagina-e-gli-allegati]] e 74852 [[partecipanti-prenotazioni-e-numeri-di-una-pagina]]. Sono verificati sul codice di unipiazza-web-partner-v2 e di unipiazza-api, e sul PDF di Tommaso, e sono senza screenshot. Il promemoria dell'evento è descritto solo come «il giorno prima», perché l'editor dice «alle 10» e il backend lo manda alle 18:30. Lo stesso giorno 28255 ha avuto un paragrafo sulle Pagine. Il 2026-12-22 i quattro articoli sono stati riallineati al codice online (Pagine su più punti vendita, prenotazioni aperte fino all'orario di fine, posti finiti con la pagina ancora attiva, chi è già cliente partecipa senza accesso, promemoria alle 18:30). Il Wallet è scritto come 5€, 10€, 20€ o 50€, perché i 15€ che l'editor propone vengono rifiutati dall'API alla pubblicazione.
 
 | article_id | Titolo | slug | status |
 |---|---|---|---|

@@ -17,8 +17,8 @@ keywords:
 sort: 3
 is_featured: false
 locale: it
-updated_at: '2026-11-25'
-last_synced: '2026-11-25'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Il primo messaggio che un cliente riceve dopo l'iscrizione è un po' come la stretta di mano all'ingresso 👋 Di partenza ci pensa Unipiazza con un benvenuto standard, che spiega come funziona il programma fedeltà. Se vuoi, puoi sostituirlo con un messaggio scritto da te.
@@ -46,7 +46,7 @@ Premi **Salva e attiva**. Se usi **Disattiva**, i nuovi clienti tornano a riceve
 
 ## Chi lo riceve
 
-Arriva ai nuovi clienti che si iscrivono dal Chiosco, dalla Vetrina web, dall'app o dal Gestionale, e anche ai clienti importati. Non parte per chi arriva dalle integrazioni esterne.
+Arriva ai nuovi clienti che si iscrivono dal Chiosco, dalla Vetrina web, dall'app o dal Gestionale, e anche ai clienti importati. Non parte per chi arriva dalle integrazioni esterne, né per chi si iscrive da una [Pagina](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]], che ha già i suoi messaggi.
 
 Il benvenuto non contiene premi. Se vuoi regalare qualcosa a chi si iscrive, usa l'Automazione **Iscrizione**, che trovi spiegata in [Cosa sono e come funzionano le Automazioni?](https://supporto.unipiazza.it/it/articles/27453-cosa-sono-le-autopromo).
 

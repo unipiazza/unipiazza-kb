@@ -33,13 +33,15 @@ Fino a novembre 2026 questa sezione si chiamava **Autopromo**. Le tue impostazio
 
 ## Cosa trovi nella sezione
 
-La sezione **Automazioni** è divisa in due gruppi.
+La sezione **Automazioni** è divisa in gruppi.
 
 ![La sezione Automazioni del Gestionale con i numeri generali e il gruppo Messaggi, dove c'è anche Premio sbloccato](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/27453_Automazioni-Elenco-PremioSbloccato.jpg)
 
 👋 **Messaggi**<br>Mandano solo un messaggio, senza regalare promozioni o gettoni. Sono due, il [Messaggio di benvenuto personalizzato](https://supporto.unipiazza.it/it/articles/70105-messaggio-di-benvenuto-personalizzato), per chi si è appena iscritto, e [Premio sbloccato](https://supporto.unipiazza.it/it/articles/74874-premio-sbloccato) [[premio-sbloccato]], che avvisa chi ha già i gettoni per ritirare un premio.
 
 🎁 **Autopromo**<br>Sono le sette Automazioni che premiano i clienti o che chiedono loro una recensione. Trovi Iscrizione, Prima visita, Compleanno, Invita un amico, Recensioni, A rischio e Dormienti.
+
+📄 **Pagine**<br>Compare solo se hai una Pagina attiva o programmata, con i messaggi inviati e i partecipanti di ognuna. Qui le controlli e basta. Per cambiare i messaggi premi **Apri la pagina**. Se non sai cosa sono, leggi [Cosa sono le Pagine e a cosa servono](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
 
 Su ogni riga hai tre icone. L'**occhio** ti mostra il messaggio, la **matita** apre la modifica e il **grafico** ti porta ai risultati. In cima alla pagina trovi i numeri generali, e il periodo lo scegli dal menu in alto a destra. Cosa significa ogni numero te lo spieghiamo in [Come leggere i risultati delle Automazioni](https://supporto.unipiazza.it/it/articles/70104-come-leggere-i-risultati-delle-automazioni).
 
@@ -91,6 +93,8 @@ In **Canali di iscrizione** scegli da dove deve arrivare il cliente per ricevere
 
 ![I Canali di iscrizione dell'Automazione Iscrizione](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/27453_Automazione-Iscrizione-Canali.jpg)
 
+Chi si iscrive da una [Pagina](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]] non riceve questo premio, perché la Pagina ha il suo vantaggio e i suoi messaggi.
+
 Iscrizione non manda un messaggio suo, perché al cliente arriva già il messaggio di benvenuto. Il premio lo trova in cassa, sul Chiosco e nell'app.
 
 **Premio consigliato:** Imposta i gettoni ad almeno il 50% del valore del primo premio, così il cliente è invogliato a raggiungerlo con uno o due acquisti. Se il tuo primo premio è a 200 gettoni, regalane 100.
@@ -123,9 +127,11 @@ Se l'amico non si iscrive, puoi mandare un solo promemoria dopo 7, 14 o 30 giorn
 
 Invita i clienti a lasciarti una recensione su Google, Tripadvisor o Facebook. Scegli tu il momento, cioè dopo il ritiro di un premio oppure dopo la visita che preferisci, e quanto aspettare (di partenza 2 ore). Se hai più punti vendita, Recensioni si imposta su ogni singolo locale, perché ognuno ha la sua pagina.
 
-Di partenza ogni cliente riceve l'invito **una sola volta**. Se vuoi richiederlo più avanti, in **Ripeti l'invito** scegli **Dopo 6 mesi** o **Dopo 12 mesi** al posto di **Mai**. Il nuovo invito non parte da solo allo scadere dei mesi. Parte la prima volta che il cliente ritira un premio, o torna da te se hai scelto la visita, dopo quel periodo. Vale anche per chi hai già invitato in passato, compreso chi ha già lasciato una recensione, perché Google, Tripadvisor e Facebook non ci dicono chi l'ha scritta.
+In **Ripeti l'invito** scegli se richiedere la recensione allo stesso cliente **Dopo 6 mesi**, **Dopo 12 mesi** o **Mai**. Se accendi l'Automazione adesso, di partenza trovi **Dopo 6 mesi**. Se l'avevi impostata prima di dicembre 2026 trovi **Mai**, e ogni cliente riceve l'invito una volta sola finché non lo cambi. Il nuovo invito non parte da solo allo scadere dei mesi. Parte la prima volta che il cliente ritira un premio, o torna da te se hai scelto la visita, dopo quel periodo. Vale anche per chi hai già invitato in passato, compreso chi ha già lasciato una recensione, perché Google, Tripadvisor e Facebook non ci dicono con certezza chi l'ha scritta.
 
-In **Dove mandare la recensione** scegli la piattaforma e poi, in **La tua pagina**, il link dove i clienti scrivono la recensione. Con Google basta cercare il nome del tuo locale e il link lo troviamo noi. Con Tripadvisor e Facebook incolli il link della tua pagina. Il link è obbligatorio, e senza link l'Automazione non si salva.
+In **Dove mandare la recensione** scegli la piattaforma e poi, in **La tua pagina**, il link dove i clienti scrivono la recensione. Con Google basta cercare il nome del tuo locale e il link lo troviamo noi. Se hai collegato il Profilo Google usiamo il link ufficiale della tua scheda, e non devi cercare niente. Con Tripadvisor e Facebook incolli il link della tua pagina. Il link è obbligatorio, e senza link l'Automazione non si salva.
+
+Le recensioni che arrivano su Google le leggi nella sezione **Recensioni** del menu, dove rispondi anche con l'aiuto di Olivia. Ti spieghiamo tutto in [Come leggere le recensioni Google e rispondere dal Gestionale](https://supporto.unipiazza.it/it/articles/74875-recensioni-google-dal-gestionale) [[recensioni-google-dal-gestionale]].
 
 **😖 A rischio**
 

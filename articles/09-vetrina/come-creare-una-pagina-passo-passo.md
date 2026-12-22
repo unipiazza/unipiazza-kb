@@ -22,17 +22,18 @@ keywords:
   - qr code pagina
   - link corto
   - olivia
+  - più punti vendita
 is_featured: false
 locale: it
-updated_at: '2026-12-16'
-last_synced: '2026-12-16'
+updated_at: '2026-12-22'
+last_synced: '2026-12-22'
 ---
 
 Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Olivia scrive la bozza, tu la rileggi, la sistemi e premi **Pubblica**. Se non sai cosa sono le Pagine, parti da [Cosa sono le Pagine e a cosa servono](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
 
 ## Come si parte
 
-**1. Apri le Pagine**<br>Nel Gestionale vai su **Vetrina** e poi su **Pagine**. Se hai più punti vendita, scegli prima quello giusto dal menu in alto, perché le Pagine si vedono e si modificano un punto vendita alla volta. Premi **Nuova pagina**.
+**1. Apri le Pagine**<br>Nel Gestionale vai su **Vetrina** e poi su **Pagine**, e premi **Nuova pagina**. Se hai più punti vendita, la pagina parte con quello che hai scelto nel menu in alto, oppure con tutti se hai scelto **Tutti**. Li puoi cambiare nel primo passo dell'editor.
 
 **2. Scegli il tipo**<br>Scegli tra **Promo**, **File da scaricare**, **Evento** e **Prodotti**. A destra vedi come sarà la pagina sul telefono.
 
@@ -50,21 +51,27 @@ Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Oli
 
 ## I passi dell'editor
 
-I passi cambiano un po' da un tipo all'altro. Per **Promo** e **File da scaricare** sono sette, per **Evento** e **Prodotti** sei.
+I passi cambiano un po' da un tipo all'altro. Per **Promo** e **File da scaricare** sono sette, per **Evento** e **Prodotti** sei. Se hai più punti vendita ne trovi uno in più, che viene per primo.
 
 ![L'editor di una Pagina, con i passi a sinistra e l'anteprima sul telefono a destra](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/74850_Editor-Pagina.jpg)
 
+### Punti vendita (solo se ne hai più di uno)
+
+Scegli per quali locali vale la pagina. Il cliente sceglie il suo nel modulo. I messaggi portano il nome di quel locale, e lì vanno anche i Gettoni, il credito Wallet e la prenotazione. Una promozione invece si ritira in tutti i punti vendita della pagina. Dopo la pubblicazione i punti vendita non si cambiano più.
+
+Se togli il locale che hai scelto nel menu in alto, la pagina non compare più nel suo elenco. La ritrovi scegliendo **Tutti** o uno dei punti vendita rimasti.
+
 ### Cosa riceve il cliente (Promo e File da scaricare)
 
-🎁 **Promo**<br>Scegli cosa dai a chi partecipa. Puoi dare una **promozione**, che il cliente trova nella Tessera Fedeltà e mostra in cassa, dei **Gettoni** (da 1 a 10.000) o un importo nel **Wallet** (5€, 10€, 15€, 20€ o 50€), se hai attivato i Wallet. Per la promozione scrivi cosa riceve e per quanti giorni vale dopo che l'ha ricevuta. In **Condizioni**, se vuoi, aggiungi una riga come "Non si somma ad altre promo" (al massimo 80 caratteri).
+🎁 **Promo**<br>Scegli cosa dai a chi partecipa. Puoi dare una **promozione**, che il cliente trova nella Tessera Fedeltà e mostra in cassa, dei **Gettoni** (da 1 a 10.000) o un importo nel **Wallet** (5€, 10€, 20€ o 50€), se hai il Wallet attivo in tutti i punti vendita della pagina. Per la promozione scrivi cosa riceve e per quanti giorni vale dopo che l'ha ricevuta. In **Condizioni**, se vuoi, aggiungi una riga come "Non si somma ad altre promo" (al massimo 80 caratteri).
 
 📖 **File da scaricare**<br>Carichi il file che vuoi mandare, che parte con il primo messaggio. Puoi sostituirlo anche dopo la pubblicazione. Come funzionano gli allegati lo spieghiamo in [I messaggi di una Pagina e gli allegati](https://supporto.unipiazza.it/it/articles/74851-i-messaggi-di-una-pagina-e-gli-allegati) [[i-messaggi-di-una-pagina-e-gli-allegati]].
 
 ### Evento o Prodotti (al posto di quello sopra)
 
-🎟️ **Evento**<br>Scegli la **data**, l'orario (**Dalle** e **Alle**, con l'ora di fine anche del giorno dopo), **Dove** (di base "In negozio"), il **Prezzo a persona** (di base "Gratis"), i **Posti** e le **Persone per prenotazione, al massimo**. Le prenotazioni si chiudono all'orario di inizio, e la pagina risulta terminata all'orario di fine.
+🎟️ **Evento**<br>Scegli la **data**, l'orario (**Dalle** e **Alle**, con l'ora di fine anche del giorno dopo), **Dove** (di base "In negozio"), il **Prezzo a persona** (di base "Gratis"), i **Posti** e le **Persone per prenotazione, al massimo**. Si può prenotare fino all'orario di fine, quando la pagina risulta terminata. Se vuoi chiudere prima le prenotazioni, premi **Termina ora** dal dettaglio della pagina. Con più punti vendita i posti valgono per ciascuno. Se scrivi 20, ogni locale ne ha 20.
 
-🛍️ **Prodotti**<br>Aggiungi i prodotti con **Nome**, **Prezzo**, **Pezzi disponibili** (puoi lasciare senza limite), una **Descrizione** facoltativa, per esempio ingredienti o allergeni, e una foto. Poi scegli il **Ritiro**, cioè da che giorno a che giorno si può ritirare, e i giorni della settimana. In **Prenotazione, almeno** scegli quanto prima si deve prenotare, da "Anche lo stesso giorno" fino a "3 giorni prima".
+🛍️ **Prodotti**<br>Aggiungi i prodotti con **Nome**, **Prezzo**, **Pezzi disponibili** (puoi lasciare senza limite), una **Descrizione** facoltativa, per esempio ingredienti o allergeni, e una foto. Poi scegli il **Ritiro**, cioè da che giorno a che giorno si può ritirare, e i giorni della settimana. In **Prenotazione, almeno** scegli quanto prima si deve prenotare, da "Anche lo stesso giorno" fino a "3 giorni prima". Anche i pezzi disponibili valgono per ogni punto vendita.
 
 ### Pagina
 
@@ -86,7 +93,7 @@ Nome, cognome ed email ci sono sempre, perché la Tessera Fedeltà, il file e le
 
 👥 **Chi può partecipare**<br>**Tutti, anche chi è già cliente**, oppure **Solo i nuovi clienti**.
 
-🔢 **Partecipanti, al massimo**<br>Solo nelle Promo con un vantaggio. Accendi l'interruttore e scegli il numero (di base 100). Quando finiscono, la pagina si chiude.
+🔢 **Partecipanti, al massimo**<br>Solo nelle Promo con un vantaggio. Accendi l'interruttore e scegli il numero (di base 100). Quando finiscono, la pagina si chiude. Con più punti vendita il numero è uno solo per tutti.
 
 🏷️ **Tag da aggiungere a chi partecipa**<br>Nasce dal nome della pagina e lo puoi cambiare finché non pubblichi. Lo vedi accanto al nome del cliente nella Lista clienti.
 
@@ -106,17 +113,19 @@ I messaggi che partono da soli quando qualcuno partecipa. Li trovi spiegati in [
 
 🔗 **Indirizzo**<br>È l'ultima parte del link della pagina, che nasce dal nome. Il Gestionale controlla se è libero. Lo puoi cambiare finché non pubblichi.
 
-✂️ **Link corto**<br>Lo crea il Gestionale in automatico. È comodo da mettere su Instagram, su WhatsApp o nelle tue Campagne.
+✂️ **Link corto**<br>Lo crea il Gestionale in automatico. È comodo da mettere su Instagram, su WhatsApp o nelle tue Campagne. È uno solo anche con più punti vendita.
 
-🖨️ **QR Code**<br>Lo scarichi e lo stampi per la cassa, la porta o un volantino. Se vuoi farne un volantino, guarda anche [Porta i clienti nella tua Vetrina con QR Code, link e volantini](https://supporto.unipiazza.it/it/articles/66239-porta-i-clienti-nella-tua-vetrina-con-qr-code-link-e-volantini) [[porta-i-clienti-nella-tua-vetrina-con-qr-code-link-e-volantini]].
+🖨️ **QR Code**<br>Lo trovi dopo la pubblicazione. Lo scarichi e lo stampi per la cassa, la porta o un volantino. Se vuoi farne un volantino, guarda anche [Porta i clienti nella tua Vetrina con QR Code, link e volantini](https://supporto.unipiazza.it/it/articles/66239-porta-i-clienti-nella-tua-vetrina-con-qr-code-link-e-volantini) [[porta-i-clienti-nella-tua-vetrina-con-qr-code-link-e-volantini]].
+
+🏪 **Un indirizzo per ogni punto vendita**<br>Se la pagina vale per più locali, dopo la pubblicazione ognuno ha il suo indirizzo e il suo QR Code. Chi arriva da lì trova quel punto vendita già scelto nel modulo.
 
 ⭐ **Aggiungi la pagina alla Vetrina**<br>Accesa, mentre la pagina è attiva i clienti la trovano nella sezione **In evidenza** della tua Vetrina. Il link funziona comunque, con o senza. Se hai fissato un numero massimo di partecipanti, l'interruttore parte spento.
 
 ## Prima di pubblicare
 
-Premi **Pubblica** (o **Programma**, se la pagina parte un altro giorno) e conferma. Dopo la pubblicazione **il vantaggio, il tag e l'indirizzo non si cambiano più**, perché i clienti li hanno già ricevuti. Tutto il resto lo puoi modificare quando vuoi: testi, foto, date, numero massimo di partecipanti e presenza nella Vetrina. Se ti serve cambiare il vantaggio, **duplica** la pagina e riparti da lì, come spieghiamo in [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/74852-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
+Premi **Pubblica** (o **Programma**, se la pagina parte un altro giorno) e conferma. Dopo la pubblicazione **il vantaggio, i tag, l'indirizzo e i punti vendita non si cambiano più**, perché i clienti potrebbero averli già ricevuti. Testi, foto, date, numero massimo di partecipanti e presenza nella Vetrina li puoi modificare quando vuoi. Se ti serve cambiare il vantaggio, **duplica** la pagina e riparti da lì, come spieghiamo in [Partecipanti, prenotazioni e numeri di una Pagina](https://supporto.unipiazza.it/it/articles/74852-partecipanti-prenotazioni-e-numeri-di-una-pagina) [[partecipanti-prenotazioni-e-numeri-di-una-pagina]].
 
-💡 Prima di pubblicare, premi **Anteprima** e prova il link dal tuo telefono. È il modo più veloce per accorgerti di un refuso.
+💡 Prima di pubblicare, premi **Anteprima** e inquadra il QR Code con il tuo telefono. È il modo più veloce per accorgerti di un refuso. Quel link è privato e dura 7 giorni, quindi non condividerlo con i clienti.
 
 Ti blocchi a metà strada? Scrivici su WhatsApp al **388 8665987**, siamo qui per aiutarti! 😊
 
