@@ -22,8 +22,8 @@ keywords:
 sort: 5
 is_featured: false
 locale: it
-updated_at: '2026-10-13'
-last_synced: '2026-10-13'
+updated_at: '2026-12-27'
+last_synced: '2026-12-27'
 ---
 
 Vuoi che la Tessera Fedeltà nel telefono dei tuoi clienti abbia il look della tua attività? Perfetto! Per partire bastano **il tuo logo e il nome della Tessera Fedeltà**. Con immagine di copertina, colore e testi, poi, il risultato fa davvero la differenza.
@@ -42,9 +42,7 @@ Niente paura, le varianti per i diversi schermi le creiamo noi. A te basta manda
 
 ### **Quanto costa**
 
-La personalizzazione della Tessera Fedeltà su Apple Wallet e Google Wallet è disponibile con **tutti i pacchetti Unipiazza**. Si attiva con un **pagamento una tantum**, cioè lo paghi una volta sola e senza costi ricorrenti.
-
-Vuoi conoscere il prezzo? Scrivici in chat o contatta il tuo referente Unipiazza, ti diamo tutti i dettagli. 😊
+La personalizzazione della Tessera Fedeltà su Apple Wallet e Google Wallet è disponibile con **tutti i pacchetti Unipiazza**. Costa **99€ + IVA per ogni punto vendita**. È un **pagamento una tantum**, cioè lo paghi una volta sola e senza costi ricorrenti.
 
 ### **Indispensabile o consigliato?**
 
@@ -117,7 +115,7 @@ Tieni i testi brevi e chiari, perché lo spazio sulla Tessera Fedeltà è poco!
 
 ### **Carica i tuoi file**
 
-Hai preparato tutto? Caricali nel modulo qui sotto e ti ricontattiamo per confermare i dettagli e il prezzo. Al resto pensiamo noi! 🚀
+Hai preparato tutto? Caricali nel modulo qui sotto e ti ricontattiamo per confermare i dettagli prima di attivarla. Al resto pensiamo noi! 🚀
 
 📤 **[Carica i file per la tua Tessera Fedeltà](https://tally.so/r/KYdgjA)**
 
