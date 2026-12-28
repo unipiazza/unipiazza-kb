@@ -62,9 +62,13 @@ Olivia legge le tue Automazioni e i loro risultati. Puoi chiederle, per esempio,
 
 Se le chiedi una modifica, ti prepara una scheda con quello che cambia. La modifica parte solo quando la confermi tu.
 
-✅ **Cosa può cambiare**<br>Può accendere o spegnere un'Automazione, cambiare impostazioni come tempi e visite, e aggiornare l'offerta del premio attuale, cioè testo e durata della promozione, gettoni o importo del Wallet.
+✅ **Cosa può cambiare**<br>Può accendere o spegnere un'Automazione, cambiare impostazioni come tempi e visite, e aggiornare il premio, cioè testo e durata della promozione, gettoni o importo del Wallet.
 
-🚫 **Cosa non può cambiare**<br>Il tipo di premio, i testi dei messaggi, le immagini e i canali. Per questi apri l'Automazione dalla sezione [Automazioni](https://supporto.unipiazza.it/it/articles/27453-cosa-sono-le-autopromo).
+🎁 **Può cambiare anche il tipo di premio**<br>Per esempio puoi passare dai gettoni a uno sconto, o viceversa. Vale per Iscrizione, Prima visita, Compleanno, A rischio e Dormienti. Se l'Automazione manda un messaggio, Olivia adatta anche il testo al nuovo premio. Se lo avevi personalizzato te lo riscrive, e nella scheda leggi com'era e come diventa prima di confermare.
+
+🔔 **Il promemoria**<br>Serve a ricordare una promozione da ritirare. Se passi ai gettoni, al Wallet o al solo messaggio, si spegne.
+
+🚫 **Cosa non può cambiare**<br>Le immagini, i canali, il tipo di premio di Invita un amico e i testi dei messaggi quando il tipo di premio resta lo stesso. Per questi apri l'Automazione dalla sezione [Automazioni](https://supporto.unipiazza.it/it/articles/27453-cosa-sono-le-autopromo).
 
 ## Olivia e le recensioni
 
