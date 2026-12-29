@@ -1,8 +1,8 @@
-# Issue per Lorenzo sui crediti mensili di Olivia (bozza, 29/12/2026)
+# Issue per Lorenzo sui crediti mensili di Olivia (aperta il 29/12/2026)
 
 ← [[KB]] · [[olivia-la-tua-consulente-fedelta-ai]]
 
-Repo `unipiazza/unipiazza-api`, assegnata a `monossido`. Da aprire solo dopo l'ok di Edoardo.
+Repo `unipiazza/unipiazza-api`, assegnata a `monossido`. Aperta il 29/12/2026, https://github.com/unipiazza/unipiazza-api/issues/451. Quando è chiusa, nell'articolo di Olivia si può togliere «di solito» dal numero dei crediti.
 
 ---
 

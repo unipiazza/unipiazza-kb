@@ -1,8 +1,8 @@
-# Messaggio per #news del 29/12/2026 (bozza)
+# Messaggio per #news del 29/12/2026 (inviato)
 
 ← [[KB]] · [[cosa-vedo-nella-sezione-chiosco]] · [[come-cambio-le-immagini-cover-che-compaiono-sul-chiosco]] · [[le-notifiche-del-gestionale]] · [[automazioni-personalizzate]]
 
-Canale `C01HJD34389`, a nome di Edoardo. Da mandare solo dopo il suo ok. Un unico messaggio per la sezione Chiosco e per le correzioni sugli ultimi rilasci (30 articoli in tutto). Extra e Shop non si nominano, perché le schede non sono ancora aperte.
+Canale `C01HJD34389`, a nome di Edoardo. Inviato il 29/12/2026 dopo il suo ok, https://unipiazza.slack.com/archives/C01HJD34389/p1798542676199309. Un unico messaggio per la sezione Chiosco e per le correzioni sugli ultimi rilasci (30 articoli in tutto). Extra e Shop non si nominano, perché le schede non sono ancora aperte.
 
 ---
 
