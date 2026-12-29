@@ -5,7 +5,7 @@ Aggiorna questo file ogni volta che aggiungi, rimuovi o cambi lo status di un ar
 
 - **Collezioni attive:** 15
 - **Collezioni archivio:** 5
-- **Articoli totali:** 170 in locale, 169 su Customerly (124 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
+- **Articoli totali:** 171 in locale, 170 su Customerly (125 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
 - **Lingua:** `it` (solo italiano)
 - **Sync target:** Customerly via MCP `customerly`
 
@@ -23,7 +23,7 @@ Per audit e issues → vedi `AUDIT-KB.md`.
 | 02-riepilogo | 7179 | Riepilogo | 8 | ✅ |
 | 03-clienti | 7180 | Clienti | 27 | ✅ |
 | 04-premi-e-gettoni | 7181 | Premi e Gettoni | 10 | ✅ |
-| 05-campagne-autopromo-whatsapp | 7182 | Campagne, Automazioni e WhatsApp | 32 | ✅ |
+| 05-campagne-autopromo-whatsapp | 7182 | Campagne, Automazioni e WhatsApp | 33 | ✅ |
 | 06-modelli-campagne | 3911 | Modelli Campagne | 8 | 🙈 tutti draft dal 2026-11-11, collezione nascosta |
 | 07-booster-e-abbonamenti | 7236 | Booster Vendite e Abbonamenti | 4 | ✅ |
 | 08-wallet-e-gift-card | 7199 | Wallet e Gift Card | 5 | ❌ specifiche errate (slot, limiti) |
@@ -173,6 +173,7 @@ Invio campagne email/SMS/WhatsApp, Automazioni, RCS, calendario eventi, statisti
 | 74874 | Premio sbloccato, il messaggio per chi ha un premio da ritirare | premio-sbloccato | published (creato il 2026-12-22) |
 | 74875 | Come leggere le recensioni Google e rispondere dal Gestionale | recensioni-google-dal-gestionale | published (creato il 2026-12-22) |
 | 74876 | Come collegare il Profilo Google del tuo locale | come-collegare-il-profilo-google | published (creato il 2026-12-22) |
+| 74880 | Come creare un'Automazione personalizzata | automazioni-personalizzate | published (creato il 2026-12-29) |
 | 70276 | Idee di campagna per le feste dell'anno | idee-di-campagna-per-le-feste | published |
 | 25651 | Promuovi le tue GiftCard! | promuovi-le-tue-giftcard | published |
 | 71244 | Perché non riesco a programmare la campagna? | perche-non-riesco-a-programmare-la-campagna | published (creato il 2026-11-21) |
@@ -183,6 +184,8 @@ Il 2026-11-25 sono stati aggiornati su Customerly il [[messaggio-di-benvenuto-pe
 Il 2026-12-12 in 27450, 70971, 61971, 61972, 71245 e 70106 la revisione delle campagne non è più «dal lunedì al venerdì dalle 9 alle 18». Il team controlla anche nel weekend, in settimana di solito in pochi minuti e nel weekend in qualche ora, come nel gestionale (PR `unipiazza-web-partner-v2#188`). Gli orari della chat di assistenza (team lun-ven 9-18, articolo 1262) restano quelli.
 
 Il 2026-12-22, con la review su Recensioni e Pagine, sono stati creati e pubblicati 74875 [[recensioni-google-dal-gestionale]] e 74876 [[come-collegare-il-profilo-google]] sulla sezione **Recensioni** del Gestionale, verificati sul codice online di unipiazza-web-partner-v2 e unipiazza-api. Le immagini vengono dalle tavole di #news (`Prodotto/Recensioni 2.0/News Recensioni/img/`), con dati inventati. Aggiornati 27453 (gruppo Pagine, link ufficiale di Google, l'invito alla recensione parte da «Dopo 6 mesi»), 63782, 70104 e 70105, e fuori da questa collezione 71248, 71251 e 61975. Il costo in crediti della bozza di Olivia non è scritto, perché è variabile.
+
+Il 2026-12-29, dopo il controllo sugli ultimi rilasci, è stato creato e pubblicato 74880 [[automazioni-personalizzate]] (Automazioni costruite dal gestore, incluse in Chiosco Plus). Riscritto 71248 (la campanella con «Da sistemare»), aggiornati 27453, 61972, 43309 e 74875, e fuori da questa collezione 71251, 71249, 37647, 61975, 63774, 4366, 42911, 74849, 28259, 71701 e 61921 (ordini di tessere, messaggi WhatsApp e crediti da Piano & Consumi, passaggio a Chiosco Plus, pannello di Olivia). L'articolo su Extra e Shop e le frasi collegate sono pronti in `_drafts/aggiornamento-2026-12-29/dopo/` e vanno pubblicati quando si aprono le schede [[aggiunte-quando-aprono-le-schede]].
 
 ---
 

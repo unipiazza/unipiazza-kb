@@ -16,8 +16,8 @@ keywords:
 sort: 2
 is_featured: false
 locale: it
-updated_at: '2026-12-12'
-last_synced: '2026-12-12'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 WhatsApp è il canale di messaggistica più usato dai tuoi clienti, con tassi di apertura che possono superare il **90%**. Ottima notizia: da oggi puoi usarlo anche per le tue campagne Unipiazza! 🎉
@@ -28,9 +28,9 @@ Unipiazza è diventato **Tech Provider ufficiale di META**, il che significa che
 
 ## Quanto costa?
 
-Per le campagne WhatsApp paghi **€0,10** (10 centesimi) per ogni messaggio consegnato con successo.
+Per le campagne WhatsApp paghi **0,10€** (10 centesimi) per ogni messaggio consegnato con successo.
 
-Esempio pratico: se invii una campagna a 200 clienti, paghi €20.
+Esempio pratico: se invii una campagna a 200 clienti, paghi 20€.
 
 La fatturazione avviene **ad inizio mese**, con una fattura separata rispetto al canone del tuo abbonamento Unipiazza.
 
@@ -44,7 +44,7 @@ C'è però una cosa importante da sapere:
 
 > **Il numero collegato a Unipiazza non potrà più inviare messaggi Broadcast.**
 
-Se sei solito usare le liste broadcast per contattare i clienti, ti consigliamo di usare un **numero dedicato solo per Unipiazza**. Puoi attivarlo facilmente con una SIM virtuale (il costo è di circa €5). Contattaci e ti guidiamo nella scelta.
+Se sei solito usare le liste broadcast per contattare i clienti, ti consigliamo di usare un **numero dedicato solo per Unipiazza**. Puoi attivarlo facilmente con una SIM virtuale (il costo è di circa 5€). Contattaci e ti guidiamo nella scelta.
 
 Una volta collegato, i tuoi clienti riceveranno i messaggi **a nome della tua attività** (con il nome che hai impostato nel tuo account WhatsApp Business). E tu potrai continuare a usare WhatsApp Business normalmente dal telefono o da WhatsApp Web, tranne che per i broadcast.
 
@@ -92,7 +92,7 @@ Dopo il controllo del team, anche Meta approva il messaggio. Possono volerci poc
 Per le campagne WhatsApp non c'è ancora l'invio di prova del messaggio. Nel passo del contenuto vedi l'anteprima di come arriva. Per controllare che il canale funzioni, in **Impostazioni** > **WhatsApp Business** premi **Invia Messaggio di Test**: ti arriva un messaggio di prova standard, su un numero diverso da quello collegato.
 
 **Posso comprare messaggi in anticipo per risparmiare?**
-Non ancora, ma arriverà presto!
+Sì! Apri **Piano & Consumi** e, sotto **Crediti WhatsApp residui**, premi **Prendi un pacchetto**. Con un pacchetto ogni messaggio ti costa meno, e i messaggi non scadono. Li usi sia per le Campagne sia per le Automazioni a pagamento, e coprono quelli consegnati dopo l'attivazione. Trovi i passaggi in [Cosa vedo nella sezione "Piano & Consumi"?](https://supporto.unipiazza.it/it/articles/63774-cosa-vedo-nella-sezione-piano-e-consumi) [[cosa-vedo-nella-sezione-piano-e-consumi]].
 
 **Posso personalizzare il testo del benvenuto su WhatsApp?**
 Su WhatsApp arriva il benvenuto standard approvato da Meta. Puoi [scrivere il tuo testo di benvenuto](https://supporto.unipiazza.it/it/articles/70105-messaggio-di-benvenuto-personalizzato) per email, notifica dell'app e RCS.

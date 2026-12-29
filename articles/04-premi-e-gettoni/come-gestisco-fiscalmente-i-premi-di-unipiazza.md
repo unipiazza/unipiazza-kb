@@ -6,7 +6,7 @@ title: "Come gestisco fiscalmente i premi di Unipiazza?"
 slug: come-faccio-fiscalmente-a-dare-un-premio-con-unipiazza
 description: "Scopri come registrare fiscalmente un premio dato a un tuo cliente"
 status: published
-written_by: 2963
+written_by: 2961
 keywords:
   - scontrino
   - registratore di cassa
@@ -18,8 +18,8 @@ keywords:
 sort: 7
 is_featured: false
 locale: it
-updated_at: '2026-11-06'
-last_synced: '2026-11-06'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 > 💡 **Due passaggi diversi.** Questa guida riguarda solo il **registratore di cassa**. Prima il cliente ritira il Premio o la promo su Unipiazza, cioè sul Chiosco o dal Gestionale con **Azioni** e poi **Scarica premio**. Poi tu batti lo scontrino come spieghiamo qui sotto. Vale per i Premi e anche per gli omaggi delle Automazioni, come il regalo di compleanno.
@@ -32,9 +32,9 @@ I tuoi colleghi commercianti utilizzano principalmente due metodi sul registrato
 
 ### Metodo A: Lo Sconto del 100%
 
-1. Digita sul registratore di cassa il prodotto che stai dando in premio (es. *Caffè espresso € 1,20*).
+1. Digita sul registratore di cassa il prodotto che stai dando in premio (es. *Caffè espresso 1,20€*).
 2. Applica uno **sconto del 100%** (a valore o in percentuale).
-3. Chiudi lo scontrino. Il documento indicherà il valore del bene, lo sconto applicato e un **Totale pari a 0,00 €**.
+3. Chiudi lo scontrino. Il documento indicherà il valore del bene, lo sconto applicato e un **Totale pari a 0,00€**.
 
 ### Metodo B: Il tasto "Non Riscosso"
 

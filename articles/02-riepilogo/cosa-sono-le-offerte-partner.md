@@ -13,13 +13,14 @@ keywords:
   - sconti
   - vantaggi
   - partner
+  - extra
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
-Usare Unipiazza ha un vantaggio in più. Nella sezione **Offerte Partner** trovi sconti e condizioni speciali che abbiamo concordato per te con aziende e professionisti che lavorano con le attività come la tua. 🎁
+Usare Unipiazza ha un vantaggio in più. In **Offerte Partner**, dentro la sezione **Extra**, trovi sconti e condizioni speciali che abbiamo concordato per te con aziende e professionisti che lavorano con le attività come la tua. 🎁
 
 ## Cosa trovi
 
@@ -27,7 +28,7 @@ Le offerte sono divise per tipologia, per esempio **Formazione & Consulenza**, *
 
 ## Come si usa
 
-**1. Apri Offerte Partner**<br>La trovi nel menu a sinistra.
+**1. Apri Extra**<br>La trovi nel menu a sinistra. Poi scegli la scheda **Offerte Partner**.
 
 **2. Filtra quello che ti interessa**<br>Con **Mostra** scegli la tipologia, con **Adatte a** il tipo di attività. Se non esce niente, prova con un'altra combinazione.
 

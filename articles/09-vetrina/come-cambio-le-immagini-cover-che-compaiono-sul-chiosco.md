@@ -55,6 +55,8 @@ Nella schermata Generica scrivi il **Testo principale** (fino a 80 caratteri) e,
 **4. Controlla l'anteprima**
 A destra vedi la schermata come apparirà sul Chiosco. Spunta **Mostra le zone coperte** per capire quali parti della foto finiscono sotto i testi, il nome del locale e il bottone. Se il tuo prodotto resta nascosto, cambia foto o ritaglio.
 
+> 🔍 **L'immagine ti sembra troppo grande?** Sul Chiosco la foto riempie sempre tutto lo schermo e non si può rimpicciolire. Usa una foto orizzontale di 1280 × 800 pixel con un po' di spazio vuoto attorno al prodotto, così il soggetto risulta più piccolo e non finisce tagliato.
+
 **5. Scegli quando va in onda**
 Nel riquadro **Quando** hai tre possibilità, e le trovi spiegate qui sotto.
 

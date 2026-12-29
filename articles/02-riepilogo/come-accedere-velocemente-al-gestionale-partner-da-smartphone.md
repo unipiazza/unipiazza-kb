@@ -23,8 +23,8 @@ keywords:
 sort: 2
 is_featured: false
 locale: it
-updated_at: '2026-11-11'
-last_synced: '2026-11-11'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Apri il gestionale più volte al giorno? Allora merita un posto fisso sul tuo telefono, accanto alle altre app 📱 Con l'icona sulla schermata Home sei dentro con un tocco, senza cercarlo tra le schede del browser. E su iPhone è anche l'unico modo per ricevere le notifiche.
@@ -37,7 +37,7 @@ Non scarichi niente dagli store. L'icona apre il gestionale di sempre, a tutto s
 
 📋 **In fondo al menu**<br>In fondo al menu a sinistra, staccato dalle altre voci, c'è sempre **Aggiungi alla Home**, anche dopo che hai chiuso la card. Da telefono il menu si apre con le tre righe in alto a sinistra.
 
-🔔 **Nella campanella, su iPhone e iPad**<br>Se apri il gestionale da Safari, la campanella in alto apre la guida per aggiungere l'icona.
+🔔 **Nella campanella, su iPhone e iPad**<br>Se apri il gestionale da Safari, premi la campanella in alto. In fondo al pannello **Notifiche** trovi **Aggiungi**, che apre la guida per mettere l'icona.
 
 Quando apri il gestionale dall'icona, card e bottone non si vedono più, perché hai già fatto tutto 😉
 

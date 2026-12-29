@@ -19,15 +19,16 @@ keywords:
   - andamento
   - da rispondere
   - risposta rifiutata
+  - chiosco plus
 is_featured: false
 locale: it
-updated_at: '2026-12-22'
-last_synced: '2026-12-22'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Quante volte ti sei detto "alle recensioni rispondo stasera" e poi la sera è volata via? Adesso le recensioni Google del tuo locale le leggi dal Gestionale. Rispondi da lì, con Olivia che ti prepara la bozza, e vedi quante arrivano dai tuoi inviti ⭐
 
-Le trovi nella sezione **[Recensioni](https://partner.unipiazza.it/recensioni)**, nel menu a sinistra subito sotto **Automazioni**. La prima volta devi collegare il Profilo Google del tuo locale. Bastano pochi minuti, e ti accompagniamo in [Come collegare il Profilo Google del tuo locale](https://supporto.unipiazza.it/it/articles/74876-come-collegare-il-profilo-google) [[come-collegare-il-profilo-google]].
+Le trovi nella sezione **[Recensioni](https://partner.unipiazza.it/recensioni)**, nel menu a sinistra subito sotto **Automazioni**. È inclusa in **Chiosco Plus**. L'Automazione **Recensioni**, che invita i clienti a lasciartene una, è invece in tutti i piani. La prima volta devi collegare il Profilo Google del tuo locale. Bastano pochi minuti, e ti accompagniamo in [Come collegare il Profilo Google del tuo locale](https://supporto.unipiazza.it/it/articles/74876-come-collegare-il-profilo-google) [[come-collegare-il-profilo-google]].
 
 ![La sezione Recensioni del Gestionale con voto medio, recensioni totali, filtri e le recensioni da rispondere](https://up-kb-assets.s3.eu-west-3.amazonaws.com/05-campagne-autopromo-whatsapp/74875_Recensioni-Elenco.jpg)
 

@@ -20,11 +20,13 @@ keywords:
   - premio
   - promemoria
   - premio sbloccato
+  - automazioni personalizzate
+  - nuova automazione
 sort: 3
 is_featured: false
 locale: it
-updated_at: '2026-12-22'
-last_synced: '2026-12-22'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Immagina un collaboratore che non dimentica mai un compleanno, che si accorge quando un cliente non passa da un po' e che ringrazia chi viene per la prima volta. Sono le **[Automazioni](https://partner.unipiazza.it/automazioni)** 🤖 Le imposti una volta sola e da quel momento lavorano da sole, al momento giusto, per ogni cliente.
@@ -41,11 +43,13 @@ La sezione **Automazioni** è divisa in gruppi.
 
 🎁 **Autopromo**<br>Sono le sette Automazioni che premiano i clienti o che chiedono loro una recensione. Trovi Iscrizione, Prima visita, Compleanno, Invita un amico, Recensioni, A rischio e Dormienti.
 
+🛠️ **Personalizzate**<br>Sono quelle che costruisci tu, con **Nuova automazione**. Sono incluse in Chiosco Plus, e se le hai le trovi in cima alla pagina.
+
 📄 **Pagine**<br>Compare solo se hai una Pagina attiva o programmata, con i messaggi inviati e i partecipanti di ognuna. Qui le controlli e basta. Per cambiare i messaggi premi **Apri la pagina**. Se non sai cosa sono, leggi [Cosa sono le Pagine e a cosa servono](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
 
 Su ogni riga hai tre icone. L'**occhio** ti mostra il messaggio, la **matita** apre la modifica e il **grafico** ti porta ai risultati. In cima alla pagina trovi i numeri generali, e il periodo lo scegli dal menu in alto a destra. Cosa significa ogni numero te lo spieghiamo in [Come leggere i risultati delle Automazioni](https://supporto.unipiazza.it/it/articles/70104-come-leggere-i-risultati-delle-automazioni).
 
-> 🚫 **Le Automazioni non si duplicano e non se ne creano di nuove.** Puoi accenderle, spegnerle e cambiarle. Ti serve un'offerta in più, per esempio per una lista di clienti? Usa una [Campagna Marketing](https://supporto.unipiazza.it/it/articles/27450-cosa-sono-le-campagne-marketing-e-come-si-creano), che invece puoi duplicare.
+> 🛠️ **Vuoi un'Automazione tutta tua?** Quelle già pronte le accendi, le spegni e le cambi, ma non si duplicano. Con Chiosco Plus ne crei di nuove, decidendo quando partono, per quali clienti e cosa succede. Trovi tutto in [Come creare un'Automazione personalizzata](https://supporto.unipiazza.it/it/articles/74880-automazioni-personalizzate) [[automazioni-personalizzate]]. Se invece ti serve un'offerta da mandare una volta sola, usa una [Campagna Marketing](https://supporto.unipiazza.it/it/articles/27450-cosa-sono-le-campagne-marketing-e-come-si-creano).
 
 ## Come si modifica un'Automazione
 
@@ -148,6 +152,8 @@ Le recensioni che arrivano su Google le leggi nella sezione **Recensioni** del m
 ## Su quali canali arrivano
 
 Le Autopromo usano **email, notifica dell'app e RCS**, in base ai canali disponibili e ai consensi del cliente. Dove puoi aggiungere WhatsApp, gli invii su quel canale sono a pagamento. Sul telefono del cliente proviamo prima WhatsApp e poi RCS. Leggi [Come attivare WhatsApp sulle tue Automazioni](https://supporto.unipiazza.it/it/articles/61973-come-attivare-whatsapp-sulle-autopromo).
+
+Su RCS il cliente legge il messaggio completo, lo stesso dell'email. Per questo il titolo può arrivare a 200 caratteri e il testo a 2.000. Se li superi il Gestionale te lo dice prima di salvare, e ti basta accorciare un po'.
 
 Per il [Messaggio di benvenuto](https://supporto.unipiazza.it/it/articles/70105-messaggio-di-benvenuto-personalizzato) WhatsApp è automatico, gratuito e non disattivabile dalle Automazioni. Lo usiamo quando il numero del cliente non supporta gli RCS.
 

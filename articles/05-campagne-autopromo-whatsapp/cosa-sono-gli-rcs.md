@@ -13,8 +13,8 @@ keywords:
 sort: 9
 is_featured: false
 locale: it
-updated_at: '2026-11-25'
-last_synced: '2026-11-25'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Gli **RCS** (Rich Communication Services) sono i nuovi messaggi "evoluti" che stanno rimpiazzando gli SMS tradizionali su molti smartphone. Funzionano come una chat e permettono di inviare testi, immagini, pulsanti e link in modo più moderno, simile a WhatsApp o Telegram.
@@ -32,6 +32,8 @@ Ecco una panoramica semplice per capire le differenze:
 Gli RCS sono **attivi e gratuiti su tutti i piani**!
 
 Per le [**Campagne Marketing**](https://supporto.unipiazza.it/it/campagne-e-autopromo/cosa-sono-le-campagne-marketing-e-come-si-creano) e le [**Autopromo**](https://supporto.unipiazza.it/it/campagne-e-autopromo/cosa-sono-le-autopromo), gli RCS raggiungono i clienti con un numero compatibile, in base alle preferenze del loro profilo. Se attivi WhatsApp su un'Autopromo, proviamo prima WhatsApp e poi RCS. Email e notifica dell'app restano disponibili. Nelle statistiche di invio trovi quanti RCS sono stati inviati e aperti.
+
+📖 **Il messaggio intero o il link?**<br>Con le Automazioni il cliente legge tutto il messaggio direttamente nell'RCS, senza aprire altro. Con le Campagne Marketing riceve un messaggio breve, con il link alla versione completa.
 
 > ⚠️ **Nota sulle aperture RCS:** il tasso di apertura mostrato potrebbe risultare più basso rispetto al reale, perché i dati di lettura vengono trasmessi solo dai clienti che hanno salvato il tuo numero in rubrica.
 

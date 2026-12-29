@@ -23,15 +23,16 @@ keywords:
   - vetrina
   - link corto
   - più punti vendita
+  - chiosco plus
 is_featured: false
 locale: it
-updated_at: '2026-12-22'
-last_synced: '2026-12-22'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Hai una promo da far conoscere, un menu da mandare ai clienti o una serata da riempire? Con le **Pagine** crei una pagina web tua, in pochi minuti. Condividi il link e chi partecipa entra nel tuo Programma Fedeltà 🎉
 
-Le trovi nel Gestionale, nel menu **Vetrina**, alla voce **Pagine**.
+Le trovi nel Gestionale, nel menu **Vetrina**, alla voce **Pagine**. Sono incluse in **Chiosco Plus**. Se accanto vedi un lucchetto, leggi [Perché vedo un lucchetto](https://supporto.unipiazza.it/it/articles/71251-perche-vedo-un-lucchetto-o-scegli-un-punto-vendita) [[perche-vedo-un-lucchetto-o-scegli-un-punto-vendita]].
 
 ## Quattro tipi di Pagina
 

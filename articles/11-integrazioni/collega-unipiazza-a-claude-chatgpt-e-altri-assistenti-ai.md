@@ -20,8 +20,8 @@ keywords:
   - revocare collegamento
 is_featured: false
 locale: it
-updated_at: '2026-12-05'
-last_synced: '2026-12-05'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Usi già Claude o ChatGPT per lavoro? Adesso puoi chiedergli anche come va il tuo programma fedeltà. Colleghi il tuo profilo Unipiazza una volta sola e l'assistente legge i dati dei tuoi locali, senza copiare numeri a mano. 🤖
@@ -36,6 +36,8 @@ L'assistente usa gli stessi dati di Olivia, la tua Consulente Fedeltà AI nel Ge
 👥 clienti, liste clienti, storico movimenti e compleanni
 📣 campagne, destinatari e risultati delle automazioni
 🎁 premi riscattati, Booster, abbonamenti, Wallet e gift card
+⭐ recensioni Google, voto medio e risposte
+📄 Pagine, con partecipanti e prenotazioni
 📚 la guida Unipiazza e il calendario marketing, per idee e procedure
 
 Ecco qualche domanda da cui partire.
