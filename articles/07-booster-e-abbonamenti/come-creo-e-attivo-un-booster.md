@@ -8,8 +8,8 @@ description: 'Creare e attivare un Booster Vendite su Unipiazza è un processo s
 status: published
 written_by: 2961
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Prima di tutto, accedi al tuo Gestionale Partner Unipiazza. Da qui, clicca sulla sezione 'Booster vendite' che troverai nel menu a sinistra. Dopo aver aperto la sezione, vedrai un grande pulsante blu che dice "Crea booster" – cliccaci sopra per iniziare a impostare la tua nuova strategia per attirare più clienti e aumentare le vendite.
@@ -36,7 +36,7 @@ Ecco come si fa:
     
     ![Durata del Booster e giorni con gli orari](https://up-kb-assets.s3.eu-west-3.amazonaws.com/07-booster-e-abbonamenti/27455_CreaBooster-Giorni.jpg)
     
-6.  **Dettagli, poi Salva:** Nel riquadro **Dettagli** scegli due cose. Con **Attiva automaticamente il Booster nella schermata di accredito gettoni** il Booster parte da solo nei giorni e negli orari impostati. Se lo lasci spento, sarà chi accredita i gettoni a premere il bottone del Booster. Con **Pubblicizza automaticamente il Booster sulla tua vetrina Chiosco** i clienti lo vedono sul Chiosco. Alla fine premi **Salva**. L'opzione della vetrina Chiosco si sceglie solo quando crei il Booster, dopo il primo salvataggio non si cambia più. Se hai riservato il Booster a una lista resta spenta, perché il Chiosco lo vedrebbero anche i clienti che non possono usarlo.
+6.  **Dettagli, poi Salva:** Nel riquadro **Dettagli** scegli due cose. Con **Attiva automaticamente il Booster nella schermata di accredito gettoni** il Booster parte da solo nei giorni e negli orari impostati. Se lo lasci spento, sarà chi accredita i gettoni a premere il bottone del Booster. Con **Pubblicizza automaticamente il Booster sulla tua vetrina Chiosco** i clienti lo vedono sul Chiosco. La schermata la prepariamo noi con la seconda foto della tua Vetrina, e la trovi in **Chiosco** e poi **Schermate** (ti spieghiamo come funzionano in [Come gestire le Schermate del Chiosco](https://supporto.unipiazza.it/it/articles/28259-come-cambio-le-immagini-cover-che-compaiono-sul-chiosco) [[come-cambio-le-immagini-cover-che-compaiono-sul-chiosco]]). Alla fine premi **Salva**. Se hai riservato il Booster a una lista resta spenta, perché il Chiosco lo vedrebbero anche i clienti che non possono usarlo.
     
     ![Riquadro Dettagli con le due opzioni e il pulsante Salva](https://up-kb-assets.s3.eu-west-3.amazonaws.com/07-booster-e-abbonamenti/27455_CreaBooster-Dettagli.jpg)
     
@@ -49,7 +49,7 @@ Vai in **Booster vendite** e premi sul Booster che vuoi cambiare.
 
 ⏸️ **Metterlo in pausa**<br>Sotto il nome trovi **🚫 Disattiva booster**. Premilo e il Booster smette di dare gettoni extra, e nella lista lo vedi come **Non attivo**. Quando vuoi farlo ripartire premi **✅ Attiva booster**. Il bottone compare solo fra la data di inizio e quella di fine del Booster.
 
-✏️ **Cambiare le impostazioni**<br>Nome, tipo, valore, clienti, date, giorni e orari li modifichi quando vuoi, poi premi **Salva**. L'unica cosa che non cambia più è l'opzione per pubblicizzarlo sulla vetrina Chiosco.
+✏️ **Cambiare le impostazioni**<br>Nome, tipo, valore, clienti, date, giorni e orari li modifichi quando vuoi, poi premi **Salva**. Puoi anche accendere o spegnere l'opzione per pubblicizzarlo sulla vetrina Chiosco. Se la spegni, la sua schermata sparisce dal Chiosco.
 
 🗑️ **Eliminarlo per sempre**<br>In fondo alla pagina premi il bottone rosso **Elimina booster**. Occhio, perché il Gestionale non ti chiede conferma e il Booster sparisce subito. Se pensi di riusarlo più avanti, meglio metterlo in pausa.
 

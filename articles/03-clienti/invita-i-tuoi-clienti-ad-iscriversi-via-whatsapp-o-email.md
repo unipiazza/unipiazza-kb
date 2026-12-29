@@ -14,13 +14,13 @@ keywords:
 sort: 11
 is_featured: false
 locale: it
-updated_at: '2026-10-06'
-last_synced: '2026-10-06'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Se hai già un gruppo Whatsapp, una lista Broadcast o dei contatti email dei tuoi clienti, contattali per invitarli ad iscriversi al tuo programma fedeltà.
 
-Qui sotto trovi testi e immagini d’esempio per il tuo messaggio WhatsApp o la tua email. Al posto di [nome-locale].unipiazza.it metti il link della tua Vetrina, che trovi nel gestionale in **Vetrina** e poi **Web & App**, nel riquadro **Condividi la tua Vetrina**. Se nel tuo programma fedeltà i gettoni per ogni euro sono diversi, cambia anche quel numero 😉
+Qui sotto trovi testi e immagini d’esempio per il tuo messaggio WhatsApp o la tua email. Al posto di [nome-locale].unipiazza.it metti il link della tua Vetrina, che trovi nel gestionale in **Vetrina** e poi **Informazioni**, nel riquadro **Condividi la tua Vetrina**. Se nel tuo programma fedeltà i gettoni per ogni euro sono diversi, cambia anche quel numero 😉
 
 Vuoi sapere tutto sul QR Code e sul link della tua Vetrina? Leggi [Porta i clienti nella tua Vetrina con QR Code, link e volantini](https://supporto.unipiazza.it/it/articles/66239-porta-i-clienti-nella-tua-vetrina-con-qr-code-link-e-volantini).
 

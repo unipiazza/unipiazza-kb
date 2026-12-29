@@ -8,8 +8,8 @@ description: 'La sezione "Impostazioni Wallet & Gift Card" ti permette di attiva
 status: published
 written_by: 2961
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Nella sezione "[Impostazioni Wallet & Gift Card](https://partner.unipiazza.it/wallet/impostazioni)" del tuo gestionale Unipiazza, hai la possibilità di personalizzare come i clienti interagiscono con le opzioni di pagamento e regalo nel tuo negozio. Ecco come puoi impostare tutto passo per passo:
@@ -48,6 +48,6 @@ Nella sezione "[Impostazioni Wallet & Gift Card](https://partner.unipiazza.it/wa
 
 Con queste impostazioni ben definite, il tuo negozio sarà in grado di offrire un'esperienza di pagamento più agevole e conveniente, incentivando i clienti a spendere di più e a tornare più spesso, grazie alla praticità e ai vantaggi offerti da Wallet e Gift Card.
 
-<table style="min-width: 25px"><colgroup><col></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Nota Bene!</strong> Attivare le Gift Card non crea da solo una cover sul Chiosco. Se vuoi farle conoscere ai clienti in negozio, crea tu una cover con un'immagine e un testo dedicati nella sezione Cover Chiosco, come spieghiamo in <a target="_blank" rel="noopener noreferrer nofollow" href="https://supporto.unipiazza.it/it/articles/28259-come-cambio-le-immagini-cover-che-compaiono-sul-chiosco">Come cambio le immagini Cover che compaiono sul Chiosco?</a></p></td></tr></tbody></table>
+<table style="min-width: 25px"><colgroup><col></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Nota Bene!</strong> Attivare le Gift Card non crea da solo una schermata sul Chiosco. Se vuoi farle conoscere ai clienti in negozio, creane una tu con una foto e un testo dedicati in <strong>Chiosco</strong> e poi <strong>Schermate</strong>, come spieghiamo in <a target="_blank" rel="noopener noreferrer nofollow" href="https://supporto.unipiazza.it/it/articles/28259-come-cambio-le-immagini-cover-che-compaiono-sul-chiosco">Come gestire le Schermate del Chiosco</a></p></td></tr></tbody></table>
 
 <table style="min-width: 25px"><colgroup><col></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Promuovile!</strong> <a target="_blank" rel="noopener noreferrer nofollow" href="https://supporto.unipiazza.it/it/articles/25651-promuovi-le-tue-giftcard">Usa questo template</a> per far sapere ai tuoi clienti che possono acquistare le Gift Card da te.</p></td></tr></tbody></table>

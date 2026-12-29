@@ -26,3 +26,4 @@ Specifica completa in `BRIEF.md` [[BRIEF]] · audit dei problemi aperti in `AUDI
   - Aura su Customerly, cosa dire quando scala fuori orario: [[proposta-aura-fuori-orario-2026-11-23]]
     - Risposta nel thread di #news per Tommaso e Roberta: [[messaggio-thread-aura-fuori-orario-2026-11-23]]
 - Messaggio per #news su Recensioni, Pagine e Premio sbloccato (22/12/2026), bozza: [[messaggio-news-2026-12-22]]
+- Messaggio per #news sulla nuova sezione Chiosco (29/12/2026), bozza: [[messaggio-news-2026-12-29]]

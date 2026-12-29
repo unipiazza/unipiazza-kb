@@ -21,15 +21,15 @@ keywords:
   - iscrizione
   - condividi
 locale: it
-updated_at: '2026-11-06'
-last_synced: '2026-11-09'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Sai qual è la porta d’ingresso del tuo programma fedeltà? È la tua Vetrina. Da lì i tuoi clienti si iscrivono, scoprono i premi, leggono le novità e controllano quanti gettoni hanno. Più persone ci arrivano, più iscritti raccogli 😉<br><br>Per farle arrivare c’è un modo semplicissimo, il QR Code della tua Vetrina. Ti spieghiamo dove trovarlo, come condividerlo e come trasformarlo in volantini, locandine e post in pochi minuti.
 
 **Dove trovi il QR Code della tua Vetrina**
 
-1️⃣ **Apri la sezione Vetrina**<br>Nel gestionale vai in **Vetrina** e poi in **Web & App**.
+1️⃣ **Apri la sezione Vetrina**<br>Nel gestionale vai in **Vetrina** e poi in **Informazioni**.
 
 2️⃣ **Cerca il riquadro “Condividi la tua Vetrina”**<br>Lo trovi a destra, sopra gli orari di apertura. Il tuo QR Code è già pronto, non devi fare niente.
 

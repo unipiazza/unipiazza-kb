@@ -8,8 +8,8 @@ description: La Vetrina è la pagina della tua attività dove i clienti si iscri
 status: published
 written_by: 2961
 locale: it
-updated_at: '2026-12-16'
-last_synced: '2026-12-16'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 La tua Vetrina è la porta d’ingresso del tuo programma fedeltà 🏪 È la pagina della tua attività dove i clienti si iscrivono, scoprono i premi, leggono le novità e controllano quanti gettoni hanno.
@@ -38,13 +38,11 @@ Da ottobre 2026 la Vetrina ha una grafica tutta nuova, e a parlare è la tua att
 
 **Cosa puoi inserire**
 
-Dalla sezione [Vetrina](https://partner.unipiazza.it/vetrina) del Gestionale scegli cosa mostrare ai tuoi clienti. Se hai più punti vendita, selezionane uno dal menu in alto, perché la Vetrina si modifica un locale alla volta. Quando hai finito premi **Salva modifiche** in fondo alla pagina. Se il bottone è grigio, scrivici e lo sistemiamo.
+Nel Gestionale vai in **Vetrina** e poi in [Informazioni](https://partner.unipiazza.it/vetrina), e scegli cosa mostrare ai tuoi clienti. Se hai più punti vendita, selezionane uno dal menu in alto, perché la Vetrina si modifica un locale alla volta. Appena cambi qualcosa, in fondo allo schermo compare la barra con il bottone **Salva modifiche**. Se non lo vedi, scrivici e ti aiutiamo.
 
 🏷️ **Nome attività commerciale**<br>È il nome che compare sulla Vetrina, nell'App Unipiazza e nell'intestazione delle campagne che mandi ai tuoi clienti.
 
-⚠️ **Il nome decide anche l'indirizzo della Vetrina**<br>Se lo cambi, prima di salvare il Gestionale ti avvisa. L'indirizzo attuale smette di funzionare e ne nasce uno nuovo, costruito sul nuovo nome. QR Code stampati, volantini e link che hai già condiviso porterebbero a una pagina che non c'è più, quindi dopo il cambio scarica il nuovo QR Code e aggiorna tutto. Se vuoi cambiare solo il nome che si vede sul Chiosco, usa **Nome Chiosco**.
-
-📟 **Nome Chiosco**<br>È il nome che compare sul tuo Chiosco Unipiazza. Se lo lasci vuoto usiamo il nome dell'attività.
+⚠️ **Il nome decide anche l'indirizzo della Vetrina**<br>Se lo cambi, prima di salvare il Gestionale ti avvisa. L'indirizzo attuale smette di funzionare e ne nasce uno nuovo, costruito sul nuovo nome. QR Code stampati, volantini e link che hai già condiviso porterebbero a una pagina che non c'è più, quindi dopo il cambio scarica il nuovo QR Code e aggiorna tutto. Se vuoi cambiare solo il nome che si vede sul Chiosco, vai in **Chiosco** e poi **Aspetto**, come ti spieghiamo in [Cosa vedo nella sezione Chiosco?](https://supporto.unipiazza.it/it/articles/74879-cosa-vedo-nella-sezione-chiosco) [[cosa-vedo-nella-sezione-chiosco]]
 
 📝 **Descrizione**<br>Racconta in breve la tua attività e i suoi punti di forza, fino a 600 caratteri spazi inclusi. Compare sulla Vetrina e nell'App, e la leggono anche i motori di ricerca.
 
@@ -58,11 +56,11 @@ Dalla sezione [Vetrina](https://partner.unipiazza.it/vetrina) del Gestionale sce
 
 🗂️ **Categoria merceologica**<br>Scegli la categoria che descrive meglio la tua attività.
 
-🌈 **Colore Vetrina & Chiosco**<br>È il colore di bottoni, premi e icone sulla Vetrina e sul Chiosco. Se nella pagina vedi questo campo, puoi sceglierlo tu. La grafica con i tuoi colori la attiviamo noi, ed è già inclusa con il Chiosco Elite. Se non vedi il campo e la vuoi, chiedicelo.
+🌈 **Colore**<br>È il colore di bottoni, premi e icone, e vale sia per la Vetrina sia per il Chiosco. Scegli quello del tuo locale. Se hai il Chiosco, in **Chiosco** e poi **Aspetto** vedi subito l'anteprima di come viene.
 
-📸 **Immagini copertina attività**<br>Sono le foto in cima alla Vetrina. Puoi caricarne fino a 3, e il Gestionale le ritaglia in formato 16:10. Le misure giuste le trovi in [Guida alle Risoluzioni delle Immagini su Unipiazza](https://supporto.unipiazza.it/it/articles/38701-guida-alle-risoluzioni-delle-immagini) [[guida-alle-risoluzioni-delle-immagini]].
+📸 **Foto**<br>Sono le foto in cima alla Vetrina. Puoi caricarne fino a 3, e il Gestionale le ritaglia in formato 16:10. Le misure giuste le trovi in [Guida alle Risoluzioni delle Immagini su Unipiazza](https://supporto.unipiazza.it/it/articles/38701-guida-alle-risoluzioni-delle-immagini) [[guida-alle-risoluzioni-delle-immagini]].
 
-<table style="min-width: 25px;"><colgroup><col style="min-width: 25px;"></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Nota Bene!</strong> Le immagini copertina sono diverse dalle immagini “cover” che scorrono sul Chiosco e non vanno confuse. Per saperne di più sulle Cover Chiosco, <a target="_blank" rel="noopener noreferrer nofollow" href="https://supporto.unipiazza.it/it/articles/28259-come-cambio-le-immagini-cover-che-compaiono-sul-chiosco"><u>leggi questo articolo dedicato.</u></a></p></td></tr></tbody></table>
+<table style="min-width: 25px;"><colgroup><col style="min-width: 25px;"></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Nota Bene!</strong> Le foto della Vetrina sono diverse dalle <strong>Schermate</strong> che scorrono sul Chiosco e non vanno confuse. Per saperne di più sulle Schermate, <a target="_blank" rel="noopener noreferrer nofollow" href="https://supporto.unipiazza.it/it/articles/28259-come-cambio-le-immagini-cover-che-compaiono-sul-chiosco"><u>leggi questo articolo dedicato.</u></a></p></td></tr></tbody></table>
 
 [[come-cambio-le-immagini-cover-che-compaiono-sul-chiosco]]
 

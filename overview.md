@@ -5,7 +5,7 @@ Aggiorna questo file ogni volta che aggiungi, rimuovi o cambi lo status di un ar
 
 - **Collezioni attive:** 15
 - **Collezioni archivio:** 5
-- **Articoli totali:** 169 in locale, 168 su Customerly (123 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
+- **Articoli totali:** 170 in locale, 169 su Customerly (124 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
 - **Lingua:** `it` (solo italiano)
 - **Sync target:** Customerly via MCP `customerly`
 
@@ -27,7 +27,7 @@ Per audit e issues → vedi `AUDIT-KB.md`.
 | 06-modelli-campagne | 3911 | Modelli Campagne | 8 | 🙈 tutti draft dal 2026-11-11, collezione nascosta |
 | 07-booster-e-abbonamenti | 7236 | Booster Vendite e Abbonamenti | 4 | ✅ |
 | 08-wallet-e-gift-card | 7199 | Wallet e Gift Card | 5 | ❌ specifiche errate (slot, limiti) |
-| 09-vetrina | 7200 | Vetrina | 12 | ✅ |
+| 09-vetrina | 7200 | Vetrina | 13 | ✅ |
 | 10-pagamenti-e-fatturazione | 676 | Pagamenti & Fatturazione | 4 | ✅ |
 | 11-integrazioni | 8104 | Integrazioni | 6 | ⚠️ articolo Android con errori copia-incolla |
 | 12-impostazioni | 7257 | Impostazioni | 4 | ✅ |
@@ -232,12 +232,12 @@ Pagamenti prepagati e gift card digitali. ❌ Specifiche errate: articoli indica
 
 ### 09 — Vetrina · `collection_id: 7200`
 
-Vetrina, QR Code e volantini, vetrina sulla Home del telefono, regolamento del locale, cover chiosco, pacchetto custom. Il 2026-11-09 è stato creato 70112 (regolamento) e aggiornati 28255 (nuova grafica, con screenshot di Panificio Demo) e 66239. Il vecchio articolo sui flyer (42912) è in bozza dal 06/10/2026, sostituito dal 66239. Il 2026-11-20 è stato creato e pubblicato 71235 «Come modificare gli orari di apertura» [[come-modificare-gli-orari-di-apertura]], verificato sul codice di gestionale, sito e app del Chiosco (gli orari decidono anche lo spegnimento automatico del Chiosco). Lo stesso giorno è stato sincronizzato il 28255 con il link al 71235. Review delle funzionalità non coperte in [[review-funzionalita-gestionale-2026-11-20]]. Il 2026-12-16 sono stati creati e pubblicati i quattro articoli sulle **Pagine** (Landing Partner, la novità del 16/12): 74849 [[cosa-sono-le-pagine]], 74850 [[come-creare-una-pagina-passo-passo]], 74851 [[i-messaggi-di-una-pagina-e-gli-allegati]] e 74852 [[partecipanti-prenotazioni-e-numeri-di-una-pagina]]. Sono verificati sul codice di unipiazza-web-partner-v2 e di unipiazza-api, e sul PDF di Tommaso, e sono senza screenshot. Il promemoria dell'evento è descritto solo come «il giorno prima», perché l'editor dice «alle 10» e il backend lo manda alle 18:30. Lo stesso giorno 28255 ha avuto un paragrafo sulle Pagine. Il 2026-12-22 i quattro articoli sono stati riallineati al codice online (Pagine su più punti vendita, prenotazioni aperte fino all'orario di fine, posti finiti con la pagina ancora attiva, chi è già cliente partecipa senza accesso, promemoria alle 18:30). Il Wallet è scritto come 5€, 10€, 20€ o 50€, perché i 15€ che l'editor propone vengono rifiutati dall'API alla pubblicazione.
+Vetrina, QR Code e volantini, vetrina sulla Home del telefono, regolamento del locale, sezione Chiosco (Schermate, Aspetto, Impostazioni), pacchetto custom. Il 2026-11-09 è stato creato 70112 (regolamento) e aggiornati 28255 (nuova grafica, con screenshot di Panificio Demo) e 66239. Il vecchio articolo sui flyer (42912) è in bozza dal 06/10/2026, sostituito dal 66239. Il 2026-11-20 è stato creato e pubblicato 71235 «Come modificare gli orari di apertura» [[come-modificare-gli-orari-di-apertura]], verificato sul codice di gestionale, sito e app del Chiosco (gli orari decidono anche lo spegnimento automatico del Chiosco). Lo stesso giorno è stato sincronizzato il 28255 con il link al 71235. Review delle funzionalità non coperte in [[review-funzionalita-gestionale-2026-11-20]]. Il 2026-12-16 sono stati creati e pubblicati i quattro articoli sulle **Pagine** (Landing Partner, la novità del 16/12): 74849 [[cosa-sono-le-pagine]], 74850 [[come-creare-una-pagina-passo-passo]], 74851 [[i-messaggi-di-una-pagina-e-gli-allegati]] e 74852 [[partecipanti-prenotazioni-e-numeri-di-una-pagina]]. Sono verificati sul codice di unipiazza-web-partner-v2 e di unipiazza-api, e sul PDF di Tommaso, e sono senza screenshot. Il promemoria dell'evento è descritto solo come «il giorno prima», perché l'editor dice «alle 10» e il backend lo manda alle 18:30. Lo stesso giorno 28255 ha avuto un paragrafo sulle Pagine. Il 2026-12-22 i quattro articoli sono stati riallineati al codice online (Pagine su più punti vendita, prenotazioni aperte fino all'orario di fine, posti finiti con la pagina ancora attiva, chi è già cliente partecipa senza accesso, promemoria alle 18:30). Il Wallet è scritto come 5€, 10€, 20€ o 50€, perché i 15€ che l'editor propone vengono rifiutati dall'API alla pubblicazione.
 
 | article_id | Titolo | slug | status |
 |---|---|---|---|
 | 28255 | Cos'è e a cosa serve la Vetrina? | cos-e-e-a-cosa-serve-la-vetrina | published |
-| 28259 | Come cambio le immagini Cover che compaiono sul Chiosco? | come-cambio-le-immagini-cover-che-compaiono-sul-chiosco | published |
+| 28259 | Come gestire le Schermate del Chiosco | come-cambio-le-immagini-cover-che-compaiono-sul-chiosco | published (riscritto il 2026-12-29, slug invariato) |
 | 42911 | Come personalizzare graficamente le tue Tessere Fedeltà fisiche | pacchetto-custom-personalizza-il-tuo-kit-fedelta | published |
 | 42912 | Come creare Flyer personalizzati per il tuo locale | come-creare-flyer-personalizzati-per-il-tuo-locale | draft |
 | 66239 | Porta i clienti nella tua Vetrina con QR Code, link e volantini | porta-i-clienti-nella-tua-vetrina-con-qr-code-link-e-volantini | published |
@@ -248,6 +248,7 @@ Vetrina, QR Code e volantini, vetrina sulla Home del telefono, regolamento del l
 | 74850 | Come creare una Pagina passo passo | come-creare-una-pagina-passo-passo | published |
 | 74851 | I messaggi di una Pagina e gli allegati | i-messaggi-di-una-pagina-e-gli-allegati | published |
 | 74852 | Partecipanti, prenotazioni e numeri di una Pagina | partecipanti-prenotazioni-e-numeri-di-una-pagina | published |
+| 74879 | Cosa vedo nella sezione Chiosco? | cosa-vedo-nella-sezione-chiosco | published (creato il 2026-12-29) |
 
 ---
 

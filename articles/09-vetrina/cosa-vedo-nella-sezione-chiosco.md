@@ -1,5 +1,5 @@
 ---
-article_id:
+article_id: 74879
 collection_id: 7200
 collection: 🏪 Vetrina
 title: "Cosa vedo nella sezione Chiosco?"
@@ -20,8 +20,8 @@ keywords:
   - modalità fun
   - cover chiosco
 locale: it
-updated_at:
-last_synced:
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Il tuo Chiosco adesso ha una sezione tutta sua nel Gestionale 🎉 Prima le sue opzioni erano un po' in **Vetrina** e un po' in **Impostazioni**. Da dicembre 2026 le trovi insieme nel menu a sinistra, alla voce **Chiosco**.
@@ -32,7 +32,7 @@ Dentro ci sono tre pagine:
 2. **Aspetto**, con il colore e il nome del tuo locale.
 3. **Impostazioni**, con lo spegnimento e la Modalità Fun.
 
-Quando salvi, il Chiosco acceso e collegato a internet si aggiorna da solo. In negozio non devi toccare niente 😊
+Quando cambi qualcosa, il Chiosco acceso e collegato a internet si aggiorna da solo. In negozio non devi toccare niente 😊
 
 ## Schermate
 
@@ -44,7 +44,7 @@ Ti spieghiamo tutto in [Come gestire le Schermate del Chiosco](https://supporto.
 
 Qui il Chiosco prende i colori del tuo locale.
 
-![La pagina Aspetto con il colore verde scelto, il Nome sul Chiosco e l'anteprima della schermata](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/NUOVO_Chiosco-Aspetto.jpg)
+![La pagina Aspetto con il colore verde scelto, il Nome sul Chiosco e l'anteprima della schermata](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/74879_Chiosco-Aspetto.jpg)
 
 🎨 **Colore**<br>Scegli uno degli otto colori pronti, oppure premi **Scegli** e trova quello esatto del tuo locale. È il colore del bottone e delle etichette sul Chiosco, e vale anche per la tua Vetrina.
 
@@ -58,7 +58,7 @@ Quando ti piace, premi **Salva** in alto a destra. Il bottone resta grigio finch
 
 Qui non c'è un bottone per salvare. Ogni cambio vale subito, e te lo conferma la scritta *Salvato*.
 
-![Il menu Chiosco con la pagina Impostazioni, l'orario di Spegnimento e l'interruttore della Modalità Fun](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/NUOVO_Chiosco-Impostazioni.jpg)
+![Il menu Chiosco con la pagina Impostazioni, l'orario di Spegnimento e l'interruttore della Modalità Fun](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/74879_Chiosco-Impostazioni.jpg)
 
 🌙 **Spegnimento**<br>Quello che trovi nel riquadro dipende dal Chiosco che hai:
 

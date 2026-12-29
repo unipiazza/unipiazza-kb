@@ -8,8 +8,8 @@ description: 'Impostare un Abbonamento prepagato su Unipiazza è un processo che
 status: published
 written_by: 2961
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Creare un Abbonamento prepagato è un ottimo modo per offrire valore aggiunto ai tuoi clienti e assicurarti un introito costante. Ecco i passi da seguire nel tuo Gestionale Partner Unipiazza per impostare un nuovo abbonamento:
@@ -32,7 +32,7 @@ Creare un Abbonamento prepagato è un ottimo modo per offrire valore aggiunto ai
     
 -   **Punti vendita:** Se hai più punti vendita, scegli dove sarà attivo l'abbonamento. Devono dare tutti gli stessi gettoni per euro, altrimenti il Gestionale non ti fa salvare.
     
--   **Dettagli:** Decide se vuoi che l'abbonamento venga pubblicizzato automaticamente sulla tua vetrina.
+-   **Dettagli:** Scegli se pubblicizzare l'abbonamento sul tuo Chiosco. Con l'opzione accesa prepariamo noi una schermata con la terza foto della tua Vetrina, quindi controlla di averne caricate tre in **Vetrina** e poi **Informazioni**. La schermata la trovi in **Chiosco** e poi **Schermate**, come ti spieghiamo in [Come gestire le Schermate del Chiosco](https://supporto.unipiazza.it/it/articles/28259-come-cambio-le-immagini-cover-che-compaiono-sul-chiosco) [[come-cambio-le-immagini-cover-che-compaiono-sul-chiosco]]
     
 -   **Salva:** Una volta che hai inserito tutte le informazioni e sei soddisfatto dell'anteprima, salva l'abbonamento. Ora è pronto per essere acquistato dai tuoi clienti.
     
@@ -45,7 +45,7 @@ Vai in **Abbonamenti** e premi sull'abbonamento che vuoi cambiare.
 
 🔒 **Resta com'è**<br>Nome, tipo di offerta, prezzo singolo, quantità, prezzo scontato e prodotti in omaggio non si cambiano più. Se vuoi un prezzo o una quantità diversi, crea un abbonamento nuovo e disattiva quello vecchio.
 
-✏️ **Si può cambiare**<br>L'icona, l'opzione per pubblicizzarlo sulla vetrina e, se hai più punti vendita, i punti vendita in cui è attivo. Puoi aggiungerne di nuovi, ma non togliere quelli già scelti.
+✏️ **Si può cambiare**<br>L'icona, l'opzione per pubblicizzarlo sul Chiosco e, se hai più punti vendita, i punti vendita in cui è attivo. Puoi aggiungerne di nuovi, ma non togliere quelli già scelti.
 
 ## Come disattivo o elimino un Abbonamento
 

@@ -25,15 +25,15 @@ keywords:
 sort: 4
 is_featured: false
 locale: it
-updated_at: '2026-11-21'
-last_synced: '2026-11-21'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Hai allungato l'orario per le feste o hai deciso di chiudere il lunedì? Dillo anche alla tua Vetrina 🕒 Molti clienti la guardano prima di uscire di casa, e trovare la serranda abbassata non piace a nessuno. Gli orari si cambiano in un minuto dal Gestionale, da computer o dal browser del telefono.
 
 ## Dove li trovi
 
-Nel Gestionale vai in **Vetrina** e poi in **Web & App**. Il riquadro **Orari di apertura** è a destra, sotto **Condividi la tua Vetrina**. Dal telefono lo trovi scorrendo la pagina verso il basso.
+Nel Gestionale vai in **Vetrina** e poi in **Informazioni**. Il riquadro **Orari di apertura** è a destra, sotto **Condividi la tua Vetrina**. Dal telefono lo trovi scorrendo la pagina verso il basso.
 
 Se hai più punti vendita, scegli prima quello giusto dal menu in alto. Ogni punto vendita ha i suoi orari, e con tutti i punti vendita selezionati la Vetrina non si può modificare.
 
@@ -51,16 +51,16 @@ Premi il **+** accanto agli orari (*Aggiungi fascia oraria*) e compila la second
 **4. Copia gli orari negli altri giorni**
 Non serve rifare tutto sette volte 😉 Sul giorno che hai già sistemato premi l'icona **Copia orari**. Nella finestra **Copia orari in** spunta i giorni con gli stessi orari, oppure **Seleziona tutto**, e premi **Copia**. I giorni scelti si accendono da soli e ricevono anche la seconda fascia, se c'è.
 
-**5. Controlla il riepilogo e salva**
-Sotto gli orari c'è il riepilogo della settimana, cioè quello che leggono i tuoi clienti. Se è tutto giusto, scorri fino in fondo alla pagina e premi **Salva modifiche**. Quando compare *Vetrina salvata con successo* hai finito.
+**5. Controlla e salva**
+Appena cambi qualcosa, in fondo allo schermo compare la barra *Modifiche non salvate*. Ricontrolla gli orari e premi **Salva modifiche**. Quando leggi *Vetrina salvata con successo* hai finito. Se invece vuoi lasciare tutto com'era, premi **Annulla**.
 
 💡 Se chiudi dopo mezzanotte, come capita a pub e cocktail bar, scegli semplicemente l'orario di chiusura del giorno dopo (per esempio dalle 18:00 alle 2:00).
 
 ## Se non riesci a salvare
 
-⚠️ **Compare "Controlla di aver inserito tutti i dati"**<br>Di solito manca un orario. Cerca la casella con la scritta rossa *Inserisci un orario*, perché hai messo l'apertura e non la chiusura, o il contrario. **Salva modifiche** salva tutta la pagina della Vetrina, quindi controlla anche che nome e telefono siano compilati, perché sono obbligatori.
+⚠️ **Compare "Controlla i campi segnati in rosso"**<br>Di solito manca un orario. Cerca la casella con la scritta rossa *Inserisci un orario*, perché hai messo l'apertura e non la chiusura, o il contrario. **Salva modifiche** salva tutta la pagina della Vetrina, quindi controlla anche che nome e telefono siano compilati, perché sono obbligatori.
 
-🔒 **Il bottone Salva modifiche è grigio**<br>Scrivici e lo sistemiamo noi.
+🔍 **Non trovi il bottone Salva modifiche?**<br>Compare solo dopo che hai cambiato qualcosa. Se continui a non vederlo, scrivici e ti aiutiamo.
 
 ## Cosa vedono i tuoi clienti
 
@@ -68,11 +68,13 @@ Sulla tua Vetrina, nella sezione **Orari e contatti**, i clienti trovano tutta l
 
 ## Gli orari decidono anche quando si spegne il Chiosco
 
-In **Impostazioni** scegli l'**Orario spegnimento Chiosco**. Da quell'ora il Chiosco fornito da Unipiazza si spegne da solo quando nessuno lo usa da un po', ma solo se in quel momento, secondo i tuoi orari, risulti chiuso. Se gli orari dicono che sei ancora aperto, il Chiosco resta acceso.
+In **Chiosco** e poi **Impostazioni** scegli da che ora si può spegnere il Chiosco, nel riquadro **Spegnimento**. Da quell'ora si spegne da solo quando nessuno lo usa da 20 minuti, ma solo se in quel momento, secondo i tuoi orari, risulti chiuso. Se gli orari dicono che sei ancora aperto, il Chiosco resta acceso.
 
-🌙 **Il Chiosco si spegne mentre sei aperto?**<br>Controlla che l'orario di chiusura di quel giorno sia giusto. Se si spegne sempre a mezzanotte, potrebbe essere lo spegnimento programmato del tablet, e ti spieghiamo come toglierlo in [Come disabilitare lo spegnimento automatico del Chiosco](https://supporto.unipiazza.it/it/articles/61924-come-disabilitare-lo-spegnimento-automatico-del-chiosco) [[come-disabilitare-lo-spegnimento-automatico-del-chiosco]].
+Questo vale per i Chioschi Unipiazza dei modelli precedenti. Se hai un Chiosco Honor, accensione e spegnimento si impostano direttamente sul Chiosco e gli orari di apertura non contano. Trovi i passi in [Come impostare l'accensione e lo spegnimento del Chiosco](https://supporto.unipiazza.it/it/articles/61924-come-disabilitare-lo-spegnimento-automatico-del-chiosco) [[come-disabilitare-lo-spegnimento-automatico-del-chiosco]].
 
-☀️ **Il Chiosco resta acceso anche a locale chiuso?**<br>Controlla che gli orari non ti diano aperto a quell'ora, per esempio un giorno di chiusura rimasto acceso. Le altre impostazioni le trovi in [Cosa vedo nella sezione Impostazioni?](https://supporto.unipiazza.it/it/articles/30018-cosa-vedo-nella-sezione-impostazioni) [[cosa-vedo-nella-sezione-impostazioni]]
+🌙 **Il Chiosco si spegne mentre sei aperto?**<br>Controlla che l'orario di chiusura di quel giorno sia giusto. Se hai un Chiosco Honor, controlla l'orario di spegnimento impostato sul Chiosco.
+
+☀️ **Il Chiosco resta acceso anche a locale chiuso?**<br>Controlla che gli orari non ti diano aperto a quell'ora, per esempio un giorno di chiusura rimasto acceso. Le altre opzioni del Chiosco le trovi in [Cosa vedo nella sezione Chiosco?](https://supporto.unipiazza.it/it/articles/74879-cosa-vedo-nella-sezione-chiosco) [[cosa-vedo-nella-sezione-chiosco]]
 
 ## Ferie e chiusure straordinarie
 

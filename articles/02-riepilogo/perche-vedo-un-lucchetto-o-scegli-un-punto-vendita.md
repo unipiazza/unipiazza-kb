@@ -18,8 +18,8 @@ keywords:
   - pagina vuota
 is_featured: false
 locale: it
-updated_at: '2026-12-22'
-last_synced: '2026-12-22'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Hai aperto una sezione del Gestionale e l'hai trovata con un lucchetto, oppure al posto dei dati c'è solo un invito a scegliere un punto vendita? Tranquillo, non si è rotto niente. Sono due cose diverse e ti spieghiamo come funzionano. 😊
@@ -42,15 +42,16 @@ Ecco dove ti succede:
 
 1. **Premi**, che si vedono e si modificano locale per locale.
 2. **Vetrina** e **Impostazioni**. Le [Pagine](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]] invece le vedi anche con **Tutti** selezionati.
-3. **Impostazioni del Wallet**, tranne che nelle catene (vedi sotto).
-4. **Piano & Consumi**, con piano, consumi e fatture.
-5. **Dispositivi**, per generare il codice di collegamento.
-6. **Integrazioni API**, per creare le chiavi.
-7. **Calendario eventi**.
-8. **Olivia**, tranne nelle catene che condividono lo stesso programma fedeltà.
-9. **Automazioni**, tranne quando i tuoi locali formano un brand o una catena con le stesse Automazioni.
-10. **Recensioni**, perché ogni locale ha la sua scheda Google.
-11. **Profilo cliente**, dove con **Tutti** selezionati il bottone **Azioni** resta grigio.
+3. **Aspetto** e **Impostazioni** del Chiosco. Le [Schermate](https://supporto.unipiazza.it/it/articles/28259-come-cambio-le-immagini-cover-che-compaiono-sul-chiosco) [[come-cambio-le-immagini-cover-che-compaiono-sul-chiosco]] invece le vedi anche con **Tutti** selezionati.
+4. **Impostazioni del Wallet**, tranne che nelle catene (vedi sotto).
+5. **Piano & Consumi**, con piano, consumi e fatture.
+6. **Dispositivi**, per generare il codice di collegamento.
+7. **Integrazioni API**, per creare le chiavi.
+8. **Calendario eventi**.
+9. **Olivia**, tranne nelle catene che condividono lo stesso programma fedeltà.
+10. **Automazioni**, tranne quando i tuoi locali formano un brand o una catena con le stesse Automazioni.
+11. **Recensioni**, perché ogni locale ha la sua scheda Google.
+12. **Profilo cliente**, dove con **Tutti** selezionati il bottone **Azioni** resta grigio.
 
 Ti basta scegliere il locale dal menu in alto e la sezione si riempie.
 

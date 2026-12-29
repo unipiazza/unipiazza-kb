@@ -25,8 +25,8 @@ keywords:
   - più punti vendita
 is_featured: false
 locale: it
-updated_at: '2026-12-22'
-last_synced: '2026-12-22'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Creare una Pagina è come compilare una scheda a passi. Parti da un esempio, Olivia scrive la bozza, tu la rileggi, la sistemi e premi **Pubblica**. Se non sai cosa sono le Pagine, parti da [Cosa sono le Pagine e a cosa servono](https://supporto.unipiazza.it/it/articles/74849-cosa-sono-le-pagine) [[cosa-sono-le-pagine]].
@@ -75,7 +75,7 @@ Se togli il locale che hai scelto nel menu in alto, la pagina non compare più n
 
 ### Pagina
 
-Scrivi il **Titolo** (80 caratteri), il **Testo** (600 caratteri) e il **Testo del bottone** (30 caratteri). Aggiungi fino a **6 foto** e scegli quale fa da copertina. Il logo e i colori arrivano dalla tua Vetrina, e li cambi in **Web & App**. Con **Anteprima** vedi la pagina come la vedrà il cliente.
+Scrivi il **Titolo** (80 caratteri), il **Testo** (600 caratteri) e il **Testo del bottone** (30 caratteri). Aggiungi fino a **6 foto** e scegli quale fa da copertina. Il logo e i colori arrivano dalla tua Vetrina, e li cambi in **Informazioni**. Con **Anteprima** vedi la pagina come la vedrà il cliente.
 
 ### Modulo
 

@@ -18,19 +18,19 @@ keywords:
 sort: 3
 is_featured: false
 locale: it
-updated_at: '2026-12-08'
-last_synced: '2026-12-08'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Il Chiosco Unipiazza può spegnersi da solo la sera, dopo la chiusura 🌙 Così di notte consuma meno e tu non devi ricordarti di spegnerlo. Come si fa però dipende dal modello che hai.
 
 ## Prima di tutto, quale Chiosco hai?
 
-🆕 **Chiosco Honor**<br>È quello che spediamo oggi con il Kit Full, e sul retro c'è scritto HONOR. **Questa guida vale solo per lui.** Accensione e spegnimento si impostano sul Chiosco, con i passi che trovi qui sotto. L'orario di spegnimento che trovi nel Gestionale su questo modello non ha effetto.
+🆕 **Chiosco Honor**<br>È quello che spediamo oggi con il Kit Full, e sul retro c'è scritto HONOR. **Questa guida vale solo per lui.** Accensione e spegnimento si impostano sul Chiosco, con i passi che trovi qui sotto. Li trovi in breve anche nel Gestionale, in **Chiosco** e poi **Impostazioni**.
 
-🕰️ **Chiosco Unipiazza di un modello precedente**<br>Qui lo spegnimento lo scegli dal Gestionale, in **Impostazioni**, alla voce **Orario spegnimento Chiosco**. Da quell'ora il Chiosco si spegne da solo, ma solo quando secondo i tuoi orari di apertura sei chiuso e nessuno lo usa da 20 minuti. Senza orari di apertura non si spegne mai, quindi controlla che siano giusti come ti spieghiamo in [Come modificare gli orari di apertura](https://supporto.unipiazza.it/it/articles/71235-come-modificare-gli-orari-di-apertura) [[come-modificare-gli-orari-di-apertura]]. I passi qui sotto non valgono per questo modello.
+🕰️ **Chiosco Unipiazza di un modello precedente**<br>Qui lo spegnimento lo scegli dal Gestionale, in **Chiosco** e poi **Impostazioni**. Nel riquadro **Spegnimento** apri il menu **Dalle** e scegli l'ora, fra le 18:00 e le 5:00. Da quell'ora il Chiosco si spegne da solo, ma solo quando secondo i tuoi orari di apertura sei chiuso e nessuno lo usa da 20 minuti. Senza orari di apertura non si spegne mai, quindi controlla che siano giusti come ti spieghiamo in [Come modificare gli orari di apertura](https://supporto.unipiazza.it/it/articles/71235-come-modificare-gli-orari-di-apertura) [[come-modificare-gli-orari-di-apertura]]. I passi qui sotto non valgono per questo modello.
 
-🤔 **Tablet di un'altra marca** (per esempio il tuo, se hai il Kit Lite)<br>Non sappiamo se ha un'impostazione per spegnersi e riaccendersi da solo, perché cambia da un modello all'altro. Scrivici e lo controlliamo insieme.
+🤔 **Tablet di un'altra marca** (per esempio il tuo, se hai il Kit Lite)<br>Non sappiamo se ha un'impostazione per spegnersi e riaccendersi da solo, perché cambia da un modello all'altro. In **Chiosco** e poi **Impostazioni** premi **Chiedi all'assistenza** e lo controlliamo insieme.
 
 ## Chiosco Honor, come si imposta
 

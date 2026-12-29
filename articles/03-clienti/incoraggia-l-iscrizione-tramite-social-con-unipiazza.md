@@ -22,8 +22,8 @@ keywords:
 sort: 10
 is_featured: false
 locale: it
-updated_at: '2026-11-12'
-last_synced: '2026-11-12'
+updated_at: '2026-12-29'
+last_synced: '2026-12-29'
 ---
 
 Vuoi che più clienti si iscrivano al tuo programma fedeltà? I social sono il modo più veloce per farlo sapere a tutti. Qui trovi come creare le immagini da pubblicare, i testi da copiare e gli esempi di chi lo ha già fatto.
@@ -39,7 +39,7 @@ Con il nostro generatore crei in pochi minuti un post per Instagram e Facebook e
 
 ![Il generatore di volantini: a sinistra testi e immagini da personalizzare, a destra l’anteprima con i premi della Vetrina e il QR Code](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/66239_Generatore-volantini.jpg)
 
-Dal gestionale ci arrivi anche con il tasto **Crea volantino**, in **Vetrina** e poi **Web & App**, e così trovi già tutto compilato. Nella storia, al posto del QR Code, c’è una freccia che indica dove mettere l’adesivo Link di Instagram con l’indirizzo della tua Vetrina.
+Dal gestionale ci arrivi anche con il tasto **Crea volantino**, in **Vetrina** e poi **Informazioni**, e così trovi già tutto compilato. Nella storia, al posto del QR Code, c’è una freccia che indica dove mettere l’adesivo Link di Instagram con l’indirizzo della tua Vetrina.
 
 ![Il riquadro «Condividi la tua Vetrina» con il QR Code, il link da copiare e i bottoni «Scarica QR» e «Crea volantino»](https://up-kb-assets.s3.eu-west-3.amazonaws.com/09-vetrina/66239_Condividi-la-tua-Vetrina.png)
 
