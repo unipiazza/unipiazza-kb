@@ -9,7 +9,7 @@ bozza propone un articolo nuovo e qualche ritocco agli articoli che rimandano al
 ## Cosa ho trovato
 
 1. **Nessun articolo pubblicato sull'assistenza.** L'unico è il 1262 «Hai bisogno di assistenza
-   o informazioni commerciali?» [[hai-bisogno-di-assistenza-o-informazioni-commerciali]], in
+   o informazioni commerciali?», in
    **draft** dal 2023. Contiene solo WhatsApp, l'email partner@ e la pagina Facebook. È
    scritto da un altro autore (2963) e sta nella collezione Pagamenti & Fatturazione.
 2. **Gli orari 9-18 ci sono già, ma solo per la revisione delle campagne.** Li citano 70971,

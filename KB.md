@@ -25,3 +25,4 @@ Specifica completa in `BRIEF.md` [[BRIEF]] · audit dei problemi aperti in `AUDI
 - Proposta orari del team (lun-ven 9-18) e Olivia fuori orario (23/11/2026): [[proposta-orari-assistenza-2026-11-23]]
   - Aura su Customerly, cosa dire quando scala fuori orario: [[proposta-aura-fuori-orario-2026-11-23]]
     - Risposta nel thread di #news per Tommaso e Roberta: [[messaggio-thread-aura-fuori-orario-2026-11-23]]
+- Messaggio per #news su Recensioni, Pagine e Premio sbloccato (22/12/2026), bozza: [[messaggio-news-2026-12-22]]

@@ -100,7 +100,7 @@ Ecco come creare una campagna passo passo.
 
 🧪 **Prova prima di inviare**<br>Quando il contenuto è completo compare **Invia test**. Scrivi un indirizzo email (ti proponiamo il tuo) e ti arriva un'anteprima dell'email. Per mandare il test servono anche l'oggetto e il messaggio principale.
 
-**4. Premi Programma invio**<br>Il bottone si accende quando tutti i passaggi sono completi. Se resta grigio, ti spieghiamo cosa controllare in [Perché non riesco a programmare la campagna?](#) [[non-riesco-a-programmare-la-campagna]].
+**4. Premi Programma invio**<br>Il bottone si accende quando tutti i passaggi sono completi. Se resta grigio, ti spieghiamo cosa controllare in [Perché non riesco a programmare la campagna?](#) [[perche-non-riesco-a-programmare-la-campagna]].
 
 **5. Mandala al team**<br>Nella finestra che si apre scegli **Fai controllare la campagna**, aggiungi una nota se vuoi e premi **Richiedi revisione**. Un consulente Unipiazza la controlla dal lunedì al venerdì, dalle 9:00 alle 18:00, e poi parte all'orario che hai scelto. L'invio diretto, senza controllo, per ora non è disponibile, come spieghiamo in [Si può inviare una campagna senza approvazione?](https://supporto.unipiazza.it/it/articles/61971-inviare-una-campagna-senza-approvazione) [[inviare-una-campagna-senza-approvazione]].
 
