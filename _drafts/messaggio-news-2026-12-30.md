@@ -1,8 +1,8 @@
-# Messaggio per #news del 30/12/2026 (bozza, da inviare)
+# Messaggio per #news del 30/12/2026 (inviato)
 
 ← [[KB]] · [[come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione]] · [[come-attivare-la-modalita-vacanza]]
 
-Canale `C01HJD34389`, a nome di Edoardo. Un unico messaggio.
+Canale `C01HJD34389`, a nome di Edoardo. Inviato il 30/12/2026 dopo il suo ok, https://unipiazza.slack.com/archives/C01HJD34389/p1798637196755089. Taggati Tommaso, che ha segnalato la conversazione, e Lorenzo.
 
 ---
 
@@ -10,7 +10,7 @@ Canale `C01HJD34389`, a nome di Edoardo. Un unico messaggio.
 
 📚 **KB aggiornata — Pausa dell'abbonamento per gli stagionali**
 
-Quando un cliente stagionale chiedeva di fermare l'abbonamento, Olivia rispondeva con la Modalità Vacanza, che però non ferma il canone. Adesso nella KB ci sono le regole della pausa.
+Quando un cliente stagionale chiedeva di fermare l'abbonamento, Olivia rispondeva con la Modalità Vacanza, che però non ferma il canone. Adesso nella KB ci sono le regole della pausa. <@U0KGENHJ6> è partito tutto dalla conversazione che mi hai girato oggi, grazie!
 
 **1. Nuovo →** Come mettere in pausa l'abbonamento se chiudi per stagione
 - Chiusura di almeno 3 mesi di fila, una pausa sola di massimo 6 mesi, richiesta almeno 15 giorni prima
