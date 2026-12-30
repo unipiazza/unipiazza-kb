@@ -14,8 +14,8 @@ Quando un cliente stagionale chiedeva di fermare l'abbonamento, Olivia rispondev
 
 **1. Nuovo →** Come mettere in pausa l'abbonamento se chiudi per stagione
 - Chiusura di almeno 3 mesi di fila, una pausa sola di massimo 6 mesi, richiesta almeno 15 giorni prima
-- Olivia chiede nome del locale, giorno di chiusura e giorno di riapertura. La conferma è sempre del team
-- Se il caso non rientra nelle regole non dice né sì né no, e passa la conversazione a noi
+- Servono nome del locale, giorno di chiusura e giorno di riapertura. La conferma è sempre del team
+- Se il caso non rientra nelle regole, l'articolo invita a scriverci con le date e decidiamo noi
 - Link: <https://supporto.unipiazza.it/it/articles/74882-come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione>
 
 **2. Aggiornati →** 3 articoli collegati
