@@ -28,5 +28,5 @@ Specifica completa in `BRIEF.md` [[BRIEF]] · audit dei problemi aperti in `AUDI
 - Messaggio per #news su Recensioni, Pagine e Premio sbloccato (22/12/2026), bozza: [[messaggio-news-2026-12-22]]
 - Messaggio per #news su sezione Chiosco e ultimi rilasci (29/12/2026), inviato: [[messaggio-news-2026-12-29]]
 - Issue per Lorenzo sui crediti mensili di Olivia (29/12/2026), aperta: [[issue-crediti-olivia-2026-12-29]]
-- Pausa dell'abbonamento per gli stagionali (30/12/2026), bozza da approvare: [[come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione]]
+- Messaggio per #news sulla pausa dell'abbonamento (30/12/2026), bozza: [[messaggio-news-2026-12-30]]
 - Extra e Shop, articolo pronto da pubblicare quando si aprono le schede: [[extra-shop-strumenti-e-offerte-partner]] e [[aggiunte-quando-aprono-le-schede]]

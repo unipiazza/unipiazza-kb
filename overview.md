@@ -5,7 +5,7 @@ Aggiorna questo file ogni volta che aggiungi, rimuovi o cambi lo status di un ar
 
 - **Collezioni attive:** 15
 - **Collezioni archivio:** 5
-- **Articoli totali:** 171 in locale, 170 su Customerly (125 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
+- **Articoli totali:** 172 in locale, 171 su Customerly (126 published, 45 draft). Il 4364 è solo in locale: su Customerly non esiste più
 - **Lingua:** `it` (solo italiano)
 - **Sync target:** Customerly via MCP `customerly`
 
@@ -28,7 +28,7 @@ Per audit e issues → vedi `AUDIT-KB.md`.
 | 07-booster-e-abbonamenti | 7236 | Booster Vendite e Abbonamenti | 4 | ✅ |
 | 08-wallet-e-gift-card | 7199 | Wallet e Gift Card | 5 | ❌ specifiche errate (slot, limiti) |
 | 09-vetrina | 7200 | Vetrina | 13 | ✅ |
-| 10-pagamenti-e-fatturazione | 676 | Pagamenti & Fatturazione | 4 | ✅ |
+| 10-pagamenti-e-fatturazione | 676 | Pagamenti & Fatturazione | 5 | ✅ |
 | 11-integrazioni | 8104 | Integrazioni | 6 | ⚠️ articolo Android con errori copia-incolla |
 | 12-impostazioni | 7257 | Impostazioni | 4 | ✅ |
 | 13-eshop | 3416 | eShop | 9 | 🙈 tutti draft dal 2026-11-11, modulo non in vendita |
@@ -257,7 +257,7 @@ Vetrina, QR Code e volantini, vetrina sulla Home del telefono, regolamento del l
 
 ### 10 — Pagamenti & Fatturazione · `collection_id: 676`
 
-Abbonamento, fatture, referral, cancellazione. Il 1262 (contatto assistenza) è passato in Guida Introduttiva il 2026-11-23.
+Abbonamento, fatture, referral, cancellazione. Il 1262 (contatto assistenza) è passato in Guida Introduttiva il 2026-11-23. Il 2026-12-30 è stato creato 74882 [[come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione]], con le regole del Piano Stagionale (contratto V27.0a, artt. 17-21), perché Olivia rispondeva alle richieste di pausa con la Modalità Vacanza. Vale per tutti gli stagionali e la conferma è sempre del team. Le eccezioni che il team concede non sono scritte nell'articolo. Lo stesso giorno 34556, 41683 e 63774 hanno avuto il rimando.
 
 | article_id | Titolo | slug | status |
 |---|---|---|---|
@@ -265,6 +265,7 @@ Abbonamento, fatture, referral, cancellazione. Il 1262 (contatto assistenza) è 
 | 41683 | Voglio disdire Unipiazza, cosa devo fare? | voglio-disdire-unipiazza-cosa-devo-fare | published |
 | 63774 | Cosa vedo nella sezione "Piano & Consumi"? | cosa-vedo-nella-sezione-piano-e-consumi | published |
 | 67830 | Unipiazza è deducibile fiscalmente? | unipiazza-e-deducibile-fiscalmente | published |
+| 74882 | Come mettere in pausa l'abbonamento se chiudi per stagione | come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione | published (creato il 2026-12-30) |
 
 ---
 

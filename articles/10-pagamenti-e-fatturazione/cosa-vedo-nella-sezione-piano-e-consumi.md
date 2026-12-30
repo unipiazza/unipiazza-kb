@@ -8,8 +8,8 @@ description: 'Il tuo piano, i consumi, gli ordini e le fatture da scaricare, tut
 status: published
 written_by: 2961
 locale: it
-updated_at: '2026-12-29'
-last_synced: '2026-12-29'
+updated_at: '2026-12-30'
+last_synced: '2026-12-30'
 ---
 
 Vuoi sapere quanto stai pagando, quanti crediti ti restano e a che punto è il tuo ordine? In **Piano & Consumi** trovi tutto in un colpo d'occhio. 👀
@@ -25,6 +25,8 @@ Qui trovi il riepilogo dell'abbonamento attivo:
 - **Nome del piano:** il piano Unipiazza che stai utilizzando (es. Chiosco o Chiosco Plus)
 - **Canone mensile:** l'importo che paghi ogni mese (IVA esclusa)
 - **Prossimo pagamento:** la data stimata del prossimo addebito, calcolata dalla fattura precedente
+
+Se la tua attività chiude per qualche mese all'anno, puoi chiederci di fermare il canone in quel periodo. Leggi [Come mettere in pausa l'abbonamento se chiudi per stagione](https://supporto.unipiazza.it/it/articles/74882-come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione) [[come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione]].
 
 ---
 

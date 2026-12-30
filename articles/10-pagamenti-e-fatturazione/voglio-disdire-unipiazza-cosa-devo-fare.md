@@ -8,11 +8,13 @@ description: Vuoi disdire il tuo contratto con noi? Eccoti tutte le informazioni
 status: published
 written_by: 2961
 locale: it
-updated_at: '2026-10-15'
-last_synced: '2026-10-15'
+updated_at: '2026-12-30'
+last_synced: '2026-12-30'
 ---
 
 Ci dispiace sapere che vuoi lasciarci! 😢 Ma se hai preso questa decisione, ti spieghiamo tutto passo passo per rendere il processo il più semplice possibile.
+
+⏸️ **Se chiudi solo per qualche mese, forse non ti serve disdire**<br>Le attività stagionali possono chiederci di mettere in pausa l'abbonamento. Leggi [Come mettere in pausa l'abbonamento se chiudi per stagione](https://supporto.unipiazza.it/it/articles/74882-come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione) [[come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione]].
 
 **1\. Scrivi al nostro supporto su WhatsApp**
 
@@ -57,7 +59,7 @@ Una volta ricevuto il materiale integro, **ti rimborsiamo quanto hai già pagato
 
 **4\. Recesso dopo i primi 30 giorni**
 
-L'impegno contrattuale dura **12 mesi dall'installazione**. Se il recesso avviene durante il primo anno, verrà applicata una penale di 350€ + IVA, come indicato nei termini contrattuali.
+L'impegno contrattuale dura **12 mesi dall'installazione**. Se il recesso avviene durante il primo anno, verrà applicata una penale di 350€ + IVA, come indicato nei termini contrattuali. Se hai messo in pausa l'abbonamento per una chiusura stagionale, i mesi di pausa non contano e le mensilità da completare restano 12.
 
 Siamo qui per qualsiasi domanda o chiarimento. Scrivici su WhatsApp, ti assisteremo in ogni fase! 😊
 

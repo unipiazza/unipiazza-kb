@@ -1,11 +1,11 @@
 ---
-article_id: DA-CREARE
+article_id: 74882
 collection_id: 676
 collection: 💳 Pagamenti & Fatturazione
 title: Come mettere in pausa l'abbonamento se chiudi per stagione
 slug: come-mettere-in-pausa-l-abbonamento-se-chiudi-per-stagione
 description: La tua attività chiude per qualche mese all'anno? Ecco come chiedere la pausa, quanto può durare e cosa succede al canone.
-status: draft
+status: published
 written_by: 2961
 keywords:
   - pausa
@@ -17,6 +17,8 @@ keywords:
   - stagionale
   - chiusura stagionale
 locale: it
+updated_at: '2026-12-30'
+last_synced: '2026-12-30'
 ---
 
 Se la tua attività chiude per qualche mese ogni anno, come una gelateria d'inverno o uno stabilimento a fine estate, puoi chiederci di mettere in pausa l'abbonamento. Finché dura la pausa non paghi il canone. ⏸️
