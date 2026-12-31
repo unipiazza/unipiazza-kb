@@ -17,8 +17,8 @@ keywords:
 sort: 8
 is_featured: false
 locale: it
-updated_at: '2026-10-15'
-last_synced: '2026-10-15'
+updated_at: '2026-12-31'
+last_synced: '2026-12-31'
 ---
 
 A volte può capitare che le email finiscano nella cartella spam o nella posta indesiderata dei tuoi clienti. Lo sappiamo, è una gran seccatura! Ma niente panico, siamo qui per darti qualche dritta per evitare che accada.
@@ -39,7 +39,7 @@ A volte può capitare che le email finiscano nella cartella spam o nella posta i
 
 **7) Non utilizzare URL abbreviati:** Preferisci sempre l'uso di link completi nelle tue email. Gli URL abbreviati sono spesso visti come sospetti e possono aumentare la probabilità che le tue email finiscano in spam.
 
-**8) Usare un Dominio Custom:** Se hai il pacchetto Elite o Custom, puoi personalizzare il mittente delle tue campagne email. Questo piccolo trucco può aumentare la probabilità che le tue email arrivino in Inbox. Per maggiori dettagli su come fare, [vai all'articolo dedicato](https://supporto.unipiazza.it/it/campagne-e-autopromo/personalizza-il-mittente-delle-campagne-email).
+**8) Usare un Dominio Custom:** Con qualsiasi pacchetto puoi personalizzare il mittente delle tue campagne email e delle Automazioni. Questo piccolo trucco può aumentare la probabilità che le tue email arrivino in Inbox. Per maggiori dettagli su come fare, [vai all'articolo dedicato](https://supporto.unipiazza.it/it/campagne-e-autopromo/personalizza-il-mittente-delle-campagne-email).
 
 <table style="min-width: 25px"><colgroup><col></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>💡Nota: </strong>Un tasso medio di apertura delle email tra il 12% e il 25% è assolutamente normale. Se sei sopra il 22%, sul gestionale Unipiazza ti comparirà un pollice verde accanto alla metrica di apertura dell'email.</p></td></tr></tbody></table>
 
